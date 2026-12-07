@@ -1,0 +1,30 @@
+# 記事の取得(共通の土台)。GitHub の無料枠(Public リポジトリ)で動き、外部サイトにも制限なくつながる。
+# 取得した記事は inbox/feeds.json に貯め、Claude のタスクはそこから要約する。
+name: 記事の取得
+on:
+  schedule:
+    - cron: "17 20 * * *"   # 毎日 5:17(日本時間)… タスクの1〜2時間前に
+    - cron: "17 8 * * *"    # 毎日 17:17(日本時間)
+  workflow_dispatch: {}     # Actions の画面から手動でも動かせる
+permissions:
+  contents: write
+concurrency:
+  group: fetch
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: RSSを取得
+        run: python3 scripts/fetch_feeds.py --inbox inbox/feeds.json --status data/status/fetch.json
+      - name: 保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add inbox/feeds.json data/status/fetch.json
+          git diff --cached --quiet && exit 0
+          git commit -m "記事を取得"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
