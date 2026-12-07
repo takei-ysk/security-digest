@@ -172,6 +172,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible
 .note{font-size:12.5px;color:var(--sub)}
 @media(max-width:380px){.tiles{gap:7px}.tile{padding:12px 9px}.tile b{font-size:26px}h1{font-size:26px}}
 @media(prefers-reduced-motion:no-preference){#dt.open{animation:up .24s cubic-bezier(.2,.8,.2,1)}@keyframes up{from{transform:translateY(24px);opacity:.3}}}
+.bk{display:flex;gap:8px;flex-wrap:wrap}.bk button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:9px 14px;font:inherit;font-size:14px;font-weight:700}
 </style>
 </head>
 <body>
@@ -194,6 +195,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,textarea:focus-visible
 <section id="fc" role="dialog" aria-modal="true" aria-label="用語の学習"><div class="fh"><button class="ib" data-x="fclose" aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="prog"><i id="fprog" style="width:0;background:var(--def)"></i></div><span class="n" id="fcount" style="font-weight:700;font-size:14px"></span></div><div class="fb" id="fbody"></div><div class="ff" id="ffoot"></div></section>
 <div id="toast" role="status"></div>
 
+<script src="core.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -223,7 +225,7 @@ function render(){
  document.querySelectorAll('#tabs button').forEach(b=>{if(b.dataset.v===view)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
  for(const c of Object.keys(CAT)){const n=items().filter(i=>cats(i).includes(c)&&!isRead(i)&&lv(i)>=4).length;const e=$('#b-'+c);e.hidden=!n;e.textContent=n}
  const a=$('#app');
- if(!cur&&view!=='saved'&&view!=='words'){a.innerHTML=head('セキュリティ情報ダイジェスト')+`<div class="done"><b>最初の号を準備中です</b><p>Claudeが情報を集めると、ここに届きます。</p></div>`;return}
+ if(!cur&&view!=='saved'&&view!=='words'){a.innerHTML=head('セキュリティ情報ダイジェスト')+`<div class="done"><b>最初の号を準備中です</b><p>Claudeが情報を集めると、ここに届きます。</p></div>${Core.statusHTML(status)}`;return}
  {const d=dueList().length,e=$('#b-words');e.hidden=!d;e.textContent=d}
  if(view==='words'){a.innerHTML=wordsV();return}
  a.innerHTML=view==='home'?home():view==='saved'?savedV():catV(view);
@@ -238,7 +240,7 @@ function home(){
  const tops=sortImp(all).slice(0,5);
  const edT=edTerms(),feat=edT.find(t=>tstat(t)==='new')||edT[0]||null,plan=planCounts(),nsv=Object.keys(st.saved).filter(k=>!k.startsWith('t:')).length;
  const left=all.length-r;
- return head(greet(),`${dlabel(cur.date)}号`,'',true)+
+ return head(greet(),`${dlabel(cur.date)}号`,'',true)+Core.statusHTML(status)+
  `<div class="hero"><div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="var(--card2)" stroke-width="10"/><circle cx="50" cy="50" r="42" fill="none" stroke="var(--def)" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-p)}"/></svg><b class="n">${r}<span>/ ${all.length}件</span></b></div>
  <div><h2>${left?`あと${left}件で今日の号を読み終わります`:'今日の号を読み終えました'}</h2><p>${p>=1?'おつかれさまでした。気になった記事はClaudeに質問できます。':'緊急・重要の記事から読むと効率的です。'}</p>${s?`<span class="streak"><svg class="i" viewBox="0 0 24 24" style="width:16px;height:16px"><path d="M12 3c1 3 4 4.5 4 8.5A4 4 0 0 1 8 12c0-1.5.7-2.6 1.5-3.4C9.7 10.5 11 11 11 11c0-3 1-6 1-8z"/></svg>${s}号連続で読んでいます</span>`:''}</div></div>`+
  `<div class="sec"><h3>トップニュース</h3></div><div class="car">${tops.map(i=>{const c=cats(i)[0]||'now';return `<button class="top ${c}" data-o="${key(i.url)}" data-l="top"><div><div class="tg"><span>${LV[lv(i)]}</span>${cats(i).map(x=>`<span>${CAT[x].t}</span>`).join('')}</div><h4>${esc(i.title)}</h4></div><p>${esc(i.source)} ・ ${esc(i.date)}</p></button>`}).join('')}</div><div class="dots">${tops.map((_,j)=>`<i class="${j?'':'on'}"></i>`).join('')}</div>`+
@@ -248,7 +250,8 @@ function home(){
  ${feat?`<button class="word" style="border:0;width:100%;text-align:left" data-tid="${esc(feat.id)}"><div><small class="cp tech">${esc(TC[feat.cat]||'')}</small><br><b>${esc(feat.term)}</b><p>${esc(feat.one)}</p></div><svg class="i" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>`:''}
  <div class="big2" style="margin-top:10px"><button class="bigb a" data-x="learn"${plan.total?'':' disabled'}><b>今日の学習</b><small>${plan.total?`復習 ${plan.due}語・新しい用語 ${plan.nw}語`:'今日の分は完了'}</small></button><button class="bigb b" data-x="quiz"><b>4択クイズ</b><small>覚えた用語を確かめる</small></button></div>`:'')+
  `<button class="savedl" data-v="saved"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>保存した記事 <small>${nsv}件</small></span><svg class="i" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>`+
- `<p class="note" style="margin-top:22px">情報源:${(cur.sources||[]).map(x=>esc(x.name)+(x.ok===false?'(取得できず)':'')).join('、')}</p>`;
+ `<p class="note" style="margin-top:22px">情報源:${(cur.sources||[]).map(x=>esc(x.name)+(x.ok===false?'(取得できず)':'')).join('、')}</p>`+
+ `<div class="sec"><h3>記録のバックアップ</h3></div><p class="note" style="margin:0 0 8px">既読・保存・学習の記録はこのiPhoneの中にあります。ときどきファイルに保存しておくと、機種変更や消えたときに戻せます(共有シートで「"ファイル"に保存」)。</p><div class="bk"><button data-x="backup">記録をファイルに保存</button><button data-x="restore">ファイルから復元</button></div>`;
 }
 function rowsHtml(xs,list){return xs.map(i=>{const k=key(i.url),c=cats(i);return `<div class="row${isRead(i)?' read':''}" role="button" tabindex="0" data-o="${k}" data-l="${list}">
  <div class="m"><span class="ud"></span><span class="lv l${lv(i)}">${LV[lv(i)]}</span>${c.map(x=>`<span class="cp ${x}">${CAT[x].t}</span>`).join('')}<span>${esc(i.source)}</span></div>
@@ -290,7 +293,7 @@ function openD(k,term){
  ${it.action?`<div class="box bx2"><h6>すべきこと</h6><p>${esc(it.action)}</p></div>`:''}
  ${(it.terms||[]).length?`<div class="terms">${it.terms.map(t=>{const d=tfind(t);return d?`<button class="term dict" data-tid="${esc(d.id)}">${esc(d.term)} の用語カード</button>`:`<button class="term" data-t="${esc(t)}">${esc(t)} とは？</button>`}).join('')}</div>`:''}
  <div class="acts">${u?`<a class="btn pri" href="${esc(u)}" target="_blank" rel="noopener">原文を読む</a>`:''}<button class="btn" data-x="unread">未読に戻す</button></div>
- <div class="ask"><h4>Claudeに聞く</h4><p class="note" style="margin:0 0 8px">押すと、記事の内容つきの質問文をコピーしてClaudeを開きます。入力欄に貼り付けて送信してください。</p><div class="chips" id="qk">${['初心者向けに仕組みを解説して','支援士試験のどの知識と関係する？','自分の会社なら何を確認すべき？'].map(t=>`<button class="chip" data-a="${esc(t)}">${esc(t)}</button>`).join('')}</div>
+ <div class="ask"><h4>Claudeに聞く</h4><p class="note" style="margin:0 0 8px">押すと、記事の内容つきの質問を入れた状態でClaudeが開きます(入っていなければ、コピー済みの質問文を貼り付けて送信)。</p><div class="chips" id="qk">${['初心者向けに仕組みを解説して','支援士試験のどの知識と関係する？','自分の会社なら何を確認すべき？'].map(t=>`<button class="chip" data-a="${esc(t)}">${esc(t)}</button>`).join('')}</div>
  <div id="msgs"></div>
  <div class="qr"><textarea id="qa" rows="1" placeholder="自分で質問を書く"></textarea><button class="btn pri" data-x="send">Claudeに聞く</button></div></div>
  ${nx?`<button class="next" data-o="${key(nx.url)}" data-l="keep"><span><small>次の記事</small>${esc(nx.title)}</span><svg class="i" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>`:''}`;
@@ -303,10 +306,8 @@ function bubble(c,t){const d=document.createElement('div');d.className='msg '+c;
 function ask(text,label){
  text=String(text||'').trim();if(!text||!chatCtx)return;
  const p=PRE+chatCtx+'\n\n質問:'+text;lastPrompt=p;
- try{navigator.clipboard.writeText(p).catch(()=>{})}catch(_){}
- bubble('u',label||text);bubble('a','質問文をコピーしました。開いたClaudeの入力欄に貼り付けて送信してください。');
+ bubble('u',label||text);bubble('a',Core.askClaude(p));
  const ta=$('#qa');if(ta)ta.value='';
- window.open('https://claude.ai/new','_blank','noopener');
 }
 
 /* ---------- 用語 ---------- */
@@ -362,7 +363,7 @@ function openTerm(id){
  ${(t.related||[]).length?`<div class="sec" style="margin-top:14px"><h3 style="font-size:16px">関連する用語</h3></div><div class="terms">${t.related.map(n=>{const d=tfind(n);return d?`<button class="term dict" data-tid="${esc(d.id)}">${esc(d.term)}</button>`:`<button class="term" data-t="${esc(n)}">${esc(n)} とは？</button>`}).join('')}</div>`:''}
  <div class="acts">${s==='new'?`<button class="btn pri" data-x="tlearn">学習リストに追加</button>`:`<button class="btn" data-x="tknown"${s==='known'?' disabled':''}>${s==='known'?'覚えた用語です':'もう覚えた'}</button>`}${s==='new'?`<button class="btn" data-x="tknown">もう知っている</button>`:'<span></span>'}</div>
  ${arts.length?`<div class="sec" style="margin-top:14px"><h3 style="font-size:16px">この用語が出てきた記事</h3></div><div class="list">${arts.map(i=>`<div class="row" role="button" tabindex="0" data-o="${key(i.url)}"><div class="m"><span class="lv l${lv(i)}">${LV[lv(i)]}</span><span>${esc(i.source)}</span></div><div><h5>${esc(i.title)}</h5></div><span></span></div>`).join('')}</div>`:''}
- <div class="ask"><h4>Claudeに聞く</h4><p class="note" style="margin:0 0 8px">押すと、用語の説明つきの質問文をコピーしてClaudeを開きます。入力欄に貼り付けて送信してください。</p><div class="chips">${['図や例えで、もっとかみ砕いて','似た用語との違いは？','攻撃や対策の流れを具体例で','この用語のクイズを3問出して'].map(q=>`<button class="chip" data-a="${esc(q)}">${esc(q)}</button>`).join('')}</div><div id="msgs"></div>
+ <div class="ask"><h4>Claudeに聞く</h4><p class="note" style="margin:0 0 8px">押すと、用語の説明つきの質問を入れた状態でClaudeが開きます(入っていなければ、コピー済みの質問文を貼り付けて送信)。</p><div class="chips">${['図や例えで、もっとかみ砕いて','似た用語との違いは？','攻撃や対策の流れを具体例で','この用語のクイズを3問出して'].map(q=>`<button class="chip" data-a="${esc(q)}">${esc(q)}</button>`).join('')}</div><div id="msgs"></div>
  <div class="qr"><textarea id="qa" rows="1" placeholder="自分で質問を書く"></textarea><button class="btn pri" data-x="send">Claudeに聞く</button></div></div>`;
  $('#dt').classList.add('open');$('#dt').scrollTop=0;document.body.style.overflow='hidden';
 }
@@ -445,29 +446,32 @@ document.addEventListener('click',e=>{
  else if(x==='dsave'){toggleSave(openK);const on=!!st.saved[openK];t.querySelector('svg').style.fill=on?'var(--imp4)':'none';t.style.color=on?'var(--imp4)':''}
  else if(x==='unread'){delete st.read[openK];persist();toast('未読に戻しました');closeD()}
  else if(x==='send')ask($('#qa')?.value);
+ else if(x==='backup'){Core.backup(st).then(toast)}
+ else if(x==='restore'){Core.restore().then(d=>{if(!d||typeof d!=='object'||!d.read)throw new Error('記録のファイルではありません');st={...st,...d};persist();toast('復元しました');render()}).catch(e=>toast('復元できませんでした:'+(e&&e.message||'')))}
  else if(x==='copy'){const p=lastPrompt||(chatCtx?PRE+chatCtx+'\n\n質問:初心者向けに解説してください。':'');navigator.clipboard.writeText(p).then(()=>toast('コピーしました'),()=>toast('コピーできませんでした'))}
  else if(x==='allread'){for(const i of items().filter(i=>cats(i).includes(view)))if(!st.read[key(i.url)]){st.read[key(i.url)]=1;st.eds[cur.id]=(st.eds[cur.id]||0)+1}persist();render();toast('まとめて既読にしました')}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sess){closeSess();return}if(e.key==='Escape'&&(openK||openT))closeD();if(e.key==='Enter'&&e.target.classList?.contains('row'))openD(e.target.dataset.o)});
 document.addEventListener('change',e=>{if(e.target.id==='edsel'){loadEd(e.target.value).then(x=>{cur=x;render()}).catch(()=>toast('この号を読み込めませんでした'))}});
-document.addEventListener('input',e=>{if(e.target.id==='tbox'){tf.q=e.target.value;const pos=e.target.selectionStart;render();const b=$('#tbox');b.focus();b.setSelectionRange(pos,pos);return}if(e.target.id==='qbox'){q=e.target.value;const pos=e.target.selectionStart;render();const b=$('#qbox');b.focus();b.setSelectionRange(pos,pos)}});
+Core.bindSearch(['tbox','qbox'],(id,v)=>{if(id==='tbox')tf.q=v;else q=v;render()});
 
 /* ---------- 読み込み ---------- */
-async function getJSON(p){const r=await fetch(p+(p.includes('?')?'&':'?')+'t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+const getJSON=Core.getJSON;let status=null;
 async function loadEd(id){if(edCache[id])return edCache[id];const e=await getJSON(`data/editions/${id}.json`);e.id=id;edCache[id]=e;return e}
 async function refresh(first){
  try{const idx=await getJSON('data/index.json');const list=(Array.isArray(idx.editions)?idx.editions:[]).map(e=>({...e,id:e.id||e.date})).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
   const changed=!eds.length||list[0]?.id!==eds[0]?.id;eds=list;
   if(eds[0]&&(first||changed)){cur=await loadEd(eds[0].id);if(!first)toast('新しい号が届きました')}
+  status=await Core.loadStatus();
   if(!openK&&!openT&&!sess)render();
  }catch(e){if(first)$('#app').innerHTML='<div class="empty">データを読み込めませんでした。電波の良い場所で開き直してください。</div>'}
  getJSON('data/terms.json').then(a=>{coreTerms=Array.isArray(a)?a:[];mergeTerms()}).catch(()=>{});
 }
 (async()=>{
+ Core.init({app:'secdigest',name:'セキュリティ情報ダイジェスト',schedule:{days:[1,3,5],hour:10}});
  try{const d=JSON.parse(localStorage.getItem('sd-state')||'{}');st={read:d.read||{},saved:d.saved||{},eds:d.eds||{},cards:d.cards||{},study:d.study||{},cfg:d.cfg||{}}}catch(_){}
  await refresh(true);
  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')refresh(false)});
- if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();
 }
 </script>

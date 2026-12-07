@@ -1,8 +1,11 @@
-"""情報源のRSSをまとめて取得し、JSONで出力する(標準ライブラリだけで動く)。
+"""情報源のRSS/Atom/RDFをまとめて取得する(共通の土台。標準ライブラリだけで動く)。
+情報源の一覧は scripts/feeds.json に書く(このファイルはアプリごとに書き換えない)。
 
 使い方:
+  # GitHub Actions から:受信箱(inbox/feeds.json)に新しい記事を足し、取得の状態を data/status/fetch.json に書く
+  python3 scripts/fetch_feeds.py --inbox inbox/feeds.json --status data/status/fetch.json
+  # 手元やタスクから直接:--since より後の記事を標準出力へ
   python3 scripts/fetch_feeds.py --since 2026-12-06T20:30 > /tmp/feeds.json
---since より後に公開された記事だけを出す(省略時は過去4日)。
 """
 import argparse
 import html
@@ -13,30 +16,34 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from pathlib import Path
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 JST = timezone(timedelta(hours=9))
-UA = "Mozilla/5.0 (compatible; SecDigestBot/1.0; personal study)"
+CONF = json.loads((Path(__file__).resolve().parent / "feeds.json").read_text(encoding="utf-8"))
+UA = CONF.get("ua", "Mozilla/5.0 (compatible; PersonalDigestBot/1.0; personal study)")
+KEEP_DAYS = CONF.get("keep_days", 5)          # 受信箱に残す日数
+MAX_PER_SOURCE = CONF.get("max_per_source", 60)
 
-FEEDS = [
-    ("サイバーセキュリティ.com", "https://cybersecurity-jp.com/news/feed"),
-    ("Security NEXT", "https://www.security-next.com/feed"),
-    ("ScanNetSecurity", "https://scan.netsecurity.ne.jp/rss20/index.rdf"),
-    ("IPA", "https://www.ipa.go.jp/security/alert-rss.rdf"),
-    ("JPCERT/CC", "https://www.jpcert.or.jp/rss/jpcert.rdf"),
-    ("窓の杜", "https://forest.watch.impress.co.jp/data/rss/1.0/wf/feed.rdf"),
-    ("piyolog", "https://piyolog.hatenadiary.jp/rss"),
-    ("JVN", "https://jvn.jp/rss/jvn.rdf"),
-]
+
+def now_jst():
+    return datetime.now(JST).strftime("%Y-%m-%dT%H:%M")
 
 
 def text(el):
     return "".join(el.itertext()).strip() if el is not None else ""
 
 
-def clean(s, n=400):
+def clean(s, n):
     s = re.sub(r"<[^>]+>", " ", html.unescape(s or ""))
-    s = re.sub(r"\s+", " ", s).strip()
-    return s[:n]
+    return re.sub(r"\s+", " ", s).strip()[:n]
+
+
+def norm_url(u):
+    """utm_ などの計測用パラメータを外して、同じ記事を同じURLにする。"""
+    p = urlsplit(u.strip())
+    q = [(k, v) for k, v in parse_qsl(p.query) if not k.lower().startswith(("utm_", "fbclid", "gclid"))]
+    return urlunsplit((p.scheme, p.netloc, p.path, urlencode(q), ""))
 
 
 def parse_date(s):
@@ -60,7 +67,6 @@ def local(tag):
 
 
 def items_of(root):
-    """RSS 1.0 / 2.0 / Atom の item(entry) を、名前空間を気にせず取り出す。"""
     for el in root.iter():
         if local(el.tag) in ("item", "entry"):
             f = {}
@@ -73,40 +79,80 @@ def items_of(root):
             yield f
 
 
-def fetch(name, url, since):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+def fetch(feed, since):
+    req = urllib.request.Request(feed["url"], headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=25) as r:
         root = ET.fromstring(r.read())
     out = []
     for f in items_of(root):
         d = parse_date(f.get("pubDate") or f.get("date") or f.get("published") or f.get("updated") or f.get("issued"))
         link = f.get("link") or f.get("about") or ""
-        if not link or (d and d <= since):
+        if not link.startswith("http") or (d and d <= since):
             continue
-        out.append({
-            "source": name,
-            "title": clean(f.get("title", ""), 200),
-            "url": link.strip(),
-            "date": d.isoformat(timespec="minutes") if d else "",
-            "summary": clean(f.get("description") or f.get("summary") or f.get("encoded") or f.get("content") or ""),
-        })
+        it = {"source": feed["name"], "title": clean(f.get("title", ""), 200), "url": norm_url(link),
+              "date": d.strftime("%Y-%m-%dT%H:%M") if d else "",
+              "summary": clean(f.get("description") or f.get("summary") or f.get("encoded") or f.get("content") or "", 220)}
+        if feed.get("kind"):
+            it["kind"] = feed["kind"]
+        if f.get("bookmarkcount", "").isdigit():  # はてなブックマーク数(反響の目安)
+            it["hatena"] = int(f["bookmarkcount"])
+        out.append(it)
+        if len(out) >= MAX_PER_SOURCE:
+            break
     return out
+
+
+def fetch_all(since):
+    sources, items = [], []
+    for feed in CONF["feeds"]:
+        try:
+            got = fetch(feed, since)
+            sources.append({"name": feed["name"], "ok": True, "count": len(got)})
+            items.extend(got)
+        except Exception as e:  # 1つ失敗しても他は続ける
+            sources.append({"name": feed["name"], "ok": False, "error": str(e)[:160]})
+    return sources, items
+
+
+def to_inbox(inbox_path, status_path):
+    p = Path(inbox_path)
+    box = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"items": []}
+    since = datetime.now(JST) - timedelta(days=KEEP_DAYS)
+    sources, got = fetch_all(since)
+    at = now_jst()
+    by_url = {i["url"]: i for i in box.get("items", [])}
+    new = 0
+    for it in got:
+        old = by_url.get(it["url"])
+        if old:
+            if "hatena" in it:
+                old["hatena"] = it["hatena"]  # 反響は最新の数に更新
+        else:
+            it["fetched_at"] = at
+            by_url[it["url"]] = it
+            new += 1
+    cut = since.strftime("%Y-%m-%dT%H:%M")
+    items = [i for i in by_url.values() if (i.get("date") or i.get("fetched_at", "")) >= cut]
+    items.sort(key=lambda i: i.get("date") or i.get("fetched_at", ""), reverse=True)
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps({"updated": at, "items": items}, ensure_ascii=False, indent=0), encoding="utf-8")
+    s = Path(status_path)
+    s.parent.mkdir(parents=True, exist_ok=True)
+    s.write_text(json.dumps({"at": at, "new_items": new, "inbox": len(items), "sources": sources}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"取得 {len(got)} 件(新規 {new})、受信箱 {len(items)} 件、失敗 {[x['name'] for x in sources if not x['ok']]}")
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--since", help="この日時(日本時間 YYYY-MM-DDTHH:MM)より後の記事だけ")
+    ap.add_argument("--since", help="この日時(日本時間 YYYY-MM-DDTHH:MM)より後の記事だけ(標準出力モード)")
+    ap.add_argument("--inbox", help="受信箱のJSON(GitHub Actions 用)")
+    ap.add_argument("--status", default="data/status/fetch.json")
     a = ap.parse_args()
+    if a.inbox:
+        return to_inbox(a.inbox, a.status)
     since = datetime.fromisoformat(a.since).replace(tzinfo=JST) if a.since else datetime.now(JST) - timedelta(days=4)
-    result = {"since": since.isoformat(timespec="minutes"), "sources": [], "items": []}
-    for name, url in FEEDS:
-        try:
-            got = fetch(name, url, since)
-            result["sources"].append({"name": name, "ok": True, "count": len(got)})
-            result["items"].extend(got)
-        except Exception as e:  # 1つ失敗しても他は続ける
-            result["sources"].append({"name": name, "ok": False, "error": str(e)[:200]})
-    json.dump(result, sys.stdout, ensure_ascii=False, indent=1)
+    sources, items = fetch_all(since)
+    json.dump({"since": since.strftime("%Y-%m-%dT%H:%M"), "sources": sources, "items": items}, sys.stdout, ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":

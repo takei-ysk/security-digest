@@ -2,34 +2,34 @@
 
 このリポジトリは、武井さんがiPhoneで読むスマホアプリ(PWA、GitHub Pagesで公開)です。
 スケジュールされたタスクから起動されたら、次の手順で**最新号の追加**と**用語の追加**を行い、`main` に push する。
-ユーザーへの質問はせず、最後まで自分で判断して進める。index.html・sw.js・アイコンなど、data/ 以外は変更しない。
+ユーザーへの質問はせず、最後まで自分で判断して進める。**変更してよいのは data/ だけ**(index.html・core.js・sw.js・scripts・inbox は変更しない)。
 
-## データの置き場所
-- `data/index.json`:号の一覧 `{"updated": "...", "editions": [{"id":"YYYY-MM-DD","date":"YYYY-MM-DD","count":件数}, ...]}`(新しい順)
-- `data/editions/YYYY-MM-DD.json`:1号分
-- `data/terms.json`:用語集(配列)
+## データの置き場所と役割分担
+- `inbox/feeds.json`:**GitHub Actions**(.github/workflows/fetch.yml)が毎日 5:17 と 17:17 に情報源のRSSを取得して貯める受信箱。Claude は書き換えない。
+- `data/index.json`:号の一覧(新しい順)/`data/editions/YYYY-MM-DD.json`:1号分/`data/terms.json`:用語集
+- `data/status/fetch.json`(Actions が書く)・`data/status/build.json`(このタスクが最後に書く):アプリの「最終更新」表示に使う
+- 日付・作成時刻・期間・並び順・index の更新・古い号の削除は **scripts/build_edition.py が行う**。Claude は手で計算しない。
 
 ## (A) 号の作成
-1. `data/index.json` の先頭の号を開き、その `created_at` を確認する(号がなければ4日前)。直近3号の記事URLも集める(重複掲載を避けるため)。
-2. 記事を集める:`python3 scripts/fetch_feeds.py --since <前号のcreated_at> > /tmp/feeds.json`
-   - 読めなかった情報源は出力の `sources` に `ok:false` で出る。全て失敗した場合や、ネットワークで弾かれた場合は、WebFetch ツールで各フィードのURL(scripts/fetch_feeds.py の FEEDS)を読んで代わりにする。
-   - 窓の杜はセキュリティ関連の記事だけ使う。
-3. 最大35件を選ぶ。除外:セミナー・展示会・製品宣伝・人事・セキュリティと無関係な記事、直近3号に載せたURL。同じ話題は1件にまとめ、source に「窓の杜(JVN・JPCERT/CCも公表)」のように併記。
-4. 各記事の形(全て日本語。要約は自分の言葉で書き、記事の文章を写さない。情報源にない事実を足さない。不確かなら控えめに):
+1. 候補を出す:`python3 scripts/prepare.py > /tmp/candidates.json`
+   - 前号より後に取得された、まだ載せていない記事が `candidates` に入る。受信箱が古いときは自動で直接取得を試みる。
+   - 候補が0件なら号は作らず (B) へ進み、(C) で `--note "新しい記事がありませんでした"` を付ける。
+2. 最大35件を選ぶ。除外:セミナー・展示会・製品宣伝・人事・セキュリティと無関係な記事。窓の杜はセキュリティ関連の記事だけ使う。同じ話題は1件にまとめ、代表の1本を残して他の情報源名を `also` に入れる。
+3. 下書き `/tmp/draft.json` を書く(全て日本語。要約は自分の言葉で書き、記事の文章を写さない。情報源にない事実を足さない。不確かなら控えめに):
    ```json
-   {"title": "記事タイトル(そのまま)", "url": "https://...", "source": "情報源名", "date": "YYYY-MM-DD",
-    "cats": ["now","tech","defense" のうち当てはまる全て(1つ以上)], "importance": 1-5,
-    "summary": "何が起きたか2〜3文", "point": "なぜ重要か・仕組み(支援士試験の知識と結び付けて)1〜2文",
-    "action": "利用者や管理者がすべきこと1〜2文", "terms": ["理解に必要な専門用語2〜4個"]}
+   {"highlights": ["今回の要点を3つ(各80字以内、重要度の高い話題から)"],
+    "sources": [{"name": "情報源名", "ok": true}],
+    "items": [
+     {"title": "記事タイトル(そのまま)", "url": "候補のURLそのまま", "source": "候補の source", "also": ["同じ話題を公表・報道した他の情報源"],
+      "date": "候補の date", "cats": ["now","tech","defense" のうち当てはまる全て(1つ以上)], "importance": 1-5,
+      "summary": "何が起きたか2〜3文", "point": "なぜ重要か・仕組み(支援士試験の知識と結び付けて)1〜2文",
+      "action": "利用者や管理者がすべきこと1〜2文", "terms": ["理解に必要な専門用語2〜4個"]}]}
    ```
+   - sources は prepare.py の出力の `sources`(name と ok)をそのまま使う。
    - terms は、用語集にある用語ならその `term` の値をそのまま使う。
    - 分類:now=いま起きていること(インシデント・被害・脆弱性の公表・修正版・注意喚起)/tech=技術・攻撃手法(手口・マルウェア分析・新技術・研究・動向)/defense=対策(対処方法・ガイドライン・設定や運用の考え方)
    - 重要度:5=悪用確認済みで広く使われる製品、又は社会的に大きな被害/4=広く使われる製品の深刻な脆弱性、大規模な漏えい、教訓の大きい原因公表、重要な動向/3=通常/2=参考/1=ほぼ影響なし
-5. `highlights` を3つ(各80字以内、重要度の高い話題から)。
-6. `data/editions/<今日の日本時間の日付>.json` に書く:
-   `{"date","created_at":"<今の日本時間 YYYY-MM-DDTHH:MM>","period","highlights":[...],"sources":[{"name","ok"}],"items":[...]}`
-   同じ日付のファイルが既にあれば、既存の items にURLが重複しない記事を足す。
-7. `data/index.json` の editions の先頭に `{"id","date","count"}` を追加(同じidがあれば更新)し、`updated` を今の時刻にする。40号を超えたら古い号を index から外し、そのファイルも削除する。
+4. 組み立てる:`python3 scripts/build_edition.py /tmp/draft.json`
 
 ## (B) 用語の追加(1回あたり10〜12語)
 1. `data/terms.json` の term・aliases・en を全て集め、重複を避ける。
@@ -48,5 +48,6 @@
 
 ## (C) 確認とpush
 1. `python3 scripts/validate.py` を実行し、OK になるまで直す。
-2. `git add data && git commit -m "<日付>号と用語を追加"` して `git push origin main`。
-3. 最後に、追加した記事の件数(分類ごと)、追加した用語の一覧、読めなかった情報源を3〜4行で報告する。
+2. `python3 scripts/status.py`(号を作らなかったときは `--note "理由"` を付ける)。
+3. `git add data && git commit -m "<日付>号と用語を追加"`、`git pull --rebase origin main`(Actions の更新と重なったとき用)、`git push origin main`。
+4. 最後に、追加した記事の件数(分類ごと)、追加した用語の一覧、読めなかった情報源(prepare.py の sources で ok:false のもの)を3〜4行で報告する。

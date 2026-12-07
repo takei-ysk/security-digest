@@ -1,0 +1,39 @@
+{
+ "ua": "Mozilla/5.0 (compatible; SecDigestBot/1.0; personal study)",
+ "keep_days": 5,
+ "max_per_source": 60,
+ "feeds": [
+  {
+   "name": "サイバーセキュリティ.com",
+   "url": "https://cybersecurity-jp.com/news/feed"
+  },
+  {
+   "name": "Security NEXT",
+   "url": "https://www.security-next.com/feed"
+  },
+  {
+   "name": "ScanNetSecurity",
+   "url": "https://scan.netsecurity.ne.jp/rss20/index.rdf"
+  },
+  {
+   "name": "IPA",
+   "url": "https://www.ipa.go.jp/security/alert-rss.rdf"
+  },
+  {
+   "name": "JPCERT/CC",
+   "url": "https://www.jpcert.or.jp/rss/jpcert.rdf"
+  },
+  {
+   "name": "窓の杜",
+   "url": "https://forest.watch.impress.co.jp/data/rss/1.0/wf/feed.rdf"
+  },
+  {
+   "name": "piyolog",
+   "url": "https://piyolog.hatenadiary.jp/rss"
+  },
+  {
+   "name": "JVN",
+   "url": "https://jvn.jp/rss/jvn.rdf"
+  }
+ ]
+}
