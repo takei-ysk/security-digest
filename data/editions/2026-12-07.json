@@ -1,11 +1,11 @@
 {
  "date": "2026-12-07",
- "created_at": "2026-12-07T19:34",
- "period": "2026-12-06〜12-07",
+ "created_at": "2026-12-07T21:38",
+ "period": "12/06〜12/07",
  "highlights": [
-  "ExchangeのOWAに悪用済みのゼロデイXSS。修正版は準備中で、緩和策の適用確認と2016/2019の移行を急ぎたい",
-  "米CISAがAzure APIMとPingIDMの悪用をKEVに追加。SSO基盤Shibboleth SPにもSAML偽造の深刻な脆弱性",
-  "109シネマズ約170万件、IIJのメール基盤約31万件など漏えい公表が続く。委託先経由でエムスリー等にも被害"
+  "Exchange ServerのOWAにゼロデイ脆弱性、悪用確認済み。修正版公開まで緩和策の適用を",
+  "Veeam Backup & Replicationで脆弱性20件、Apache Struts 2にも複数の脆弱性。早めの更新を",
+  "共立美容外科・三菱自動車・ミズノ・安楽亭などWebサイトやシステム侵害による漏えい公表が続く"
  ],
  "sources": [
   {
@@ -157,6 +157,61 @@
    ]
   },
   {
+   "title": "「Veeam Backup & Replication」関連の脆弱性20件を追加公表",
+   "url": "https://www.security-next.com/193772",
+   "source": "Security NEXT",
+   "date": "2026-12-07",
+   "cats": [
+    "now"
+   ],
+   "importance": 4,
+   "summary": "Veeam Softwareは現地時間12月1日、バックアップソフト「Veeam Backup & Replication」と関連製品について、新たに20件の脆弱性を公表した。",
+   "point": "バックアップ製品はランサムウェア攻撃者が復旧手段をつぶすために真っ先に狙う対象。バックアップサーバが乗っ取られると、暗号化と同時にバックアップも消され復旧できなくなる。",
+   "action": "Veeam製品を使う管理者は公表内容を確認し修正版を適用する。管理画面を社内の限られた端末からのみ操作できるようにし、オフラインやイミュータブルなバックアップも確保する。",
+   "terms": [
+    "ランサムウェア",
+    "パッチ管理",
+    "CVE"
+   ]
+  },
+  {
+   "title": "Apache Struts 2に複数の脆弱性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56968.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 4,
+   "summary": "IPAとJPCERT/CCは12月1日、JavaのWebアプリケーションフレームワーク「Apache Struts 2」に複数の脆弱性があるとJVNで公表した。",
+   "point": "Struts 2は過去に遠隔コード実行の脆弱性が大規模な情報漏えいにつながった実績があり、業務システムで今も広く使われている。フレームワークの脆弱性は、それを組み込んだ全てのアプリに影響する。",
+   "action": "Struts 2を使うシステムを洗い出し(SBOMがあれば活用)、JVNの情報に沿って修正版へ更新する。",
+   "terms": [
+    "JVN",
+    "SBOM",
+    "パッチ管理"
+   ]
+  },
+  {
+   "title": "AIの進化が既存暗号技術の安全性に影響 - 米政府が共同声明",
+   "url": "https://www.security-next.com/193751",
+   "source": "Security NEXT",
+   "date": "2026-12-04",
+   "cats": [
+    "tech",
+    "defense"
+   ],
+   "importance": 4,
+   "summary": "米政府は、AIの進化が既存の暗号技術の安全性に影響を及ぼしているとする共同声明を出した。現時点で差し迫った広範な脅威ではないとしつつ、近い将来の影響を懸念し、前もった対策を呼びかけている。",
+   "point": "暗号の安全性は「解くのに現実的な時間がかからないこと」に依存する。解析技術が進めば、使用中の暗号方式や鍵長を見直す必要が出てくる。",
+   "action": "自組織で使う暗号方式・鍵長・証明書を棚卸しし、耐量子暗号を含む新しい方式へ移行しやすい設計(暗号の切り替えやすさ)を検討しておく。",
+   "terms": [
+    "耐量子暗号",
+    "公開鍵暗号",
+    "TLS"
+   ]
+  },
+  {
    "title": "ファイアウォールに第三者が作成したとみられる不審な設定 ～ MJS M&Aパートナーズに不正アクセス",
    "url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56983.html",
    "source": "ScanNetSecurity",
@@ -226,6 +281,175 @@
    "terms": [
     "IaaS・PaaS・SaaS",
     "委託先管理"
+   ]
+  },
+  {
+   "title": "フォーム入力された顧客の個人情報が流出 - 共立美容外科",
+   "url": "https://www.security-next.com/193449",
+   "source": "Security NEXT(ScanNetSecurityも報道)",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 3,
+   "summary": "共立美容外科は、ウェブサイトのサーバが第三者に侵害され、問い合わせ・予約フォームから連絡した顧客の個人情報が流出したと公表した。ScanNetSecurityによると対象は2,736名。",
+   "point": "Webフォームの入力内容がサーバに保存されていると、サイト侵害でそのまま流出する。美容医療の相談内容は特に機微な情報になりうる。",
+   "action": "フォームで受け取った情報を公開サーバに溜めず、速やかに別の安全な場所へ移す。CMSやプラグインの更新、WAFの導入を確認する。",
+   "terms": [
+    "WAF",
+    "パッチ管理"
+   ]
+  },
+  {
+   "title": "工場見学予約システムで予約者情報流出の可能性 - 三菱自動車",
+   "url": "https://www.security-next.com/193636",
+   "source": "Security NEXT",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 3,
+   "summary": "三菱自動車工業は、工場見学の予約に関連するシステムが侵害され、予約者の情報が流出した可能性があると公表した。",
+   "point": "見学予約のような周辺システムは本業のシステムより管理が手薄になりがちで、攻撃の入口になりやすい。",
+   "action": "予約者は同社を装った不審なメールや電話に注意する。企業は周辺システムも含めて資産を把握し、更新状況を管理する。",
+   "terms": [
+    "フィッシング",
+    "委託先管理"
+   ]
+  },
+  {
+   "title": "施設運営管理システムに不正アクセス、個人情報が流出 - ミズノ",
+   "url": "https://www.security-next.com/193768",
+   "source": "Security NEXT",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 3,
+   "summary": "ミズノとミズノスポーツサービスが運営するスポーツ施設のシステムが不正アクセスを受け、施設利用者の個人情報が流出したことがわかった。",
+   "point": "施設の会員・予約管理システムには氏名や連絡先がまとまって保存されており、侵害されると一度に多くの利用者に影響する。",
+   "action": "施設利用者は不審な連絡に注意し、同じパスワードを使い回していれば変更する。",
+   "terms": [
+    "パスワードリスト攻撃",
+    "フィッシング"
+   ]
+  },
+  {
+   "title": "イードのECシステム「marble ASP」に不正アクセス、クレジットカード情報流出の可能性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56975.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 3,
+   "summary": "イードは12月3日、同社が提供するECシステム「marble ASP」が不正アクセスを受け、クレジットカード情報が流出した可能性があると公表した。",
+   "point": "ASP型のECシステムは複数のショップが共通基盤を使うため、1か所の侵害が多くの店舗の利用者に波及しうる。",
+   "action": "該当ショップで買い物をした人はカード明細を確認し、不審な請求があればカード会社に連絡する。",
+   "terms": [
+    "サプライチェーン攻撃",
+    "委託先管理"
+   ]
+  },
+  {
+   "title": "日本アムウェイ会員向けサイト「amwaylive」に不正アクセス",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56974.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 3,
+   "summary": "日本アムウェイは11月27日、会員向けサイト「amwaylive」が不正アクセスを受けたと公表した。",
+   "point": "会員サイトへの不正アクセスは、他サイトから漏れたID・パスワードを試すリスト型攻撃が原因のことも多い。",
+   "action": "会員は同じパスワードを他サイトで使っていないか確認し、使える場合は多要素認証を有効にする。",
+   "terms": [
+    "パスワードリスト攻撃",
+    "多要素認証"
+   ]
+  },
+  {
+   "title": "U.S.M.Hの買い物アプリ「Scan＆Go ignica」に不正アクセス",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56971.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 3,
+   "summary": "ユナイテッド・スーパーマーケット・ホールディングスは11月12日、買い物アプリ「Scan＆Go ignica」のシステムが不正アクセスを受けたと公表した。",
+   "point": "スマホアプリの裏側にはAPIサーバがあり、アプリ利用者の情報はそこで管理される。API側の認証・認可の不備が狙われることがある。",
+   "action": "アプリ利用者は運営者からの案内を確認し、不審な連絡に注意する。",
+   "terms": [
+    "パスワードリスト攻撃",
+    "多要素認証"
+   ]
+  },
+  {
+   "title": "顧客データ基盤「Apache Unomi」に複数の脆弱性",
+   "url": "https://www.security-next.com/193782",
+   "source": "Security NEXT",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 3,
+   "summary": "オープンソースの顧客データプラットフォーム「Apache Unomi」に複数の脆弱性が見つかり、修正版が提供されている。",
+   "point": "顧客データ基盤には多くの個人情報が集まるため、脆弱性を突かれた場合の影響が大きい。",
+   "action": "Apache Unomiを利用している場合は修正版へ更新し、管理用APIを外部に公開していないか確認する。",
+   "terms": [
+    "パッチ管理",
+    "CVE"
+   ]
+  },
+  {
+   "title": "baserCMSに複数の脆弱性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56961.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 3,
+   "summary": "IPAとJPCERT/CCは11月26日、国産のオープンソースCMS「baserCMS」に複数の脆弱性があるとJVNで公表した。",
+   "point": "CMSは公開Webサイトで動くため、脆弱性があると改ざんや情報漏えいの入口になる。今号の共立美容外科のようなサイト侵害にもつながりうる。",
+   "action": "baserCMSの利用者はJVNの情報を確認し、修正版へ更新する。",
+   "terms": [
+    "JVN",
+    "パッチ管理"
+   ]
+  },
+  {
+   "title": "飲食チェーンの顧客や従業員の個人情報流出 - 安楽亭",
+   "url": "https://www.security-next.com/193696",
+   "source": "Security NEXT",
+   "date": "2026-12-03",
+   "cats": [
+    "now"
+   ],
+   "importance": 3,
+   "summary": "焼肉チェーンを展開する安楽亭は、第三者によってサーバが侵害され、顧客と従業員の個人情報が外部に流出したと公表した。",
+   "point": "顧客だけでなく従業員の情報も同じサーバにあったことで被害範囲が広がった。情報の置き場所を分けることも被害を小さくする手段になる。",
+   "action": "関係者は不審な連絡に注意する。企業は保存する個人情報を必要最小限にし、アクセス権限を見直す。",
+   "terms": [
+    "最小権限の原則",
+    "ログ管理"
+   ]
+  },
+  {
+   "title": "「エコ・アクション・ポイント」に不正アクセス、最大9.8万人の会員情報が漏えいした可能性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56956.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-03",
+   "cats": [
+    "now"
+   ],
+   "importance": 3,
+   "summary": "ティーエムエルデは11月24日、運営する「エコ・アクション・ポイント」が不正アクセスを受け、最大約9.8万人の会員情報が漏えいした可能性があると公表した。",
+   "point": "ポイントサービスは会員数が多く、侵害されると被害が大きくなりやすい。ポイントの不正利用にもつながる。",
+   "action": "会員はポイント残高や登録情報に不審な変更がないか確認し、パスワードを変更する。",
+   "terms": [
+    "パスワードリスト攻撃"
    ]
   },
   {
@@ -316,6 +540,179 @@
     "NULLポインタ参照",
     "JVN",
     "CVSS"
+   ]
+  },
+  {
+   "title": "NECネッツエスアイ委託先が運用する「SpeeCAN RAIDEN」への不正アクセス、漏えい調査・安全確認経て宮崎県国富町で再開へ",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56972.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 2,
+   "summary": "宮崎県国富町が利用する防災・防犯情報メールサービスの運営事業者が不正アクセスを受けた件で、漏えい調査と安全確認を経てサービスを再開する方向となった。",
+   "point": "自治体の住民向けサービスは委託先が運用していることが多く、委託先の侵害が自治体のサービス停止に直結する。",
+   "action": "自治体は委託先のセキュリティ対策と事故時の連絡体制を契約で確認しておく。",
+   "terms": [
+    "委託先管理",
+    "サプライチェーン攻撃"
+   ]
+  },
+  {
+   "title": "源内Webにサーバサイドリクエストフォージェリの脆弱性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56963.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 2,
+   "summary": "IPAとJPCERT/CCは11月25日、「源内Web」にサーバサイドリクエストフォージェリ(SSRF)の脆弱性があるとJVNで公表した。",
+   "point": "SSRFは、サーバに攻撃者が指定した宛先へ通信させる脆弱性。外部から直接届かない内部システムやクラウドのメタデータへ到達される恐れがある。",
+   "action": "利用者はJVNの情報に沿って更新する。サーバから内部ネットワークへの不要な通信を制限しておく。",
+   "terms": [
+    "SSRF",
+    "IMDS",
+    "JVN"
+   ]
+  },
+  {
+   "title": "Androidアプリ「東京消防庁公式アプリ」にパストラバーサルの脆弱性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56964.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 2,
+   "summary": "IPAとJPCERT/CCは11月26日、Androidアプリ「東京消防庁公式アプリ」にパストラバーサルの脆弱性があるとJVNで公表した。",
+   "point": "パストラバーサルは「../」などでファイルの場所を指定し、本来触れないファイルを読み書きさせる脆弱性。アプリ内のファイルが不正に扱われる恐れがある。",
+   "action": "アプリを最新版へ更新する。",
+   "terms": [
+    "ディレクトリトラバーサル",
+    "JVN"
+   ]
+  },
+  {
+   "title": "WTW-NEKO（みてるちゃん猫）にハードコードされた認証情報の使用の脆弱性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56965.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 2,
+   "summary": "IPAとJPCERT/CCは12月2日、「WTW-NEKO」にハードコードされた認証情報を使用している脆弱性があるとJVNで公表した。",
+   "point": "製品に固定のパスワードなどが埋め込まれていると、解析で一度知られれば同じ製品全てに不正ログインされうる。IoT機器で多い問題。",
+   "action": "利用者はJVNの情報に沿ってファームウェア等を更新し、機器をインターネットに直接公開しない。",
+   "terms": [
+    "ハードコードされた認証情報",
+    "JVN"
+   ]
+  },
+  {
+   "title": "EasyCTF 機能改善版に権限チェックの欠如の脆弱性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56966.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 2,
+   "summary": "IPAとJPCERT/CCは12月2日、「EasyCTF 機能改善版」に権限チェックが欠けている脆弱性があるとJVNで公表した。",
+   "point": "権限チェックの欠如は、ログインしていても本来許されない操作ができてしまう認可の不備。OWASP Top 10でも上位の問題。",
+   "action": "利用者はJVNの情報に沿って更新する。",
+   "terms": [
+    "アクセス制御の不備",
+    "権限昇格"
+   ]
+  },
+  {
+   "title": "Zoraxyに複数の脆弱性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56962.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-04",
+   "cats": [
+    "now"
+   ],
+   "importance": 2,
+   "summary": "IPAとJPCERT/CCは11月24日、「Zoraxy」に複数の脆弱性があるとJVNで公表した。",
+   "point": "通信の中継に使うソフトは外部からの通信を受ける位置にあるため、脆弱性が狙われやすい。",
+   "action": "利用者はJVNの情報に沿って修正版へ更新する。",
+   "terms": [
+    "リバースプロキシ",
+    "JVN"
+   ]
+  },
+  {
+   "title": "AIエージェント「Manus」で「MXC」が利用可能に、Windows 11の対応デバイスで／ローカルのコマンドをOSで隔離、サンドボックスの設定に管理者権限は不要",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2161833.html",
+   "source": "窓の杜",
+   "date": "2026-12-04",
+   "cats": [
+    "tech",
+    "defense"
+   ],
+   "importance": 2,
+   "summary": "汎用AIエージェント「Manus」が、Windows 11の対応デバイスで「Microsoft Execution Containers(MXC)」に対応した。AIが実行するローカルのコマンドをOSの機能で隔離でき、サンドボックスの設定に管理者権限は不要とされる。",
+   "point": "AIエージェントはPC上でコマンドを実行できるため、プロンプトインジェクションなどで誤った操作をさせられる危険がある。サンドボックスで実行範囲を区切れば被害を限定できる。",
+   "action": "AIエージェントにPC操作を任せる場合は、隔離環境で動かし、触れられるファイルや権限を最小限にする。",
+   "terms": [
+    "サンドボックス",
+    "AIエージェント",
+    "プロンプトインジェクション"
+   ]
+  },
+  {
+   "title": "USEN NETWORKSでメール誤送信、顧客情報を含むファイルを添付（リンク送信）",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56955.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-03",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "importance": 2,
+   "summary": "USEN NETWORKSは11月24日、顧客情報を含むファイルをメールで誤って送信した(リンク送信)と公表した。",
+   "point": "情報漏えいは攻撃だけでなく誤送信などの人的ミスでも起きる。リンク共有型の送信は、後からリンクを無効にできる点が利点。",
+   "action": "送信前の宛先確認や上長承認、一定時間の送信保留など、誤送信を防ぐ仕組みを導入する。",
+   "terms": [
+    "ソーシャルエンジニアリング"
+   ]
+  },
+  {
+   "title": "「Wireshark 5.0」が正式版に、配色テーマや「Lua」デバッガーを搭載／Windows版は「Windows 10 バージョン 21H2」「Windows Server 2022」以降が必要に",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2161698.html",
+   "source": "窓の杜",
+   "date": "2026-12-03",
+   "cats": [
+    "tech"
+   ],
+   "importance": 2,
+   "summary": "パケットキャプチャーツール「Wireshark 5.0.0」が12月2日に公開された。4.6に続くメジャーアップデートで、5.2のリリースまで少なくとも18カ月サポートされる。Windows版は動作要件が引き上げられた。",
+   "point": "Wiresharkはネットワークの通信を記録して中身を解析する定番ツールで、障害調査やインシデント対応、学習に使われる。",
+   "action": "利用者は新版への更新を検討する。古いWindowsで使っている場合は動作要件に注意する。",
+   "terms": [
+    "パケットキャプチャ",
+    "デジタルフォレンジック"
+   ]
+  },
+  {
+   "title": "AI が法律の「脆弱性」を大規模に洗い出せばソフトウェアのような混乱が法制度にも ～ スタンフォードの研究者が指摘",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56958.html",
+   "source": "ScanNetSecurity",
+   "date": "2026-12-03",
+   "cats": [
+    "tech"
+   ],
+   "importance": 2,
+   "summary": "スタンフォードの研究者が、AIモデルが法令の抜け穴を大規模に洗い出せるようになれば、ソフトウェアの脆弱性で起きている混乱が法制度にも及びかねないと指摘した。",
+   "point": "AIによる脆弱性探索の高速化は、ソフトウェアでは報告や修正が追いつかない問題を生んでいる。同じ構図が他分野にも広がりうるという問題提起。",
+   "action": "AIで発見が加速する前提で、脆弱性の受付・トリアージ・修正の体制を見直しておく。",
+   "terms": [
+    "AIエージェント",
+    "CVE"
    ]
   }
  ]
