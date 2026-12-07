@@ -1,0 +1,47 @@
+{
+ "at": "2026-12-07T21:36",
+ "new_items": 129,
+ "inbox": 129,
+ "sources": [
+  {
+   "name": "サイバーセキュリティ.com",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "Security NEXT",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "ScanNetSecurity",
+   "ok": true,
+   "count": 35
+  },
+  {
+   "name": "IPA",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "JPCERT/CC",
+   "ok": true,
+   "count": 0
+  },
+  {
+   "name": "窓の杜",
+   "ok": true,
+   "count": 56
+  },
+  {
+   "name": "piyolog",
+   "ok": true,
+   "count": 4
+  },
+  {
+   "name": "JVN",
+   "ok": true,
+   "count": 4
+  }
+ ]
+}
