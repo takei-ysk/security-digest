@@ -1,0 +1,755 @@
+{
+ "created_at": "2026-12-06T20:30",
+ "date": "2026-12-06",
+ "highlights": [
+  "Movable TypeのOSコマンドインジェクション、vCenterの認証回避、Acronisのバックアップ製品の脆弱性は、いずれも実際の悪用が確認済み。使っていれば最優先で更新を",
+  "楽天証券(441万件)やアララメッセージ(8,203万件)の漏えいは、どちらもSQLインジェクションが起点。マーケティングツールKARTEへの不正アクセスでは、みずほ銀行・エポスカードなど複数社に影響が広がった",
+  "AIの影響が加速:AI企業による暗号解析の進展で耐量子暗号への移行が前倒しに。AIエージェントを使った高速・大規模な攻撃にも米当局が警鐘"
+ ],
+ "items": [
+  {
+   "action": "修正版に更新する。すぐ更新できなければ公式の回避策を実施し、サーバに不審なファイルやプロセスがないか確認する。",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "date": "2026-12-01",
+   "importance": 5,
+   "point": "入力値がOSのコマンドとして解釈されるOSコマンドインジェクション。認証不要で外から狙えるため被害が大きい。JPCERT/CCも注意喚起を出した。",
+   "source": "窓の杜(JPCERT/CC・JVNも注意喚起)",
+   "summary": "ブログ・CMSのMovable Typeで、インストールウィザードを通じて認証なしにOSコマンドを実行される脆弱性が見つかった。すでに攻撃が観測され、サポート終了版も影響を受ける。CVSS 4.0の基本値は9.3。",
+   "terms": [
+    "OSコマンドインジェクション",
+    "CVSS 4.0",
+    "注意喚起"
+   ],
+   "title": "「Movable Type」に“緊急”のOSコマンドインジェクション脆弱性 ～すでに攻撃を観測",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2160788.html"
+  },
+  {
+   "action": "修正版を適用し、管理画面をインターネットや一般利用者のネットワークから切り離す。不審な管理者アカウントがないか確認する。",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "date": "2026-12-04",
+   "importance": 5,
+   "point": "vCenterを乗っ取られると、配下の仮想マシンをまとめて操作・暗号化される。ランサムウェア攻撃者に狙われやすい管理基盤。",
+   "source": "ScanNetSecurity",
+   "summary": "仮想基盤を管理するvCenter Serverで使われるディレクトリサービスに認証回避の脆弱性があり、攻撃者による悪用が確認された。IPAも注意を呼びかけている。",
+   "terms": [
+    "認証回避",
+    "vCenter",
+    "脅威アクター"
+   ],
+   "title": "VMware vCenter Server にVMware Directory Serviceにおける認証回避の脆弱性、脅威アクターによる悪用を確認",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56960.html"
+  },
+  {
+   "action": "利用していれば修正版へ更新し、バックアップの改ざんや削除がないか確認する。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-04",
+   "importance": 5,
+   "point": "バックアップ製品は管理者権限で動き、復旧の最後の砦でもあるため、攻撃者が最初に無力化を狙う対象になる。",
+   "source": "Security NEXT",
+   "summary": "Webホスティング環境向けのAcronisのバックアップ製品に脆弱性が見つかり、すでに標的型攻撃で悪用されている。",
+   "terms": [
+    "標的型攻撃",
+    "バックアップ"
+   ],
+   "title": "Acronisのバックアップ製品に脆弱性 - 標的型攻撃で悪用も",
+   "url": "https://www.security-next.com/193746"
+  },
+  {
+   "action": "SQLはプレースホルダで組み立てる。WAFの適用範囲と設定を定期的に棚卸しし、本番データを検証環境などに置かない。",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "date": "2026-12-06",
+   "importance": 4,
+   "point": "アプリの脆弱性、WAFの設定、データの置き方という複数の防御が同時に破れた例。WAFは修正の代わりではなく、設定漏れがあれば守れない。",
+   "source": "サイバーセキュリティ.com",
+   "summary": "楽天証券の顧客情報漏えいの第三報で、原因がSQLインジェクションに加え、WAFの設定漏れと本番データの扱いの問題だったと公表された。漏えい件数は441万件のまま。",
+   "terms": [
+    "SQLインジェクション",
+    "WAF",
+    "多層防御"
+   ],
+   "title": "楽天証券の441万件漏えい 原因はSQLインジェクションとWAF設定漏れと判明",
+   "url": "https://cybersecurity-jp.com/news/119865"
+  },
+  {
+   "action": "委託先の脆弱性診断の実施状況を確認する。漏えいしたアドレスを狙うフィッシングに注意を促す。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-05",
+   "importance": 4,
+   "point": "メール配信サービスは多くの企業の顧客アドレスを預かるため、1社の侵害が委託元全体に波及する(サプライチェーンのリスク)。",
+   "source": "サイバーセキュリティ.com",
+   "summary": "メール配信サービス「アララメッセージ」への不正アクセスについて外部調査の結果が公表され、侵入の起点がSQLインジェクションで、約8,203万件のメールアドレスが漏えいしたことが確定した。",
+   "terms": [
+    "SQLインジェクション",
+    "委託先管理"
+   ],
+   "title": "アララメッセージへの不正アクセスはSQLインジェクションが起点でメール8203万件漏えい確定",
+   "url": "https://cybersecurity-jp.com/news/119850"
+  },
+  {
+   "action": "利用中のSaaSに渡している個人情報の範囲を最小にし、事業者の事故報告の連絡体制を確認する。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-01",
+   "importance": 4,
+   "point": "自社が直接攻撃されなくても、利用しているSaaSが侵害されると情報が漏れる。同じツールを使う複数社に同時に影響が出るのが特徴。",
+   "source": "ScanNetSecurity",
+   "summary": "プレイドが提供するマーケティング支援ツールKARTEへの不正アクセスにより、みずほ銀行の一部顧客や、丸井グループのエポスカード利用者の個人情報が漏えいした。",
+   "terms": [
+    "SaaS",
+    "サプライチェーン攻撃"
+   ],
+   "title": "みずほ銀行・エポスカードなどで顧客情報漏えい ～ マーケティング支援ツール「KARTE」に不正アクセス",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/01/56940.html"
+  },
+  {
+   "action": "Djangoを使っていれば修正版へ更新する。使っているライブラリとバージョンを把握しておく(SBOM)。",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "date": "2026-12-03",
+   "importance": 4,
+   "point": "フレームワークの脆弱性は、それを使う全てのWebアプリに影響する。名前が付くほどの脆弱性は攻撃も早く始まりやすい。",
+   "source": "窓の杜(Security NEXTも報道)",
+   "summary": "PythonのWebフレームワークDjangoに、リモートでコードを実行されるおそれがある「Django4Shell」を含む7件の脆弱性が見つかり、修正版が公開された。",
+   "terms": [
+    "リモートコード実行",
+    "フレームワーク",
+    "SBOM"
+   ],
+   "title": "「Django」に「Django4Shell」など7件の脆弱性 - 修正版公開",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2161417.html"
+  },
+  {
+   "action": "Chromeを再起動して最新版にする。会社では更新の適用状況を管理する。",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "date": "2026-12-02",
+   "importance": 4,
+   "point": "ブラウザはWebページという外部の入力を常に処理するため、脆弱性が狙われやすい。修正件数が多い月は特に早めの更新が大切。",
+   "source": "Security NEXT(窓の杜も報道)",
+   "summary": "Googleがブラウザ「Chrome」の更新を公開し、229件の脆弱性を修正した。うち21件は最も深刻な「クリティカル」と評価されている。",
+   "terms": [
+    "クリティカル",
+    "パッチ管理"
+   ],
+   "title": "「Chrome」が脆弱性229件を修正 - 21件が「クリティカル」",
+   "url": "https://www.security-next.com/193637"
+  },
+  {
+   "action": "OSのパッケージ更新を適用する。組込み機器や製品は、各メーカーの対応状況を確認する。",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "date": "2026-12-02",
+   "importance": 4,
+   "point": "OpenSSLはWebサーバや多くの製品に組み込まれており、自分で入れた覚えがなくても使っていることが多い。",
+   "source": "窓の杜(JVN・JPCERT/CCも公表)",
+   "summary": "暗号ライブラリOpenSSLの修正版が公開され、12月1日に公表された4件と、11月に公表済みの12件の脆弱性に対処した。",
+   "terms": [
+    "OpenSSL",
+    "暗号ライブラリ"
+   ],
+   "title": "「OpenSSL」の修正版が公開、最大16件の脆弱性に対処",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2161045.html"
+  },
+  {
+   "action": "該当サービスを使っていれば、APIキー・シークレットを再発行し、アクセスログを確認する。",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "date": "2026-12-06",
+   "importance": 4,
+   "point": "クラウド側で修正されても、それまでに漏れたかもしれないキーやシークレットは利用者が自分で入れ替える必要がある(責任共有モデル)。",
+   "source": "サイバーセキュリティ.com",
+   "summary": "MicrosoftがAzure API Management Classicの認可の不備を公表した。11月19日に緩和策を適用済みだが、それ以前に悪用されていたため、利用者は秘密情報の再発行が求められる。",
+   "terms": [
+    "認可",
+    "シークレット",
+    "責任共有モデル"
+   ],
+   "title": "Azure API Management Classicで脆弱性悪用 秘密情報の再発行を",
+   "url": "https://cybersecurity-jp.com/news/119887"
+  },
+  {
+   "action": "カーネルを更新する。使っていないIPv6を無効にするか、IPv6にもIPv4と同じFW規則を設定する。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-06",
+   "importance": 4,
+   "point": "ステートフルなFWは接続状態を管理するconntrackに頼っている。IPv4だけを想定した設定ではIPv6の抜け道に気付きにくい。",
+   "source": "サイバーセキュリティ.com",
+   "summary": "Linuxカーネルの通信の状態を追跡する機能(conntrack)に、認証なしでIPv6経由でファイアウォールの規則をすり抜けられる脆弱性が見つかった。",
+   "terms": [
+    "conntrack",
+    "ステートフルインスペクション",
+    "IPv6"
+   ],
+   "title": "LinuxカーネルのconntrackにIPv6経由でFW規則を回避される脆弱性",
+   "url": "https://cybersecurity-jp.com/news/119886"
+  },
+  {
+   "action": "利用していれば修正の適用計画を立てる。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-04",
+   "importance": 3,
+   "point": "基幹システムで使われることが多く、停止を伴う更新は計画が必要になる。",
+   "source": "Security NEXT",
+   "summary": "IBMのUNIX系OS「AIX」と、仮想化の基盤PowerVM Virtual I/O Serverに脆弱性が見つかり、うち2件はクリティカル。修正が公開された。",
+   "terms": [
+    "クリティカル"
+   ],
+   "title": "IBM「AIX」「PowerVM VIOS」に脆弱性 - 「クリティカル」2件",
+   "url": "https://www.security-next.com/193754"
+  },
+  {
+   "action": "修正版へ更新し、CI/CDの管理画面へのアクセスを制限する。ビルド成果物に署名して検証する。",
+   "cats": [
+    "now",
+    "tech"
+   ],
+   "date": "2026-12-03",
+   "importance": 4,
+   "point": "CI/CDが改ざんされると、正規の配布物にマルウェアが混入する(ソフトウェアサプライチェーン攻撃)。",
+   "source": "Security NEXT",
+   "summary": "JetBrainsのCI/CDツールTeamCityに、機密情報の漏えいやビルド成果物の改ざんにつながるおそれのある脆弱性が見つかった。",
+   "terms": [
+    "CI/CD",
+    "サプライチェーン攻撃",
+    "コード署名"
+   ],
+   "title": "「TeamCity」に深刻な脆弱性 - ビルド成果物改ざんのおそれ",
+   "url": "https://www.security-next.com/193718"
+  },
+  {
+   "action": "利用していれば修正版へ更新する。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-03",
+   "importance": 3,
+   "point": "セキュリティ製品自体も高い権限で動くソフトウェアであり、脆弱性があれば攻撃の入口になる。",
+   "source": "Security NEXT",
+   "summary": "WatchGuardのエンドポイント保護製品に29件の脆弱性が見つかり、遠隔から任意のコードを実行されるおそれがある。",
+   "terms": [
+    "EDR",
+    "リモートコード実行"
+   ],
+   "title": "WatchGuardのエンドポイント保護製品に深刻な脆弱性",
+   "url": "https://www.security-next.com/193697"
+  },
+  {
+   "action": "利用していれば更新し、管理画面へのアクセス元を限定する。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-02",
+   "importance": 3,
+   "point": "ネットワーク管理製品は全ての機器の設定を握るため、侵害されると影響が広い。",
+   "source": "Security NEXT",
+   "summary": "HPEのネットワーク管理製品HPE Networking Central On-Premisesに、クリティカル12件を含む脆弱性が見つかり、修正版が公開された。",
+   "terms": [
+    "ネットワーク管理"
+   ],
+   "title": "HPE Networking COPに複数の脆弱性 - クリティカルが12件",
+   "url": "https://www.security-next.com/193627"
+  },
+  {
+   "action": "アプリを最新版に更新する。不審なリンクを開かない。",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "date": "2026-12-04",
+   "importance": 4,
+   "point": "スマホアプリが外部からのリンク(URLスキーム等)を受け付ける機能は、入力値の検証が甘いと攻撃の入口になる。",
+   "source": "ScanNetSecurity",
+   "summary": "マイナアプリ(旧マイナポータルアプリ)に、受け付ける入力の制限が不十分な脆弱性が複数あり、細工したリンクを開くとマイナンバーカードの情報を盗まれるおそれがあるとしてJVNで公表された。",
+   "terms": [
+    "JVN",
+    "ディープリンク",
+    "入力値検証"
+   ],
+   "title": "デジタル庁「マイナアプリ」に複数の脆弱性、不正リンク経由でマイナンバーカード情報窃取のおそれ",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/04/56970.html"
+  },
+  {
+   "action": "会員は不審なメール・SMSに注意し、パスワードを使い回していれば変更する。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-04",
+   "importance": 3,
+   "point": "カード会社の会員サイトは、流出した情報を使ったフィッシングにつながりやすい。",
+   "source": "Security NEXT",
+   "summary": "JR東日本グループのビューカードは、会員サイト「VIEW's NET」が不正アクセスを受け、一部会員の個人情報が流出したと公表した。",
+   "terms": [
+    "不正アクセス",
+    "フィッシング"
+   ],
+   "title": "JR東日本グループのビューカード会員サイトで個人情報流出",
+   "url": "https://www.security-next.com/193707"
+  },
+  {
+   "action": "取引先として連絡を受けたら、なりすましメールや請求書詐欺に注意する。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-06",
+   "importance": 3,
+   "point": "調査が進むと影響範囲が広がるのはよくあること。第一報では確定したことと未確認のことを分けて伝える。",
+   "source": "サイバーセキュリティ.com",
+   "summary": "ZOZOは不正アクセスによる情報漏えいの第二報で、11月に公表した顧客情報に加え、取引先3,324社と従業員の情報も対象になったと明らかにした。",
+   "terms": [
+    "インシデント報告",
+    "第二報"
+   ],
+   "title": "ZOZOが情報漏えいの第二報、取引先3,324社と従業員の情報も対象に",
+   "url": "https://cybersecurity-jp.com/news/119867"
+  },
+  {
+   "action": "リポジトリに秘密情報を置かない。GitHubのアクセストークンや多要素認証の設定を見直す。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-06",
+   "importance": 3,
+   "point": "開発環境(ソースコードのリポジトリ)に認証情報や顧客情報が置かれていると、そこから被害が広がる。",
+   "source": "サイバーセキュリティ.com",
+   "summary": "WAFサービスを提供するサイバーセキュリティクラウドは、GitHubの開発環境への不正アクセスの第二報で、影響を受けたおそれのある範囲に現在・過去の契約企業の担当者や一部の販売代理店も含まれると公表した。",
+   "terms": [
+    "GitHub",
+    "シークレット管理"
+   ],
+   "title": "サイバーセキュリティクラウドの不正アクセス第二報 契約企業担当者の情報漏えいのおそれ",
+   "url": "https://cybersecurity-jp.com/news/119866"
+  },
+  {
+   "action": "管理画面のアクセス元制限と多要素認証を確認する。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-05",
+   "importance": 3,
+   "point": "管理者向けの機能や画面が狙われた例。管理機能は外部から使えないようにし、強い認証をかけることが基本。",
+   "source": "サイバーセキュリティ.com",
+   "summary": "バリューHRは、健診予約システムの管理者向け機能を通じて、12万8,926人分の健診予約の情報が漏えいしたことを確認した。第一報では可能性の段階だった。",
+   "terms": [
+    "管理画面",
+    "多要素認証"
+   ],
+   "title": "バリューHRの健診予約システムで不正アクセス、12万8,926人分が漏えい",
+   "url": "https://cybersecurity-jp.com/news/119848"
+  },
+  {
+   "action": "会員はパスワードの使い回しを解消し、不審な連絡に注意する。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-05",
+   "importance": 3,
+   "point": "第一報の「可能性」が調査で「確認」に変わった例。",
+   "source": "サイバーセキュリティ.com",
+   "summary": "ミンカブは資産管理サービス「みんかぶアセットプランナー」への不正アクセスで、15万2,924会員の情報が漏えいしたことを確認した。",
+   "terms": [
+    "不正アクセス"
+   ],
+   "title": "ミンカブのアセプラで不正アクセス、15万2,924会員の情報漏えいを確認",
+   "url": "https://cybersecurity-jp.com/news/119849"
+  },
+  {
+   "action": "業務上ありえないデータや操作を検知する仕組み(しきい値・アラート)を考える。",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "date": "2026-12-02",
+   "importance": 3,
+   "point": "ログの監視だけでなく、業務データの「おかしさ」に気付くことも侵入の発見につながる。",
+   "source": "ScanNetSecurity",
+   "summary": "モスフードサービスは、ネット注文の管理システムへの不正アクセスにより最大10万件の情報が漏えいした可能性があると公表した。異常な予約データの登録に気付いたことが発見のきっかけだった。",
+   "terms": [
+    "検知",
+    "異常検知"
+   ],
+   "title": "異常な予約データの登録で不正アクセスが発覚、「モスのネット注文」で最大10万件漏えいの可能性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56947.html"
+  },
+  {
+   "action": "同じサーバで動いているソフトを棚卸しし、不要なものは削除、必要なものは更新する。",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "date": "2026-12-02",
+   "importance": 3,
+   "point": "本体のECサイトではなく、同じサーバにあった別のソフトが入口になった。不要なソフトや古いソフトが同居していると全体が危険になる。",
+   "source": "ScanNetSecurity",
+   "summary": "古着通販のRAGTAG Onlineへの不正アクセスで、延べ約120万件の情報が流出した可能性がある。同じ環境で動いていたブログ用ソフトの脆弱性が侵入経路とみられる。",
+   "terms": [
+    "攻撃対象領域",
+    "棚卸し"
+   ],
+   "title": "同環境のブログ用ソフトの脆弱性を悪用か ～「RAGTAG Online」で延べ約120万件流出の可能性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56948.html"
+  },
+  {
+   "action": "該当する担当者はパスワードを変更し、同じパスワードを使っている他サービスも変える。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-03",
+   "importance": 3,
+   "point": "パスワードが漏れると、使い回している他のサービスにも不正ログインされる(パスワードリスト攻撃)。",
+   "source": "ScanNetSecurity",
+   "summary": "Dynabookは「保守パック Web」のサーバへの不正アクセスで、契約企業などの担当者情報とパスワード約23万件が漏えいした可能性があると公表した。",
+   "terms": [
+    "パスワードリスト攻撃",
+    "ハッシュ化"
+   ],
+   "title": "Dynabook「保守パック Web」に不正アクセス、約23万件の担当者情報・パスワードが漏えいの可能性",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56957.html"
+  },
+  {
+   "action": "公式ストア以外からアプリを入れない。団体からの連絡は公式サイトで真偽を確かめる。",
+   "cats": [
+    "now",
+    "tech",
+    "defense"
+   ],
+   "date": "2026-12-04",
+   "importance": 3,
+   "point": "セキュリティ対策を口実にする手口は、慎重な人ほど引っかかりやすいソーシャルエンジニアリング。",
+   "source": "Security NEXT",
+   "summary": "フィッシング対策協議会を装い、「フィッシング対策のため」としてスマホに不正なアプリを入れさせようとするメッセージが確認され、協議会が注意を呼びかけている。",
+   "terms": [
+    "ソーシャルエンジニアリング",
+    "フィッシング"
+   ],
+   "title": "フィッシング対策を口実に「不正アプリ」を導入させる攻撃",
+   "url": "https://www.security-next.com/193776"
+  },
+  {
+   "action": "自社で使っている暗号方式と証明書の一覧を作り、移行計画の準備を始める。",
+   "cats": [
+    "tech",
+    "defense"
+   ],
+   "date": "2026-12-06",
+   "importance": 4,
+   "point": "暗号の安全性は「計算に時間がかかること」に頼っている。AIや量子計算機がその前提を崩すと、暗号の移行(暗号の俊敏性)が必要になる。",
+   "source": "piyolog(Security NEXTも関連報道)",
+   "summary": "OpenAIとAnthropicが、暗号の弱点をそれぞれ独自に見つけたと12月5日に公表した。各国政府やブラウザ、認証局が耐量子暗号への移行を前倒しする動きをまとめた記事。米政府も、AIの進化が既存の暗号の安全性に影響するとの共同声明を出している。",
+   "terms": [
+    "耐量子暗号",
+    "暗号の俊敏性",
+    "公開鍵暗号"
+   ],
+   "title": "AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337"
+  },
+  {
+   "action": "パッチ適用の期限を短くし、検知から初動までの手順を自動化・訓練しておく。",
+   "cats": [
+    "tech",
+    "defense"
+   ],
+   "date": "2026-12-03",
+   "importance": 4,
+   "point": "攻撃が速くなると、脆弱性の公表から悪用までの時間が短くなる。人手の対応だけでは間に合わなくなる。",
+   "source": "Security NEXT",
+   "summary": "米CISAは、AIエージェントを使ったサイバー攻撃について注意を呼びかけた。手口そのものは従来と大きく変わらないが、攻撃の速度と規模が大きく増すとして、多層防御とインシデント対応の強化を求めている。",
+   "terms": [
+    "AIエージェント",
+    "多層防御",
+    "CISA"
+   ],
+   "title": "AI自動化でサイバー攻撃が高速大規模化 - 米当局が警鐘",
+   "url": "https://www.security-next.com/193679"
+  },
+  {
+   "action": "外部からの大量・高速な探索を検知できるか、ログ監視の仕組みを確認する。",
+   "cats": [
+    "now",
+    "tech"
+   ],
+   "date": "2026-12-05",
+   "importance": 3,
+   "point": "AIエージェントが自分で偵察・探索を進める攻撃が実際に観測され始めている。",
+   "source": "piyolog",
+   "summary": "2026年10月下旬から11月にかけて、自律型AIエージェントによるPerplexityの基盤への探索が検知され、封じ込められた件のまとめ。別の2社を標的にした作戦用のサーバも見つかったとされる。",
+   "terms": [
+    "自律型AIエージェント",
+    "偵察"
+   ],
+   "title": "Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943"
+  },
+  {
+   "action": "業務端末はMDMで入れられるアプリを制限する。アプリが求める権限を確認する。",
+   "cats": [
+    "tech"
+   ],
+   "date": "2026-12-04",
+   "importance": 3,
+   "point": "公式ストアの審査を通ったアプリでも安全とは限らない。権限の要求が機能に見合っているかが見分けるポイント。",
+   "source": "piyolog",
+   "summary": "イタリアの利用者を狙ったスパイウェアUltraMobの解析のまとめ。iOS版はApp Store上の回線診断アプリを装い、Android版は偽のサポートサイトからインストールさせていた。",
+   "terms": [
+    "スパイウェア",
+    "MDM"
+   ],
+   "title": "App Storeで見つかったスパイウェアUltraMobについてまとめてみた",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241"
+  },
+  {
+   "action": "EDRで不審な振る舞い(外部への通信、権限昇格)を監視する。",
+   "cats": [
+    "tech"
+   ],
+   "date": "2026-12-04",
+   "importance": 3,
+   "point": "マルウェアが状況に応じて手口を変えると、決まったパターン(シグネチャ)での検知が難しくなる。振る舞い検知の重要性が増す。",
+   "source": "piyolog",
+   "summary": "Unit 42が解析した、Python製のWindows向け遠隔操作型マルウェア(RAT)のまとめ。大規模言語モデルを使って攻撃の手口を選ぶ点が特徴とされる。",
+   "terms": [
+    "RAT",
+    "LLM",
+    "振る舞い検知"
+   ],
+   "title": "LLMに攻撃方法を選ばせるRAT「Neural Override」についてまとめてみた",
+   "url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906"
+  },
+  {
+   "action": "AIを組み込んだ自動化には最小限の権限だけを与え、外部入力を信用しない。",
+   "cats": [
+    "tech"
+   ],
+   "date": "2026-12-03",
+   "importance": 3,
+   "point": "AIに外部からの入力(誰でも書ける課題の本文)を処理させると、そこに仕込んだ指示で操られる(プロンプトインジェクション)おそれがある。",
+   "source": "Security NEXT",
+   "summary": "GitHub Actions上でGemini CLIを使って自動で課題を仕分けする仕組みに深刻な脆弱性があったと、Google Cloudが公表した。5月に修正済み。",
+   "terms": [
+    "プロンプトインジェクション",
+    "GitHub Actions",
+    "最小権限"
+   ],
+   "title": "「Gemini CLI」の自動トリアージに深刻な脆弱性 - 5月に修正",
+   "url": "https://www.security-next.com/193685"
+  },
+  {
+   "action": "Metabaseを使っていれば修正版であることを確認する。",
+   "cats": [
+    "tech"
+   ],
+   "date": "2026-12-02",
+   "importance": 3,
+   "point": "ログイン前に使えるパスワードリセット機能は、認証なしで攻撃できる入口になりやすい。",
+   "source": "ScanNetSecurity",
+   "summary": "データ分析ツールMetabaseのパスワードリセット機能にあったSQLインジェクションの技術解説。攻撃コードが公開されている。脆弱性は2026年8月に修正済み。",
+   "terms": [
+    "SQLインジェクション",
+    "エクスプロイト"
+   ],
+   "title": "Metabase のパスワードリセット機能における SQL Injection の脆弱性(Scan Tech Report)",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56950.html"
+  },
+  {
+   "action": "参考情報。自社の開発でも静的解析やAIによるレビューの活用を検討する。",
+   "cats": [
+    "tech",
+    "defense"
+   ],
+   "date": "2026-12-02",
+   "importance": 2,
+   "point": "守る側もAIで脆弱性を探し始めている。発見される脆弱性の数が増え、修正が追いつかない課題も出ている。",
+   "source": "ScanNetSecurity",
+   "summary": "Oktaが、最先端のAIモデルを使って大量のソースコードから脆弱性を探す仕組みを作った取組みと、人が協力する上での学びを紹介している。",
+   "terms": [
+    "静的解析",
+    "脆弱性診断"
+   ],
+   "title": "Okta Blog 最先端AIモデルを用いた脆弱性探索パイプライン構築と人との協調",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/02/56949.html"
+  },
+  {
+   "action": "使っているオープンソースの保守状況(更新頻度、対応の速さ)も選定基準にする。",
+   "cats": [
+    "tech"
+   ],
+   "date": "2026-12-02",
+   "importance": 2,
+   "point": "AIによる脆弱性の発見が増え、オープンソースの開発者の対応力が限界に近づいている。",
+   "source": "窓の杜",
+   "summary": "GitHubの非公開脆弱性報告機能への報告が2026年は8月までで前年の8.4倍に急増し、4万件超が未対応のまま残っている。",
+   "terms": [
+    "トリアージ",
+    "オープンソース"
+   ],
+   "title": "「GitHub」への非公開脆弱性報告が急増、トリアージが追いつかず",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2161158.html"
+  },
+  {
+   "action": "パッケージは信頼できるものを選び、バージョンを固定して導入する。",
+   "cats": [
+    "defense"
+   ],
+   "date": "2026-12-01",
+   "importance": 2,
+   "point": "パッケージの配布基盤は、マルウェア入りのパッケージを紛れ込ませる攻撃に狙われている。",
+   "source": "窓の杜",
+   "summary": "Pythonソフトウェア財団が、AIによる脆弱性の急増に備えたPythonとPyPIのセキュリティ計画を公表した。マルウェアの自動隔離や耐量子暗号への移行準備など4分野に注力する。",
+   "terms": [
+    "PyPI",
+    "パッケージ"
+   ],
+   "title": "「Python」と「PyPI」のセキュリティロードマップが公開",
+   "url": "https://forest.watch.impress.co.jp/docs/news/2160693.html"
+  },
+  {
+   "action": "DMARCのレポートで正規の送信元を確認したうえで、quarantine、rejectへ段階的に強める。",
+   "cats": [
+    "defense"
+   ],
+   "date": "2026-12-03",
+   "importance": 2,
+   "point": "DMARCはSPF・DKIMの結果を使って、なりすましメールをどう扱うかを受信側に指示する仕組み。noneのままでは監視だけで、なりすましは届いてしまう。",
+   "source": "ScanNetSecurity",
+   "summary": "日経225企業のドメインを調べたところ、75%以上がDMARCのポリシーを「none」(何もしない)のままにしていた。",
+   "terms": [
+    "DMARC",
+    "SPF",
+    "DKIM"
+   ],
+   "title": "依然として75%以上のドメインがnone設定 ～ 日経225企業のDMARC導入実態調査",
+   "url": "https://scan.netsecurity.ne.jp/article/2026/12/03/56952.html"
+  },
+  {
+   "action": "自社の資産台帳と照らし合わせ、該当する製品があれば更新を計画する。",
+   "cats": [
+    "now",
+    "defense"
+   ],
+   "date": "2026-12-02",
+   "importance": 3,
+   "point": "1週間分の主要な脆弱性を一度に確認できる。自社で使っている製品がないか毎週見る習慣が役に立つ。",
+   "source": "JPCERT/CC",
+   "summary": "今週のWeekly Reportで、GeoServer、Drupal core、Jenkinsプラグイン、Mozilla製品、Apache Tomcat、VMware製品、Adobe製品、Elastic製品などの脆弱性がまとめて紹介された。",
+   "terms": [
+    "Weekly Report",
+    "資産管理"
+   ],
+   "title": "JPCERT/CC Weekly Report(2026-12-02):GeoServer、Drupal、Jenkinsプラグイン、Tomcatなどに脆弱性",
+   "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html"
+  },
+  {
+   "action": "ファームウェアを更新し、自動更新を有効にする。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-04",
+   "importance": 3,
+   "point": "家庭や小規模事務所のルータは更新されないまま放置されやすく、ボットネットに取り込まれる原因になる。",
+   "source": "JVN",
+   "summary": "TP-Linkのメッシュ無線LANルータDeco BE68に、OSコマンドインジェクションの脆弱性があるとJVNで公表された。",
+   "terms": [
+    "OSコマンドインジェクション",
+    "IoT",
+    "ボットネット"
+   ],
+   "title": "TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性",
+   "url": "https://jvn.jp/vu/JVNVU93684101/"
+  },
+  {
+   "action": "修正版へ更新する。サーバから内部ネットワークへの不要な通信を制限する。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-03",
+   "importance": 3,
+   "point": "SSRFはサーバに攻撃者の指定したURLへアクセスさせ、内部のシステムに届かせる攻撃。支援士試験でも頻出。",
+   "source": "JVN",
+   "summary": "自治体などで使われるCMSのSHIRASAGIに、サーバサイドリクエストフォージェリ(SSRF)の脆弱性があるとJVNで公表された。",
+   "terms": [
+    "SSRF",
+    "CMS"
+   ],
+   "title": "SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性",
+   "url": "https://jvn.jp/jp/JVN12986769/"
+  },
+  {
+   "action": "修正版へ更新する。",
+   "cats": [
+    "now"
+   ],
+   "date": "2026-12-02",
+   "importance": 2,
+   "point": "認可の不備は、ログインしている利用者が本来見られない情報にアクセスできてしまう脆弱性。ツールの自動診断では見つけにくい。",
+   "source": "JVN",
+   "summary": "社内Wikiツールの GROWI に、権限の確認が欠けている脆弱性があるとJVNで公表された。",
+   "terms": [
+    "認可",
+    "アクセス制御"
+   ],
+   "title": "GROWIにおける権限チェックの欠如の脆弱性",
+   "url": "https://jvn.jp/jp/JVN78644665/"
+  }
+ ],
+ "period": "2026-12-01〜12-06",
+ "sources": [
+  {
+   "name": "サイバーセキュリティ.com",
+   "ok": true
+  },
+  {
+   "name": "Security NEXT",
+   "ok": true
+  },
+  {
+   "name": "ScanNetSecurity",
+   "ok": true
+  },
+  {
+   "name": "IPA",
+   "ok": true
+  },
+  {
+   "name": "JPCERT/CC",
+   "ok": true
+  },
+  {
+   "name": "窓の杜",
+   "ok": true
+  },
+  {
+   "name": "piyolog",
+   "ok": true
+  },
+  {
+   "name": "JVN",
+   "ok": true
+  }
+ ]
+}
