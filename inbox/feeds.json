@@ -1,6 +1,86 @@
 {
-"updated": "2026-12-08T15:45",
+"updated": "2026-12-09T05:23",
 "items": [
+{
+"source": "piyolog",
+"title": "HashiCorpのCIシステムへの不正アクセスについてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/022737",
+"date": "2026-12-09T02:27",
+"summary": "2026年12月8日、HashiCorpは同社のCIシステムで12月5日に不審な活動の可能性を把握し、調査を進めていると公表しました。ここでは関連する情報をまとめます。 CIの調査と新規リリースの制限 HashiCorpは12月5日、CIシステムに関する不審な活動の可能性を把握し、調査を開始して封じ込めの措置をとった。12月8日3時51分(日本時間)にセキュリティ情報「HCSEC-2026-64」で公表。調査の範囲には、ソフトウェアのビ",
+"fetched_at": "2026-12-09T05:23"
+},
+{
+"source": "piyolog",
+"title": "NHN テコラスの管理サーバーへの不正アクセスについてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
+"date": "2026-12-09T00:40",
+"summary": "2026年12月7日、NHN テコラスはデータセンター内で運用している管理サーバーに第三者による不正なアクセスの痕跡を確認したと公表しました。ここでは関連する情報をまとめます。 一部の顧客環境でも不正アクセスを確認 NHN テコラスはデータセンター事業を手掛け、物理サーバーのフルマネージド型ホスティング「DATAHOTEL」などを提供する(出典: 14)。 12月7日20時11分に掲載した第1報での発生日時は12月6日18時5分、対応開",
+"fetched_at": "2026-12-09T05:23"
+},
+{
+"source": "Security NEXT",
+"title": "個人情報含むHDDが所在不明、緊急点検で判明 - 都水道局",
+"url": "https://www.security-next.com/193899",
+"date": "2026-12-08T22:33",
+"summary": "東京都水道局は、個人情報が保存されたハードディスクが所在不明になっていることを明らかにした。",
+"fetched_at": "2026-12-09T05:23"
+},
+{
+"source": "Security NEXT",
+"title": "複数の臨床研究関連システムで侵害、個人情報流出の可能性 - 厚労省",
+"url": "https://www.security-next.com/193894",
+"date": "2026-12-08T22:27",
+"summary": "厚生労働省は、臨床研究の関連システムが侵害され、個人情報を含むファイルが外部に流出した可能性があることを明らかにした。",
+"fetched_at": "2026-12-09T05:23"
+},
+{
+"source": "Security NEXT",
+"title": "NVIDIAのLinux向けGPUドライバに脆弱性 - 修正版を公開",
+"url": "https://www.security-next.com/193910",
+"date": "2026-12-08T20:16",
+"summary": "NVIDIAのLinux向けGPUドライバに脆弱性が明らかとなった。修正版を提供している。",
+"fetched_at": "2026-12-09T05:23"
+},
+{
+"source": "窓の杜",
+"title": "PDF/DOCX/PPTX文書を直接編集できる無料ツール「Eddocu」v1.3.26s ほか【ダイジェストニュース】",
+"url": "https://forest.watch.impress.co.jp/docs/digest/2162970.html",
+"date": "2026-12-08T18:27",
+"summary": "",
+"fetched_at": "2026-12-09T05:23"
+},
+{
+"source": "窓の杜",
+"title": "無料の3DCG統合環境「Blender 5.3」ではヘアースタイリング時間が大幅に短縮【Blender ウォッチング】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/blenderwthing/2162905.html",
+"date": "2026-12-08T17:29",
+"summary": "本連載では、無料の3DCG統合環境「Blender」の使い方や関連情報を幅広くお伝えします。",
+"fetched_at": "2026-12-09T05:23"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "パルグループの通販パルクローゼットで会員情報約960万件が流出",
+"url": "https://cybersecurity-jp.com/news/120362",
+"date": "2026-12-08T16:42",
+"summary": "パルグループホールディングスは12月8日、連結子会社のパルが運営する通販サイト「パルクローゼット」が第三者による不正アクセスを受け、会員の個人情報約960万件（アカウント数）が外部に流出したと判断したと発表した。12月2 […]",
+"fetched_at": "2026-12-09T05:23"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "エレコムが委託先チャットプラスへの不正アクセスで最大11万件の情報漏えいの可能性を公表",
+"url": "https://cybersecurity-jp.com/news/120370",
+"date": "2026-12-08T16:41",
+"summary": "エレコムは12月7日、Webサポート窓口の受付システム委託先への不正アクセスにより、製品交換や返金を申し込んだ顧客の情報が漏えいした可能性があると発表した。対象となる申し込みの件数は最大112,053件で、実際に情報が持 […]",
+"fetched_at": "2026-12-09T05:23"
+},
+{
+"source": "窓の杜",
+"title": "無料オフィスアプリ「ibisOffice」にAIアシスタント、対応ファイル形式もさらに拡充／初版以降も積極的なアップデート、Linux版や「Windows on Arm」バイナリも",
+"url": "https://forest.watch.impress.co.jp/docs/news/2162868.html",
+"date": "2026-12-08T16:27",
+"summary": "お絵描きアプリ「ibisPaint」（アイビスペイント）で知られる（株）アイビスは12月5日、オフィススイート「ibisOffice」の最新版v0.8.11を公開した。AIアシスタントの搭載や、対応ファイル形式の拡充などが図られている。",
+"fetched_at": "2026-12-09T05:23"
+},
 {
 "source": "窓の杜",
 "title": "主要ブラウザーがポスト量子暗号への移行を前倒し、Google/Microsoft/Mozillaが声明／超知能（SI）の進展で、一部の現行方式の安全性に懸念",
@@ -90,12 +170,28 @@
 "fetched_at": "2026-12-08T15:45"
 },
 {
+"source": "Security NEXT",
+"title": "サイクリング情報サイトが改ざん、公開を停止 - 栃木県",
+"url": "https://www.security-next.com/193770",
+"date": "2026-12-08T11:55",
+"summary": "栃木県は、同県が運営するサイクリング情報サイト「ぐるとち」が改ざんされたことを明らかにした。同サイトを装った偽サイトも確認されている。",
+"fetched_at": "2026-12-09T05:23"
+},
+{
 "source": "窓の杜",
 "title": "「Visual Studio Code」v1.149、PDFファイルをアプリ内でプレビューできるように／Rust、WebAssembly、GPU描画でエディターを高速化する実験的変更も",
 "url": "https://forest.watch.impress.co.jp/docs/news/2162657.html",
 "date": "2026-12-08T10:45",
 "summary": "米Microsoftは12月2日（現地時間）、「Visual Studio Code」v1.149をリリースした。今回はエディターの基本機能に重点が置かれており、PDFファイルのプレビューに対応したほか、構文ハイライトや描画を高速化する実験的な機能が導入された。",
 "fetched_at": "2026-12-08T15:45"
+},
+{
+"source": "Security NEXT",
+"title": "顧客向けページに大量アクセス、個人情報が流出 - 富国生命",
+"url": "https://www.security-next.com/193892",
+"date": "2026-12-08T10:37",
+"summary": "富国生命保険は、顧客向けに提供している「フコク生命お客さまマイページ」において、顧客の個人情報が流出したことを明らかにした。",
+"fetched_at": "2026-12-09T05:23"
 },
 {
 "source": "Security NEXT",
@@ -1055,46 +1151,6 @@
 "url": "https://forest.watch.impress.co.jp/docs/news/2161592.html",
 "date": "2026-12-04T06:45",
 "summary": "米Microsoftは12月2日（現地時間）、Windows 11で新たな不具合が発生していることを明らかにした。一部のデバイスで、2026年10月プレビュー更新プログラム（24H2では11月の月例更新プログラム）以降を適用し、再起動するとWindowsが起動しなくなるという。古い「PxHlpa64.sys」ドライバーが原因で、OSが再起動を繰り返したり、Windowsのロゴで応答しなくなったり、自動修復や回復画面が表示されたりする。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "Security NEXT",
-"title": "飲食チェーンの顧客や従業員の個人情報流出 - 安楽亭",
-"url": "https://www.security-next.com/193696",
-"date": "2026-12-03T22:23",
-"summary": "焼肉レストランチェーンを展開する安楽亭は、第三者によってサーバが侵害され、顧客や従業員の個人情報が外部に流出したことを明らかにした。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "受信せずにメールリストを表示できる「nPOP」の非公式改良版「nPOP Plus」v1.2.8 ほか【ダイジェストニュース】",
-"url": "https://forest.watch.impress.co.jp/docs/digest/2161796.html",
-"date": "2026-12-03T20:30",
-"summary": "",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "Windowsで「IEEE 1394」（FireWire）ドライバーが非推奨、旧USBホストコントローラー用なども／積極的な開発は終了、将来のアップデートで削除される可能性",
-"url": "https://forest.watch.impress.co.jp/docs/news/2161580.html",
-"date": "2026-12-03T18:35",
-"summary": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "「Wireshark 5.0」が正式版に、配色テーマや「Lua」デバッガーを搭載／Windows版は「Windows 10 バージョン 21H2」「Windows Server 2022」以降が必要に",
-"url": "https://forest.watch.impress.co.jp/docs/news/2161698.html",
-"date": "2026-12-03T17:54",
-"summary": "フリーのパケットキャプチャーツール「Wireshark 5.0.0」が、12月2日（協定世界時）に公開された。2025年10月リリースの「Wireshark 4.6」に続くメジャーアップデートで、「Wireshark 5.2」のリリースまで、少なくとも18カ月間サポートされる。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "「Excel」にエンティティ、ドット関数 ～新しいデータモデルを導入、「Copilot」も強化／複数の項目を1つの値にまとめ、フィールドをもつ独自の型を自由に作成できる仕組み",
-"url": "https://forest.watch.impress.co.jp/docs/news/2161546.html",
-"date": "2026-12-03T16:28",
-"summary": "米Microsoftは12月1日（現地時間）、「Microsoft Excel World Championship」の場で、「Microsoft Excel」の新関数と「Copilot in Excel」の機能拡張を発表した。商品などの情報を1つの値として数式で扱えるようにし、「Copilot」でできる作業の幅も広げる。",
 "fetched_at": "2026-12-07T21:36"
 }
 ]
