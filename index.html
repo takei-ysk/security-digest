@@ -371,7 +371,7 @@ function openSettings(){openK=null;openT=null;$('#dsave').hidden=true;$('#dlink'
 const IV=[0,1,3,7,14,30,60];const NEWDAY=()=>[5,10,20].includes(+st.cfg?.newday)?+st.cfg.newday:10;
 const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const today=()=>ymd(new Date());const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return ymd(d)};
-function mergeTerms(){const m=new Map();for(const t of coreTerms)if(t&&t.id&&t.term)m.set(t.id,t);terms=[...m.values()];tmap=new Map();for(const t of terms)for(const n of [t.term,t.en,...(Array.isArray(t.aliases)?t.aliases:[])])if(n)tmap.set(String(n).toLowerCase().trim(),t);if(!openK&&!openT&&!sess&&(cur||view==='learn'))render()}
+function mergeTerms(){const m=new Map();for(const t of coreTerms)if(t&&t.id&&t.term)m.set(t.id,t);terms=[...m.values()];tmap=new Map();for(const t of terms)for(const n of [t.term,t.en,...(Array.isArray(t.aliases)?t.aliases:[])])if(n)tmap.set(String(n).toLowerCase().trim(),t);if(!openK&&!openT&&!sess)render()}
 const tfind=n=>tmap.get(String(n||'').toLowerCase().trim())||null;const tget=id=>terms.find(t=>t.id===id)||null;
 function tstat(t){const c=st.cards[t.id];return !c?'new':c.lv>=3?'known':'learning'}
 function edTerms(){const seen=new Set(),out=[];for(const i of items().slice().sort((a,b)=>score(b)-score(a)))for(const n of [...(i.terms||[]),...(i.keywords||[])]){const t=tfind(n);if(t&&!seen.has(t.id)){seen.add(t.id);out.push(t)}}return out}

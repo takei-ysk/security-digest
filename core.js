@@ -10,7 +10,7 @@
  */
 (function () {
   'use strict';
-  const Core = { version: '2026.12.07', cfg: { app: 'app', name: 'アプリ', schedule: null } };
+  const Core = { version: '2026.12.08', cfg: { app: 'app', name: 'アプリ', schedule: null } };
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const pad = n => String(n).padStart(2, '0');
   const WD = '日月火水木金土';
@@ -120,6 +120,7 @@
       out.head = `最終更新 ${fmt(bAt)}(${ago(bAt)})`;
       const due = lastDue(Core.cfg.schedule);
       if (due && bAt < due) { out.level = 'warn'; out.notes.push('予定の更新が来ていません。Claudeのタスクの実行画面を確認してください。'); }
+      if (!b.edition && Date.now() - bAt < 3 * 86400e3) { out.level = 'warn'; out.notes.push('前回の更新では新しい号が作られませんでした。'); }
       if (b.note) out.notes.push(String(b.note));
     }
     if (f) {

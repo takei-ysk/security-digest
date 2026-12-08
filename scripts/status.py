@@ -29,6 +29,10 @@ st = {
     "terms_added": sum(1 for t in terms if t.get("added") == today),
     "note": a.note,
 }
+try:  # prepare.py の結果(候補の数・受信箱の更新時刻)も残す
+    st["prepare"] = json.loads(Path("/tmp/prepare_summary.json").read_text(encoding="utf-8"))
+except Exception:
+    pass
 if not st["edition"] and not a.note:
     st["note"] = "今回は新しい号を作りませんでした"
 out = DATA / "status" / "build.json"

@@ -40,7 +40,8 @@ for ed in recent:
 
 box = load(INBOX, {"items": []})
 upd = box.get("updated", "")
-stale = not upd or datetime.fromisoformat(upd).replace(tzinfo=JST) < now - timedelta(hours=12)
+# 受信箱が前号の作成より後に更新されていない、又は3時間以上前なら、自分でも直接取得する(GitHub の予定実行は遅れたり飛ばされたりするため)
+stale = (not upd) or upd <= since or datetime.fromisoformat(upd).replace(tzinfo=JST) < now - timedelta(hours=3)
 items = box.get("items", [])
 sources = load(DATA / "status" / "fetch.json", {}).get("sources", [])
 if stale:  # 受信箱が古い → 自分で取りに行く(届かなければ受信箱の分だけ)
@@ -58,6 +59,7 @@ cands = [i for i in items if i.get("url") not in used and max(i.get("date", ""),
 cands.sort(key=lambda i: i.get("date") or i.get("fetched_at", ""), reverse=True)
 for n, c in enumerate(cands, 1):
     c["cid"] = f"c{n}"
+Path("/tmp/prepare_summary.json").write_text(json.dumps({"candidates": len(cands), "inbox_updated": upd, "stale": stale, "since": since}, ensure_ascii=False), encoding="utf-8")
 json.dump({"now": now.strftime(fmt), "since": since, "inbox_updated": upd, "stale": stale, "sources": sources,
            "recent_keywords": kw[:40], "candidates": cands}, sys.stdout, ensure_ascii=False, indent=1)
 print(f"候補 {len(cands)} 件(前号 {since} 以降)、受信箱の更新 {upd or 'なし'}{'(古い)' if stale else ''}", file=sys.stderr)
