@@ -1,6 +1,294 @@
 {
-"updated": "2026-12-09T13:46",
+"updated": "2026-12-10T08:27",
 "items": [
+{
+"source": "ScanNetSecurity",
+"title": "リーナス・トーバルズ、AI がきっかけのパッチ急増は、ピークを越えつつある“兆し”があると指摘",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57014.html",
+"date": "2026-12-10T08:20",
+"summary": "たとえば、Microsoft は 9 月に、過去最多となる 974 件の欠陥を修正した。これは、6 月の 206 件、7 月の 622 件に続く、今年 3 回目の過去最多更新だった。Oracle は、1 か月で 1,449 件の欠陥に対処した。これは、IT チームの体制では、とても対応しきれないほど多くのパッチだ。 だが、トーバルズの投稿からは、こうした状況の最悪期はもしかすると過ぎたのかもしれない、との見方がうかがえる。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Tenable Blog 第5回 PHP2Shell に類似した脆弱性への公共部門の備えを支えるエクスポージャー管理",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57013.html",
+"date": "2026-12-10T08:15",
+"summary": "PHP2Shell は、ランタイムレベルの脆弱性が公開されてから悪用が確認されるまでのスピードがいかに速いかを示しました。連邦、州、地方自治体、教育機関の各チームが PHP2Shell のような脆弱性に備えるための方法をご紹介します。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "窓の杜",
+"title": "それ、本当に日本から？ 「X」（Twitter）投稿がどの国・地域からかを示す「X-Posed」／「Chrome」「Firefox」などに対応する拡張機能。特定の国・地域のポストを隠すことも【やじうまの杜】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162921.html",
+"date": "2026-12-10T08:15",
+"summary": "最近、海外アカウントが日本人を装い、物議を醸す体験談を「X」（Twitter）へ投稿してインプレッション（表示数）を稼ぐ事例が確認されている。たとえばNHKによると、『さっき乗せた外国人が精算時に文句を言ってトラブルになった』などとする日本のタクシー運転手の体験談のような投稿が「X」で拡散され、200万回近く表示されたという。NHKは、こうした投稿について、収益を目的にAIなどを使って作成しているとみられると報じている。外国人への差別的",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "ScanNetSecurity",
+"title": "「富岳」不正アクセス 原因は脆弱性ではなく設定の組み合わせ",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57012.html",
+"date": "2026-12-10T08:05",
+"summary": "理化学研究所が、スーパーコンピュータ「富岳」への不正アクセスについて文部科学省の委員会で報告しました。侵入の原因はソフトウェアの脆弱性ではなく、複数の設定の組み合わせでした。運用は停止中で、再開時期は対策を講じたうえで判断します。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "ScanNetSecurity",
+"title": "JALやANAなど国内航空5社で空港システムに不具合",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57011.html",
+"date": "2026-12-10T08:05",
+"summary": "国内の航空5社で12月9日午後、空港の旅客システムに不具合が発生しました。JALは全国56空港の発着便で遅延・欠航が生じていると案内し、ANAは手荷物受託システムや搭乗ゲートの改札機の不具合で一部の便に遅延が出ています。原因は各社とも公表していません。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "ScanNetSecurity",
+"title": "日刊スポーツ新聞制作システムに障害 ランサムウェア被害の疑い",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57010.html",
+"date": "2026-12-10T08:05",
+"summary": "日刊スポーツホールディングスが、日刊スポーツ新聞東京本社の新聞制作システムに障害が発生したと公表しました。ランサムウェア被害の疑いがあり、紙面制作や番組表の作成を受託する新聞各社の発行にも影響が及んでいます。復旧の見通しは立っていません。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "ScanNetSecurity",
+"title": "発電設備の運転および電力供給に影響なし ～ JERA利用システムへ不正アクセス",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57009.html",
+"date": "2026-12-10T08:05",
+"summary": "株式会社JERAは11月30日、11月29日に公表した同社が利用するシステムへの不正アクセスについて、第二報を発表した。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "ScanNetSecurity",
+"title": "資産形成情報メディア「MINKABU」への不正アクセス、資産状況に応じた悪用の恐れも",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57008.html",
+"date": "2026-12-10T08:05",
+"summary": "株式会社ミンカブ・ジ・インフォノイドは11月27日、同社グループが運営する資産形成情報メディア「MINKABU」への不正アクセスについて発表した。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "ScanNetSecurity",
+"title": "IT人材・案件のマッチングサービス「アサインナビ」でプログラム不具合、個人情報が第三者に取得された可能性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57007.html",
+"date": "2026-12-10T08:05",
+"summary": "株式会社エル・ティー・エス リンクは11月30日、同社が運営するIT人材・案件のマッチングサービス「アサインナビ」でのプログラム不具合について発表した。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "ScanNetSecurity",
+"title": "アールビーズ「RUNNET」に不正アクセス、最大1万4,097名の会員情報が漏えい",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57006.html",
+"date": "2026-12-10T08:05",
+"summary": "株式会社アールビーズは11月29日、同社が運営する「RUNNET」への不正アクセスについて発表した。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "ScanNetSecurity",
+"title": "物語コーポレーションのシステムに不正アクセス、複数のフォームで集計された顧客と従業員の個人情報が漏えい",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57005.html",
+"date": "2026-12-10T08:05",
+"summary": "株式会社物語コーポレーションは11月26日、同社の委託先が運用管理する同社システムへの不正アクセスについて発表した。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "ScanNetSecurity",
+"title": "AI エージェントの拡張スキルが静的スキャナをすり抜けて認証情報を盗み出す手口と実態",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/10/57004.html",
+"date": "2026-12-10T08:00",
+"summary": "Okta Japan株式会社は11月18日、AIエージェントの拡張スキルが静的スキャナをすり抜けて認証情報を盗み出す手口と実態についての記事を発表した。Oktaの情報セキュリティエンジニアリング担当シニアディレクターのIan Ahl氏が執筆している。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "piyolog",
+"title": "ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/10/074352",
+"date": "2026-12-10T07:43",
+"summary": "2026年12月8日、Microsoftは IIS 上で動作するASP.NET(.NET Framework)に認証なしでコードを実行される脆弱性 CVE-2026-142748(通称 NemesIIS)を公表し、.NET Frameworkのセキュリティ更新を公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? 特定の条件下で、ASP.NETが動的コンパイルで生成するソースコードに、リクエストパスの細工した文",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "窓の杜",
+"title": "「Googleスプレッドシート」が自然な日本語だけで独自のミニアプリを作成できるように／Geminiが表データをもとにアプリを生成する［Sheets canvas］の対応言語が拡大",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163025.html",
+"date": "2026-12-10T06:45",
+"summary": "米Googleは12月7日（現地時間）、「Googleスプレッドシート」の機能［Sheets canvas］の対応言語を拡大し、新たに日本語を含む28言語で利用可能になったと発表した。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "Security NEXT",
+"title": "複数高校で教職員や生徒のメルアカに不正アクセス - 千葉県",
+"url": "https://www.security-next.com/193234",
+"date": "2026-12-09T22:02",
+"summary": "千葉県は、県立高校7校でメールアカウントが不正アクセスを受けたことを明らかにした。大量の迷惑メールが送信されたという。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "国民民主党が党サポマイページの不正アクセスを発表、879人の個人情報が漏えい",
+"url": "https://cybersecurity-jp.com/news/120509",
+"date": "2026-12-09T21:56",
+"summary": "国民民主党は12月9日、党員・サポーター向けの管理システム「党サポマイページ」などが不正アクセスを受け、最大924人の個人情報が漏えいした可能性があると発表した。注目点は、攻撃を受けた総合受付フォームに、システム設計上の […]",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "日本サッカー協会のJFA Passport攻撃で約250万件の個人情報漏えいのおそれ",
+"url": "https://cybersecurity-jp.com/news/120510",
+"date": "2026-12-09T21:56",
+"summary": "日本サッカー協会（JFA）は12月9日、公式アプリ「JFA Passport」に対して10月17日に確認された攻撃について第4報を公表し、約250万件の個人情報について漏えいの可能性を否定できないと判断したと発表した。1 […]",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "アイシティ運営会社が不正アクセスを検知しマイページやほしいとき便などを一時停止",
+"url": "https://cybersecurity-jp.com/news/120511",
+"date": "2026-12-09T21:56",
+"summary": "コンタクトレンズ専門店「アイシティ」は12月8日、同社システムへの第三者による不正アクセスを検知したと発表した。安全措置として一部サービスを一時停止している。個人情報の漏えいの有無と件数は公表されておらず、調査が続いてい […]",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "Google Chrome 159を公開 273件の脆弱性を修正 クリティカル6件",
+"url": "https://cybersecurity-jp.com/news/120512",
+"date": "2026-12-09T21:56",
+"summary": "Googleは12月8日（米国時間）、Chrome 159を安定版に昇格したと発表した。273件のセキュリティ修正のうち、6件が最高深刻度のクリティカルである。 概要 273件の内訳は、クリティカルが6件、高が100件、 […]",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "orjsonに複数のヒープバッファオーバーフローの脆弱性 JVNが公表",
+"url": "https://cybersecurity-jp.com/news/120513",
+"date": "2026-12-09T21:56",
+"summary": "JVNは12月9日、orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性（JVNVU#94173034）を公表した。CVSS基本値と深刻度は確認した範囲では公表されておらず、悪用の有無も示されていない。 […]",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "ネスレがサイバー攻撃の可能性を調査中と発表、ハッカー集団が8,000万ドルを要求",
+"url": "https://cybersecurity-jp.com/news/120514",
+"date": "2026-12-09T21:56",
+"summary": "ネスレは12月7日、サイバーセキュリティ事案の兆候について調査していると発表した。攻撃を主張する集団が複数現れ、身代金の要求も報じられているが、ネスレはデータの流出や侵入経路を確認していない。 概要 スイスの食品大手ネス […]",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "ジョーシスが白書を公開 日経225企業の96％で認証情報漏えいと侵入後の被害拡大を指摘",
+"url": "https://cybersecurity-jp.com/news/120515",
+"date": "2026-12-09T21:56",
+"summary": "ジョーシスは12月2日、2026年1〜10月に国内外で公表されたセキュリティインシデントを分析した「Josys アイデンティティセキュリティ白書 2026」を公開したと発表した。ITmedia エンタープライズは、この白 […]",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "piyolog",
+"title": "LGエネルギーソリューションへのサイバー攻撃についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/215225",
+"date": "2026-12-09T21:52",
+"summary": "2026年12月7日、LGエネルギーソリューションは6日未明に外部からのサイバー攻撃を確認し、国内外の全生産施設で生産活動を中断したと公表しました。ここでは関連する情報をまとめます。 検知後にネットワークを先制遮断 LGエネルギーソリューション(LGES)による検知から遮断、再開に向けた対応は次の流れ。 6日未明(午前4時30分ごろ)に外部からのサイバー攻撃を確認(出典: 1, 8, 9)。 *1 被害拡大を防ぐため、約2時間30分後に",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "piyolog",
+"title": "「ARTEX」に架空企業を攻撃させた検証報告についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/09/213656",
+"date": "2026-12-09T21:36",
+"summary": "2026年12月7日、セキュリティ研究サイトのAgentic Incident Responseは侵入を自ら計画し実行するAIエージェントのフレームワーク「ARTEX」に自作の架空の企業を攻撃させた検証の第1回を公表しました。ここでは関連する情報をまとめます。 Azure上に構築した架空のフィンテック企業 ARTEXそのものと、ARTEXを使った攻撃の観測はこれまでも以下記事で取り上げ済み。 piyolog.hatenadiary.jp",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "Security NEXT",
+"title": "商品取寄システムに不正アクセス、個人情報が流出 - ダイソー",
+"url": "https://www.security-next.com/193808",
+"date": "2026-12-09T21:19",
+"summary": "100円ショップ「DAISO」を運営する大創産業は、商品の店舗取り寄せ受付システムが不正アクセスを受け、顧客の個人情報が流出したことを明らかにした。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "窓の杜",
+"title": "方眼紙に枠線や文字列を配置して書類をデザインできる無料ツール「graphPaper」 ほか【ダイジェストニュース】",
+"url": "https://forest.watch.impress.co.jp/docs/digest/2163403.html",
+"date": "2026-12-09T21:14",
+"summary": "",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "窓の杜",
+"title": "「Minecraft」（マインクラフト）に今年最後のゲームドロップ「Deep Freeze」が実装／氷塊と方解石でできた新バイオーム『Ice Caves』が追加",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163320.html",
+"date": "2026-12-09T20:33",
+"summary": "米Microsoft傘下のMojangは12月8日（現地時間）、サンドボックスゲーム「Minecraft」（マインクラフト）の最新版v26.70をリリースした。本バージョンでは今年最後のゲームドロップとなる「Deep Freeze」が実装されている。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "窓の杜",
+"title": "無料メーラー「Thunderbird」v162.0が公開 ～Microsoft Graphの共有メールボックスに対応／セキュリティ修正は121件、最大深刻度はhigh",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163210.html",
+"date": "2026-12-09T17:07",
+"summary": "オープンソースのメールソフト「Thunderbird」の最新版v162.0が、12月8日にリリースされた。今回のアップデートでは、Microsoft Graphアカウントにおける新機能の追加やシステムアドオンの更新方法の変更に加え、セキュリティ修正を含む多くの不具合改善が行われている。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "窓の杜",
+"title": "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html",
+"date": "2026-12-09T16:10",
+"summary": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "窓の杜",
+"title": "AIエージェント「Hermes Agent」がv1.0.0に到達、ベータ版を卒業／デスクトップアプリとWebアプリを一新、「Hermes Cloud」のマシンとも連携",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163214.html",
+"date": "2026-12-09T15:35",
+"summary": "米Nous Researchは12月8日（現地時間）、オープンソースのAIエージェント「Hermes Agent」の最新版v1.0.0を公開した。『The Olympus Release』と名付けられた本バージョンで、同プロジェクトは正式にベータ版を卒業。同社は『これまでで最大のユーザビリティの刷新』としている。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "窓の杜",
+"title": "『復刻・DB Magazine』バックナンバー33冊が技術書読み放題の「TechLib」で配信開始／DB設計の原則から、チューニング、障害対策、運用ノウハウなど時代を超えた情報満載【Book Watch/ニュース】",
+"url": "https://forest.watch.impress.co.jp/docs/bookwatch/news/2163189.html",
+"date": "2026-12-09T15:11",
+"summary": "テックリブ（株）は12月9日、同社が運営するITエンジニア向け技術書読み放題サービス「TechLib」（テックリブ）にて、電子書籍『復刻・DB Magazine』のバックナンバー33冊を一挙配信開始した。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "窓の杜",
+"title": "Adobe、2026年12月のセキュリティ情報 ～116件の脆弱性を修正、CVSS基本値「10.0」の問題も／一部製品に同梱の「Node.js」から「eMudhra」関連のルート証明書を削除",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163058.html",
+"date": "2026-12-09T14:45",
+"summary": "米Adobeは12月8日（現地時間）、「ColdFusion」「Dreamweaver」「Acrobat」「Illustrator」などを対象とする10本の月例セキュリティ情報を公開した。修正対象のCVEは、重複なしで計116件にのぼる（括弧内は件数、最大深刻度、最大CVSS基本値、パッチ適用の優先度）。",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "南進貿易の旧通販サイトに不正アクセスの疑い 氏名やパスワードが漏えいのおそれ",
+"url": "https://cybersecurity-jp.com/news/120414",
+"date": "2026-12-09T14:13",
+"summary": "南進貿易は12月3日、旧通販サイト「バッテリーストア.com」への不正アクセスの疑いに関するお知らせを、コーポレートサイトで再掲載し、一部を訂正した。訂正後の発表では、旧サイトにカード情報を保存しておらず、カード番号やセ […]",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "GMOペパボのロリポップで不正アクセス 顧客情報51万6,564件が漏えい",
+"url": "https://cybersecurity-jp.com/news/120413",
+"date": "2026-12-09T14:10",
+"summary": "GMOペパボは11月27日、同社が運営する「ロリポップ！レンタルサーバー」への不正アクセスについて発表した。ScanNetSecurityが12月8日に報じたもので、漏えいした顧客情報は51万6,564件に上り、平文で保 […]",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "キッセイ商事の不正アクセスで1万6,706件の個人情報が漏えいしマイナンバーも含まれる",
+"url": "https://cybersecurity-jp.com/news/120412",
+"date": "2026-12-09T14:05",
+"summary": "キッセイ薬品工業は12月7日、グループ会社のキッセイ商事への不正アクセスについて、個人情報の漏えいを確認したと2報で発表した。10月9日の初報では「流出の可能性」としていたが、今回は重複を除く1万6,706件の漏えいが確 […]",
+"fetched_at": "2026-12-10T08:27"
+},
+{
+"source": "JVN",
+"title": "PowerCMSにおけるOSコマンドインジェクションの脆弱性",
+"url": "https://jvn.jp/jp/JVN47533099/",
+"date": "2026-12-09T14:00",
+"summary": "アルファサード株式会社が提供するPowerCMSには、OSコマンドインジェクションの脆弱性が存在します。",
+"fetched_at": "2026-12-10T08:27"
+},
 {
 "source": "サイバーセキュリティ.com",
 "title": "パスモが西武会員情報の漏えいを受けAndroidへのカード移行機能を停止",
@@ -1055,110 +1343,6 @@
 "url": "https://cybersecurity-jp.com/news/119886",
 "date": "2026-12-06T13:56",
 "summary": "Linuxカーネルのcve teamは11月30日、Netfilterの接続追跡機能conntrackの脆弱性CVE-2026-139281をCVSS 3.1で9.1と評価して公表した。認証なしで悪用でき、深刻度は緊急と […]",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "piyolog",
-"title": "Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943",
-"date": "2026-12-05T03:29",
-"summary": "2026年12月2日、Perplexityは自律型AIエージェントによる同社基盤への探索を検知して封じ込め、攻撃者のサーバーで他の企業を標的にした作戦も見つかったと公表しました。ここでは関連する情報をまとめます。 新規アカウントによる探索をログで検知 2026年10月下旬から11月上旬にかけ、攻撃者が自律型のLLMエージェントでPerplexityの基盤を探索し、クラウドとAIサービスの認証情報の入手を試みた。探索は約2週間続いたが、攻",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "Security NEXT",
-"title": "フォーム入力された顧客の個人情報が流出 - 共立美容外科",
-"url": "https://www.security-next.com/193449",
-"date": "2026-12-04T23:54",
-"summary": "共立美容外科は、ウェブサイトのサーバが第三者によって侵害され、顧客の個人情報が流出したことを明らかにした。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "Security NEXT",
-"title": "JR東日本グループのビューカード会員サイトで個人情報流出",
-"url": "https://www.security-next.com/193707",
-"date": "2026-12-04T22:32",
-"summary": "JR東日本グループのクレジットカード会社であるビューカードは、会員サイト「VIEW’s NET」が侵害され、一部会員の個人情報が流出したことを明らかにした。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "Security NEXT",
-"title": "工場見学予約システムで予約者情報流出の可能性 - 三菱自動車",
-"url": "https://www.security-next.com/193636",
-"date": "2026-12-04T22:20",
-"summary": "三菱自動車工業は、工場見学予約に関連するシステムが侵害され、予約者情報が流出した可能性があることを明らかにした。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "Security NEXT",
-"title": "施設運営管理システムに不正アクセス、個人情報が流出 - ミズノ",
-"url": "https://www.security-next.com/193768",
-"date": "2026-12-04T21:36",
-"summary": "ミズノおよびミズノスポーツサービスが運営するスポーツ施設のシステムが不正アクセスを受け、施設利用者の個人情報が流出したことがわかった。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "文脈を理解して誤字を自動修正できる無料テキストエディター「CorrectNote」v1.20.0 ほか【ダイジェストニュース】",
-"url": "https://forest.watch.impress.co.jp/docs/digest/2162215.html",
-"date": "2026-12-04T21:24",
-"summary": "",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "Security NEXT",
-"title": "顧客データ基盤「Apache Unomi」に複数の脆弱性",
-"url": "https://www.security-next.com/193782",
-"date": "2026-12-04T21:05",
-"summary": "オープンソースの顧客データプラットフォーム「Apache Unomi」に複数の脆弱性が明らかとなった。修正版が提供されている。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "「HSPプログラムコンテスト2026」の入賞作品が発表／実用性の高いオーディオビジュアライザーソフトやオープンワールドのフライトゲームなど38作品が受賞",
-"url": "https://forest.watch.impress.co.jp/docs/news/2162112.html",
-"date": "2026-12-04T18:07",
-"summary": "HSPプログラムコンテスト事務局は12月1日、「HSPプログラムコンテスト2026」の入賞作品を発表した。同コンテストは、フリーのプログラミング言語「Hot Soup Processor」で作成した作品を募集し表彰するイベント。2003年から毎年開催され、24回目となる今回のコンテストでは38作品が入賞作品として選出された。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "piyolog",
-"title": "App Storeで見つかったスパイウェアUltraMobについてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241",
-"date": "2026-12-04T17:22",
-"summary": "2026年11月30日、イタリアのデジタル権利団体Osservatorio NessunoがスパイウェアUltraMobの解析結果を公表しました。イタリアの利用者に向けて配布されたAndroidとiPhone向けのスパイウェアで、iOS版はApp Storeに掲載されていました。ここでは関連する情報をまとめます。 UltraMobとは何か Osservatorio Nessunoが「low-cost spyware」と呼ぶモバイル向けス",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "375作品から選ばれた11本 ～国際AIクリエイターアワード2026の受賞作を一挙紹介！【生成AIストリーム】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2162078.html",
-"date": "2026-12-04T17:04",
-"summary": "こんにちは、しらいはかせです。前回は、応募作品を24時間流し続けるテレビ「AiCuTV」のお話をしました。今回はその続き、結果のご報告です。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "「Autodesk Desktop Connector」で同期ファイルが開けない、Windows 11の2026年11月パッチで／「Revit」などで読み取れないことも、法人向けには軽減策を用意",
-"url": "https://forest.watch.impress.co.jp/docs/news/2161913.html",
-"date": "2026-12-04T16:10",
-"summary": "米Microsoftは12月1日（現地時間）、2026年11月のWindows 11更新プログラムのサポート文書に既知の不具合を追記した。更新を適用した一部の端末では、「Autodesk Desktop Connector」でクラウド上の更新ファイルを同期すると、ダウンロードしたファイルが読み取れなくなることがある。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "Security NEXT",
-"title": "フィッシング対策を口実に「不正アプリ」を導入させる攻撃",
-"url": "https://www.security-next.com/193776",
-"date": "2026-12-04T14:58",
-"summary": "「フィッシング対策協議会」をかたり、スマートフォンへ不正なアプリをインストールさせようとするフィッシング攻撃が報告されている。同協議会が注意を呼びかけた。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "AIエージェント「Manus」で「MXC」が利用可能に、Windows 11の対応デバイスで／ローカルのコマンドをOSで隔離、サンドボックスの設定に管理者権限は不要",
-"url": "https://forest.watch.impress.co.jp/docs/news/2161833.html",
-"date": "2026-12-04T14:45",
-"summary": "汎用AIエージェント「Manus」が、「Microsoft Execution Containers」に対応したとのこと。日本語の公式「X」アカウントで12月3日（日本時間）、Windows 11の対応デバイスで利用できるようになったことがアナウンスされた。",
 "fetched_at": "2026-12-07T21:36"
 }
 ]
