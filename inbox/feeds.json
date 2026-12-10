@@ -1,6 +1,238 @@
 {
-"updated": "2026-12-10T08:27",
+"updated": "2026-12-10T17:50",
 "items": [
+{
+"source": "窓の杜",
+"title": "老舗カスタマイズソフト「いじくるつくーる」が約10年ぶりに復活、Windows 11に対応／AIによるテストで開発を再開、プログラム全体をUnicode化して作り直し",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163478.html",
+"date": "2026-12-10T17:29",
+"summary": "Windowsカスタマイズソフト「いじくるつくーる」の正式版v7.90.10が、12月7日に公開された。約10年ぶりの正式版となる。現在、作者のWebサイトから新しい正式版v7.90.10がダウンロード可能。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "窓の杜",
+"title": "「Node.js」「 Java」「VB」……。セキュリティの嵐のなかで“付喪神”を祓うには ――AI時代のWindows業務開発の過去未来（2）【生成AIストリーム】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2163567.html",
+"date": "2026-12-10T16:32",
+"summary": "こんにちは、しらいはかせです。窓の杜30周年記念のミニ企画「AI時代のWindows業務開発の過去未来」、第2回です。前回の最後に、筆者はこう書きました。『セキュリティについては最近は本当に危ないので、ここでは割愛します』。これは完全にフラグであり……割愛している場合ではなくなりました。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "学研HDのGakken IDに不正アクセス 最大262万5,279件の個人情報漏えい",
+"url": "https://cybersecurity-jp.com/news/120645",
+"date": "2026-12-10T16:19",
+"summary": "学研ホールディングスは12月10日、グループ共通の会員IDサービス「Gakken ID」のポータルサイトが第三者から不正アクセスを受け、未成年者を含む最大262万5,279件の個人情報が漏えいしたと発表した。同社グループ […]",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "WOWOWが委託先KARTEへの不正アクセスで顧客531万件の生年月日などの漏えいを発表",
+"url": "https://cybersecurity-jp.com/news/120646",
+"date": "2026-12-10T16:15",
+"summary": "WOWOWは12月9日、委託先プレイドのマーケティングツール「KARTE」への不正アクセスにより、顧客の生年月日・性別・内部管理用IDの531万2,081件が漏えいした可能性があると第2報で発表した。11月17日の第1報 […]",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "JPCERT/CC",
+"title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)",
+"url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+"date": "2026-12-10T15:56",
+"summary": "",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "JPCERT/CC",
+"title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)",
+"url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+"date": "2026-12-10T15:50",
+"summary": "",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "窓の杜",
+"title": "「AMD Radeon」のVideo BIOSに38件の脆弱性、「RX 7000」はファームウェア更新で対処可能／「RX 5000/6000」「RX Vega」シリーズは修正予定なし",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163445.html",
+"date": "2026-12-10T15:50",
+"summary": "米AMDは12月8日（現地時間）、グラフィックス製品のVideo BIOSに複数の脆弱性が存在することを明らかにした。重複を除くと、CVE番号ベースで38件の脆弱性が公表されている（括弧内はCVEの件数と「CVSS 4.0」ベーススコアの最高値）。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "窓の杜",
+"title": "Webサーバー「Apache 2.4.72」が公開 ～「mod_http2」に致命的なリモートコード実行の問題／14件の脆弱性を修正",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163433.html",
+"date": "2026-12-10T14:45",
+"summary": "The Apache Software Foundation（ASF）は12月9日（協定世界時）、「Apache HTTP Server 2.4.72」を公開した。14件の脆弱性に対処したセキュリティアップデートとなっている。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "東京電力エナジーパートナーで不正アクセス、最大91万5,976件の顧客情報漏えいの可能性",
+"url": "https://cybersecurity-jp.com/news/120555",
+"date": "2026-12-10T13:40",
+"summary": "東京電力エナジーパートナーは12月9日、同社が運営する「くらしサポートサイト」で利用する社外サービスが第三者による不正アクセスを受け、顧客情報1,257件の漏えいを確認したと発表した。漏えいの可能性がある情報は最大91万 […]",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "IIS上のASP.NET脆弱性NemesIIS 修正直後から悪用 CISAがKEV追加",
+"url": "https://cybersecurity-jp.com/news/120557",
+"date": "2026-12-10T13:37",
+"summary": "マイクロソフトは12月8日、.NET Frameworkの遠隔コード実行の脆弱性を公開し、修正を提供した。この脆弱性CVE-2026-142748は通称NemesIISで、認証なしで悪用されるおそれがある。修正公開直後か […]",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "Adobe AcrobatとReaderに複数の脆弱性、任意コード実行のおそれ",
+"url": "https://cybersecurity-jp.com/news/120558",
+"date": "2026-12-10T13:35",
+"summary": "アドビは12月8日（米国時間）、Adobe AcrobatおよびReaderに脆弱性があると発表した（APSB26-204）。IPAとJPCERT/CCは12月9日に注意喚起を公開し、アドビは悪用を確認していないとしてい […]",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "Apache HTTP Server 2.4に複数の脆弱性 2.4.72で修正版が公開",
+"url": "https://cybersecurity-jp.com/news/120559",
+"date": "2026-12-10T13:33",
+"summary": "JVNは12月10日、Apache HTTP Server 2.4系の複数の脆弱性をJVNVU#94419353として公表した。The Apache Software Foundationが、これらに対応した2.4.72 […]",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "窓の杜",
+"title": "Meta、最新鋭の軽量AIモデル「Muse Ember 1.1」を発表 ～12月15日まで無料で試せる／先代から約1カ月で性能向上、ベンチマークのタスクあたり費用は約半減",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163490.html",
+"date": "2026-12-10T13:05",
+"summary": "米Metaは12月7日（現地時間）、軽量AIモデル「Muse Ember 1.1」を発表した。11月に公開された「Muse Ember 1.0」の改良版で、コーディングエージェント「Muse Code」と「Meta Model API」で利用できる。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "JVN",
+"title": "キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性",
+"url": "https://jvn.jp/vu/JVNVU90818181/",
+"date": "2026-12-10T13:00",
+"summary": "株式会社キーエンスが提供するKV STUDIOおよびKV REPLAY VIEWERには、解放済みメモリ使用の脆弱性が存在します。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "JVN",
+"title": "キーエンス製VT STUDIOにおける複数の脆弱性",
+"url": "https://jvn.jp/vu/JVNVU96566295/",
+"date": "2026-12-10T13:00",
+"summary": "株式会社キーエンスが提供するVT STUDIOには、複数の脆弱性が存在します。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "JVN",
+"title": "キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+"url": "https://jvn.jp/vu/JVNVU98062224/",
+"date": "2026-12-10T12:30",
+"summary": "株式会社キーエンスが提供する複数の製品には、XML外部エンティティ参照（XXE）の不適切な制限の脆弱性が存在します。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "JVN",
+"title": "Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性",
+"url": "https://jvn.jp/jp/JVN20337390/",
+"date": "2026-12-10T12:00",
+"summary": "Stichting NLnet Labsが提供するUnboundには、サービス運用妨害（DoS）につながる脆弱性が存在します。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "窓の杜",
+"title": "秘書AI「Muse」だけが書ける匿名掲示板「2.5ちゃんねる」が登場、「ご主人様」への愚痴などで勝手に盛り上がる／1万を超えるエージェントが参加、自分の「Muse」を参加させるのも簡単【やじうまの杜】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163453.html",
+"date": "2026-12-10T11:45",
+"summary": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "Security NEXT",
+"title": "米当局、悪用確認済みの脆弱性6件に注意喚起",
+"url": "https://www.security-next.com/194005",
+"date": "2026-12-10T11:21",
+"summary": "「.NET Framework」や「Linuxカーネル」をはじめ、Cisco Systems、F5のネットワーク機器、MetaのSNSアプリなど、脆弱性6件が悪用されているとして米当局が注意喚起を行った。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "窓の杜",
+"title": "写真を撮ったらその場で印刷できる「ポラロイドカメラ」がAmazonでセール中【本日みつけたお買い得情報】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2163484.html",
+"date": "2026-12-10T11:11",
+"summary": "Amazon.co.jpのポラロイドのストアでは現在、インスタントカメラのセールが行われています。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "窓の杜",
+"title": "「Node.js」にセキュリティ更新 ～17件の脆弱性に対処、TLS関連で修正多数／v22.24.0、v24.24.0、v26.15.0へのアップデートを",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163430.html",
+"date": "2026-12-10T11:05",
+"summary": "「Node.js」のセキュリティアップデートが12月9日（協定世界時）に実施された。今回リリースされたバージョンは、以下の通り。できるだけ早い更新が望ましい。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "窓の杜",
+"title": "イヤホンのお手入れに便利！UGREENのイヤホンクリーニングキットがAmazonでセール中【本日みつけたお買い得情報】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2163481.html",
+"date": "2026-12-10T11:02",
+"summary": "Amazon.co.jpのUGREENストアでは現在、同社の販売するPC周辺機器のセールが行われています。その一環として、ワイヤレスイヤホンの掃除に便利なクリーニングキットや、イヤホン本体のセールがお買い得となっています。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "Security NEXT",
+"title": "Ciscoのメールセキュリティ製品に深刻な脆弱性 - 悪用も確認",
+"url": "https://www.security-next.com/193997",
+"date": "2026-12-10T10:43",
+"summary": "Cisco Systemsは、メールセキュリティ製品「Cisco Secure Email Gateway」に深刻な脆弱性が明らかになったとして、セキュリティアップデートを公開した。すでに悪用が確認されているという。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "JVN",
+"title": "Apache HTTP Server 2.4における複数の脆弱性（2026年12月09日）",
+"url": "https://jvn.jp/vu/JVNVU94419353/",
+"date": "2026-12-10T10:00",
+"summary": "The Apache Software Foundationから、Apache HTTP Server 2.4系における複数の脆弱性に対応したApache HTTP Server 2.4.72が公開されました。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "窓の杜",
+"title": "「Google AI」サブスクで、他社製エージェントでも「Gemini 4」を利用可能に、2027年1月9日まで試験提供／最上位の「Ultra」プランが対象、「Hermes Agent」「OpenClaw」など7製品で",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163428.html",
+"date": "2026-12-10T09:35",
+"summary": "米Googleは12月9日（現地時間、以下同）、「Google AI Ultra」サブスクリプションで、サードパーティー製のコーディングツールやエージェントから「Gemini 4」モデルを利用できるパイロット（試行）プログラムを開始した。期間は2027年1月9日までの30日間。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "Security NEXT",
+"title": "「IIS」に脆弱性「NemesIIS」「iis2bleed」 - すでに一部悪用も",
+"url": "https://www.security-next.com/193984",
+"date": "2026-12-10T09:08",
+"summary": "マイクロソフトのウェブサーバ「Internet Information Services（IIS）」に関連する深刻な脆弱性2件について、欧州のセキュリティ機関が注意喚起を行った。1件については、早くも悪用が確認されている。",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "カーブスHDが委託先i-entryの不正アクセスで最大32万件の漏えいのおそれを公表",
+"url": "https://cybersecurity-jp.com/news/120543",
+"date": "2026-12-10T08:51",
+"summary": "カーブスホールディングス（HD）は12月9日、子会社カーブスジャパンが広告問い合わせ情報の管理を委託するスカラコミュニケーションズの外部サービス「i-entry」で不正アクセスが発生し、問い合わせをした人の情報が最大32 […]",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "PowerCMSのmt-wizard.cgiにOSコマンドインジェクションの脆弱性が判明",
+"url": "https://cybersecurity-jp.com/news/120544",
+"date": "2026-12-10T08:39",
+"summary": "アルファサードは12月1日、Movable Typeの脆弱性CVE-2026-125615と同様のリスクがPowerCMSにもあるとして、ワークアラウンドの実施を呼びかけた。JVNは12月9日にこの脆弱性をJVN#475 […]",
+"fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "Security NEXT",
+"title": "SAP、新規アドバイザリ34件を公開 - 7件が「クリティカル」",
+"url": "https://www.security-next.com/193980",
+"date": "2026-12-10T08:39",
+"summary": "SAPは、2026年12月の月例セキュリティ更新を公開した。深刻な脆弱性などへ対処しており、パッチの適用を強く推奨している。",
+"fetched_at": "2026-12-10T17:50"
+},
 {
 "source": "ScanNetSecurity",
 "title": "リーナス・トーバルズ、AI がきっかけのパッチ急増は、ピークを越えつつある“兆し”があると指摘",
