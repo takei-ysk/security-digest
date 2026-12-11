@@ -1,6 +1,222 @@
 {
-"updated": "2026-12-10T17:50",
+"updated": "2026-12-11T10:32",
 "items": [
+{
+"source": "Security NEXT",
+"title": "「PAN-OS」に複数の脆弱性、悪用も - 修正版を順次提供",
+"url": "https://www.security-next.com/194051",
+"date": "2026-12-11T10:00",
+"summary": "Palo Alto Networksは、同社ファイアウォールなどで稼働する「PAN-OS」の脆弱性2件について明らかにした。うち1件は認証を必要とせず攻撃が可能で、すでに悪用の試みが確認されているという。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "Security NEXT",
+"title": "「IIS」にあらたな脆弱性、MSが定例外パッチ - 悪用も確認",
+"url": "https://www.security-next.com/194044",
+"date": "2026-12-11T09:18",
+"summary": "マイクロソフトは現地時間2026年12月10日、定例外でセキュリティアドバイザリを公開し、",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "窓の杜",
+"title": "Microsoft、Webサーバー「IIS」の緊急パッチを公開 ～すでに脆弱性を悪用した攻撃も／「Windows Update」経由で自動配信",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163868.html",
+"date": "2026-12-11T09:05",
+"summary": "米Microsoftは12月10日（現地時間、以下同）、定例外（OOB）のセキュリティ更新プログラムをリリースした。「Internet Information Services」（IIS）の脆弱性「CVE-2026-105519」で悪用が確認されたとして、できるだけ早いパッチの適用を強く呼びかけている。なお、パッチの適用を完了させるにはOSの再起動が必要だ（「Windows Hotpatch」の場合は不要）。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "JVN",
+"title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）",
+"url": "https://jvn.jp/vu/JVNVU95366678/",
+"date": "2026-12-11T09:00",
+"summary": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "Security NEXT",
+"title": "Fortinet製品や「IIS」など悪用脆弱性4件に注意喚起 - 米当局",
+"url": "https://www.security-next.com/194038",
+"date": "2026-12-11T08:50",
+"summary": "マイクロソフトの「Internet Information Services（IIS）」をはじめ、Palo Alto NetworksやFortinet、JetBrainsが提供する製品の脆弱性が悪用されているとして米当局が注意喚起を行った。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "窓の杜",
+"title": "Kindle本のまとめ買いキャンペーン実施中、最大15％還元／5週連続で1月14日（木）まで、購入したKindle本の点数でポイント獲得【Book Watch/セール情報】",
+"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2163867.html",
+"date": "2026-12-11T08:49",
+"summary": "",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "窓の杜",
+"title": "技術書が半額以下！学びのための『生成AIハッキング術』や、AIで挑む暗号解析本、AIを相棒にするClaude Code活用ガイドなど／【Book Watch/セール情報】",
+"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2163866.html",
+"date": "2026-12-11T08:40",
+"summary": "",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "窓の杜",
+"title": "『プロジェクト・ヘイル・メアリー』『三体』が50％OFF！Kindle本クリスマスセール／ハヤカワのSF小説買うなら今！ネット発SFホラー『反ミーム部門は存在しない』もセール中【Book Watch/セール情報】",
+"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2163865.html",
+"date": "2026-12-11T08:31",
+"summary": "",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "窓の杜",
+"title": "『地雷グリコ』『もちづきさん』『ベルセルク』など50％還元！Amazonマンガ毎週末セール／『あそびあそばせ』『ど根性ガエルの娘』『3月のライオン』など、白泉社マンガが実質半額【Book Watch/セール情報】",
+"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2163864.html",
+"date": "2026-12-11T08:28",
+"summary": "",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "ScanNetSecurity",
+"title": "6割が「AIがやった作業の確認は自分でやるより手間」と回答 ～ EY 2万1,500人調査",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57024.html",
+"date": "2026-12-11T08:15",
+"summary": "コンサルティング会社 EY によると、従業員の 6 割近くが、AI エージェントが仕上げた作業を検証するのは、そもそも自分でその作業をするよりも、かえって手間がかかると答えている。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "ScanNetSecurity",
+"title": "社長を名乗るLINEの指示から15分足らずで4,500万円送金、調査報告書が示す「どの会社にも起こり得る」7つの原因",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57023.html",
+"date": "2026-12-11T08:15",
+"summary": "記者は仕事柄、かなりの数のこの手の報告書に目を通すのだが、デジタル庁が逆立ちをしてもマネができないほど実に素晴らしいまれに見る良い報告書だったので、要旨を簡潔にこうして記事としてまとめたくなった。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "ScanNetSecurity",
+"title": "スペースデータ、カメラ映像から猫の異変に気づく見守り技術を開発",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57022.html",
+"date": "2026-12-11T08:15",
+"summary": "株式会社スペースデータは11月24日、カメラ映像から猫の普段どおりの行動と異常な行動を見分ける見守り技術を開発したと発表した。ロボットの現場実装基盤「RobotBrain」の活用例として開発した。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "ScanNetSecurity",
+"title": "109シネマズ、12/11上映・営業再開、オンライン販売は復旧未定",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57021.html",
+"date": "2026-12-11T08:05",
+"summary": "109シネマズは、不正アクセスへの対応で休館していた全19劇場の上映・営業を12月11日に再開します。オンライン販売の再開は未定のため、10日は劇場の窓口と自動券売機で11～13日分のチケットを販売し、事前購入を呼びかけています。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "ScanNetSecurity",
+"title": "109シネマズ公式ウェブサイトに不正アクセス、12//8～9は全劇場を休館",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57020.html",
+"date": "2026-12-11T08:05",
+"summary": "株式会社東急レクリエーションは12月5日、12月1日に公表した同社運営の109シネマズの公式ウェブサイトへの不正アクセスについて、第2報を発表した。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "ScanNetSecurity",
+"title": "MDM、デジタルサイネージに不正アクセス",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57019.html",
+"date": "2026-12-11T08:05",
+"summary": "株式会社アイ・エス・ビーは11月30日、11月24日に公表した同社提供のモバイルデバイス管理（MDM）サービス「FiT SDM」および「FiT サイネージ」への不正アクセスについて、第二報を発表した。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "ScanNetSecurity",
+"title": "ZOZOシステムに不正アクセス、開発環境のシステムの脆弱性を悪用",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57018.html",
+"date": "2026-12-11T08:05",
+"summary": "株式会社ZOZOは12月4日、11月27日に公表した同社システムへの不正アクセスについて、第二報を発表した。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "窓の杜",
+"title": "Windows 11の12月セキュリティパッチでBluetoothハンズフリー通話に不具合／「スマートフォン連携」アプリなどに影響",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163852.html",
+"date": "2026-12-11T08:05",
+"summary": "米Microsoftは12月9日（現地時間）、Windows 11の2026年12月セキュリティ更新プログラム「KB5135566」を適用した環境で、新たな問題が発生していることを明らかにした。一部の環境でBluetoothのハンズフリー通話機能（HFP: Hands-Free Profile）が利用できなくなることがあるという。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Tera Termに複数の脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57017.html",
+"date": "2026-12-11T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月8日、Tera Termにおける複数の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "ScanNetSecurity",
+"title": "日医標準レセプトソフトWebORCAオンプレ版に複数の脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57016.html",
+"date": "2026-12-11T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月8日、日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "ScanNetSecurity",
+"title": "SOC 2対応支援クラウド「Fit&Gap」が「Okta Integration Network」とSAML連携",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/11/57015.html",
+"date": "2026-12-11T08:00",
+"summary": "Okta Japan株式会社は12月1日、SecureNavi株式会社のSOC 2対応支援クラウド「Fit&Gap」が「Okta Workforce Identity」と事前連携する8,000以上のアプリテンプレート群「Okta Integration Network」にSAML連携で登録されたと発表した。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "窓の杜",
+"title": "【アップデート情報】窓の杜収録ソフト 12月11日 ～「Google Chrome」「Minecraft for Windows」「Blender」など",
+"url": "https://forest.watch.impress.co.jp/docs/update/library/2163830.html",
+"date": "2026-12-11T07:30",
+"summary": "テキストやソースコードの編集が快適に行えるストアアプリ",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "窓の杜",
+"title": "「Cloudflare」の全APIを扱える「Cloudflare CLI」（cf）、v1.0が正式リリース／人間とAIエージェントの両方に向けて設計、2,900超のコマンドを備える",
+"url": "https://forest.watch.impress.co.jp/docs/news/2163464.html",
+"date": "2026-12-11T06:45",
+"summary": "米Cloudflareは12月8日（現地時間）、「Cloudflare CLI」（cf）v1.0を正式リリースした。CDNサービス「Cloudflare」のプラットフォーム全体を1つのコマンドラインインターフェイス（CLI）で扱える。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "Security NEXT",
+"title": "「SailPoint IdentityIQ」に認可回避の脆弱性 - 修正を実施",
+"url": "https://www.security-next.com/193982",
+"date": "2026-12-10T23:46",
+"summary": "SailPointのアイデンティティ管理製品「SailPoint IdentityIQ」に脆弱性が明らかとなった。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "Security NEXT",
+"title": "「Node.js」にセキュリティ更新 - 脆弱性17件を修正",
+"url": "https://www.security-next.com/193995",
+"date": "2026-12-10T21:26",
+"summary": "「Node.js」の開発チームは、JavaScriptの実行環境である「Node.js」のセキュリティアップデートを公開し、複数の脆弱性へ対処した。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "Security NEXT",
+"title": "看護部の問い合わせフォームで個人情報が流出 - 広南病院",
+"url": "https://www.security-next.com/193164",
+"date": "2026-12-10T20:29",
+"summary": "広南病院は、ウェブサイトが侵害され、問い合わせフォームの利用者に関する個人情報が流出したことを明らかにした。",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "窓の杜",
+"title": "Rust製で高速かつ堅牢な無料の縦型タブファイラー「Arke」v0.12.3 ほか【ダイジェストニュース】",
+"url": "https://forest.watch.impress.co.jp/docs/digest/2163795.html",
+"date": "2026-12-10T18:45",
+"summary": "",
+"fetched_at": "2026-12-11T10:32"
+},
+{
+"source": "Security NEXT",
+"title": "「Apache HTTPD」に複数脆弱性 - 「クリティカル」も",
+"url": "https://www.security-next.com/194023",
+"date": "2026-12-10T18:35",
+"summary": "Apache Software Foundation（ASF）は、ウェブサーバ「Apache HTTP Server」のアップデートを公開した。",
+"fetched_at": "2026-12-11T10:32"
+},
 {
 "source": "窓の杜",
 "title": "老舗カスタマイズソフト「いじくるつくーる」が約10年ぶりに復活、Windows 11に対応／AIによるテストで開発を再開、プログラム全体をUnicode化して作り直し",
@@ -176,6 +392,14 @@
 "date": "2026-12-10T11:02",
 "summary": "Amazon.co.jpのUGREENストアでは現在、同社の販売するPC周辺機器のセールが行われています。その一環として、ワイヤレスイヤホンの掃除に便利なクリーニングキットや、イヤホン本体のセールがお買い得となっています。",
 "fetched_at": "2026-12-10T17:50"
+},
+{
+"source": "Security NEXT",
+"title": "ウェブサイトで顧客の個人情報が流出 - モンベル",
+"url": "https://www.security-next.com/194002",
+"date": "2026-12-10T10:44",
+"summary": "アウトドア用品の製造、販売を手がけるモンベルは、ウェブサイトが不正アクセスを受け、顧客の個人情報が流出したことを明らかにした。",
+"fetched_at": "2026-12-11T10:32"
 },
 {
 "source": "Security NEXT",

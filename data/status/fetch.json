@@ -1,7 +1,7 @@
 {
- "at": "2026-12-10T17:50",
- "new_items": 29,
- "inbox": 197,
+ "at": "2026-12-11T10:32",
+ "new_items": 28,
+ "inbox": 225,
  "sources": [
   {
    "name": "サイバーセキュリティ.com",
@@ -16,7 +16,7 @@
   {
    "name": "ScanNetSecurity",
    "ok": true,
-   "count": 39
+   "count": 49
   },
   {
    "name": "IPA",
@@ -41,7 +41,7 @@
   {
    "name": "JVN",
    "ok": true,
-   "count": 15
+   "count": 16
   }
  ]
 }
