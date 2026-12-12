@@ -1,6 +1,38 @@
 {
-"updated": "2026-12-11T19:14",
+"updated": "2026-12-12T10:30",
 "items": [
+{
+"source": "piyolog",
+"title": "Amadeus のシステム障害による多数の国内線欠航についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/12/012155",
+"date": "2026-12-12T01:21",
+"summary": "2026年12月9日、日本航空(JAL)と全日本空輸(ANA)で空港のシステムに不具合が発生し、国内線に遅延や欠航が相次ぎました。ここでは関連する情報をまとめます。 保安検査場と搭乗口で搭乗券の読み取りエラー 12月9日12時30分ごろ、羽田空港や福岡空港など国内の複数の空港でJALの保安検査場と搭乗口の端末に不具合が発生した。搭乗券の読み取りでエラーが発生し、一部では端末を使わず係員の手作業の確認に切り替えたことから乗客の通過に時間が",
+"fetched_at": "2026-12-12T10:30"
+},
+{
+"source": "Security NEXT",
+"title": "「BIG-IP APM」に深刻な脆弱性 - すでに悪用を確認",
+"url": "https://www.security-next.com/194087",
+"date": "2026-12-11T23:53",
+"summary": "F5は、同社のアクセス管理製品「BIG-IP Access Policy Manager（APM）」に深刻な脆弱性が明らかになったとして、修正プログラムを公開した。すでに悪用を確認しており、注意を呼びかけている。",
+"fetched_at": "2026-12-12T10:30"
+},
+{
+"source": "Security NEXT",
+"title": "信用情報センターで個人情報流出の可能性 - 全銀協",
+"url": "https://www.security-next.com/194095",
+"date": "2026-12-11T22:18",
+"summary": "全国銀行協会は、全国銀行個人信用情報センターの関連システムがサイバー攻撃を受けたことを明らかにした。個人情報が外部に流出した可能性があるという。",
+"fetched_at": "2026-12-12T10:30"
+},
+{
+"source": "Security NEXT",
+"title": "業務システムで情報流出か、放送への影響は確認されず - テレ朝",
+"url": "https://www.security-next.com/194064",
+"date": "2026-12-11T20:13",
+"summary": "テレビ朝日は、業務システムが侵害され、個人情報を含む情報が外部に流出した可能性があることを明らかにした。",
+"fetched_at": "2026-12-12T10:30"
+},
 {
 "source": "Security NEXT",
 "title": "F5のAIセキュリティ製品に脆弱性 - 悪用を確認",
@@ -1767,190 +1799,6 @@
 "url": "https://forest.watch.impress.co.jp/docs/news/2162331.html",
 "date": "2026-12-07T10:40",
 "summary": "高機能ファイラー「Files」が12月7日（日本時間）、v4.4へとアップデートされた。リストビューの［詳細］レイアウトに手が加えられたほか、フォルダー移動、ファイル検索、ユーザーインターフェイスの見直しなど、随所で多くの改善が施されている。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "「ゲームラボ」のファミコン・スーファミ・プレステ特集号が「Kindle＋」で読み放題！今なら月額99円／元Kindle Unlimiteの電子書籍読み放題サービス。なつかしゲーム機を徹底深掘り【Book Watch/セール情報】",
-"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2162358.html",
-"date": "2026-12-07T10:15",
-"summary": "",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "【本日まで】集英社の人気コミックスが50％OFF！3万冊以上でKindle本クーポン配布中／『銀河英雄伝説』『魔男のイチ』『あかね噺』『鬼滅の刃』『呪術廻戦』など【Book Watch/セール情報】",
-"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2162355.html",
-"date": "2026-12-07T10:11",
-"summary": "",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "Android 16スマホ「motorola edge 70 fusion」が約1万円引き！【Amazonブラックフライデー】【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2162353.html",
-"date": "2026-12-07T10:04",
-"summary": "Amazon.co.jpの年末ビッグセール「Amazonブラックフライデー」は、本日12月7日（月）が最終日。モトローラ（Motorola）のストアでは、Android 16搭載SIMフリースマートフォン「motorola edge 70 fusion」のセールが行われています。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "日本通信の格安SIM/eSIMが45％OFFの2,100円！【Amazonブラックフライデー】【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2162351.html",
-"date": "2026-12-07T10:01",
-"summary": "Amazon.co.jpの年末ビッグセール「Amazonブラックフライデー」は、本日12月7日（月）が最終日。その一環として、日本通信SIMのスターターパックのセールが行われています。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "腸活にも役立つ！整腸剤「新ビオフェルミン錠」が安い【Amazonブラックフライデー】【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2162350.html",
-"date": "2026-12-07T09:58",
-"summary": "Amazon.co.jpでは、12月7日（月）までの期間限定で年末のビッグセール「Amazonブラックフライデー」を開催しています。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "使い捨てカイロ「ホカロン」が安い！【Amazonブラックフライデー】【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2162346.html",
-"date": "2026-12-07T09:57",
-"summary": "Amazon.co.jpの年末ビッグセール「Amazonブラックフライデー」は、本日12月7日（月）が最終日。「ホカロン」のストアでは、使い捨てカイロ「ホカロン」シリーズのセールが行われています。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開／「Windows Server 2025」が対象。全76章、図1,400点・画面2,300点のボリューム【やじうまの杜】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html",
-"date": "2026-12-07T09:19",
-"summary": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "Security NEXT",
-"title": "先週注目された記事（2026年11月29日〜2026年12月5日）",
-"url": "https://www.security-next.com/193826",
-"date": "2026-12-07T09:11",
-"summary": "2026年11月29日から2026年12月5日までの1週間にSecurity NEXTにおいて注目度が高かった上位10記事は以下のとおり。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "Security NEXT",
-"title": "「Azure API Management」「PingIDM」の脆弱性悪用に注意 - 米当局",
-"url": "https://www.security-next.com/193818",
-"date": "2026-12-07T09:08",
-"summary": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、マイクロソフトのAPI管理サービスやPing IdentityのID管理製品に関する脆弱性3件について、悪用が確認されているとして注意を呼びかけた。侵害状況も確認するよう求めている。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "109シネマズへの不正アクセスで会員情報約170万件漏えいの可能性 東急レクリエーション",
-"url": "https://cybersecurity-jp.com/news/119937",
-"date": "2026-12-07T08:44",
-"summary": "東急レクリエーションは12月5日、運営する109シネマズの公式ウェブサイトへの不正アクセスについて第2報を公表し、シネマポイントカードの会員情報約170万件が漏えいした可能性が高いと発表した。12月2日に公表したキャンペ […]",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「ベンダー気質が抜けない」と言われた男の一蓮托生 ～ JSOL 板宮吉宏の CSIRT 構築と運用支援",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56985.html",
-"date": "2026-12-07T08:15",
-"summary": "一蓮托生。そんな覚悟を決めた冷静なメンバーがチームにいるなら、猛烈に頼りになることは間違いない。こんなヤツと一緒に仕事をしてキャリアを積んでみたい。だがその前に自分の覚悟も決める必要がある。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Cloudbase、ポジショントークなしで大手企業とホンネ討論 2026年総括＆2027年「先手」セミナー 12/14開催",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56984.html",
-"date": "2026-12-07T08:10",
-"summary": "Cloudbase株式会社は12月14日(月)、「【歳末特別セミナー】激動の2026年を振り返り＆2027年の『セキュリティの在り方』を徹底議論」をオンラインで開催する。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ファイアウォールに第三者が作成したとみられる不審な設定 ～ MJS M&Aパートナーズに不正アクセス",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56983.html",
-"date": "2026-12-07T08:05",
-"summary": "株式会社ミロク情報サービス子会社の株式会社MJS M&Aパートナーズは11月24日、同社の社内ネットワークへの不正アクセスについて発表した。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "ScanNetSecurity",
-"title": "IIJ「ISP向けMailSaaSソリューション」に不正アクセス、最大13事業者のメールアドレス・パスワードが漏えいした可能性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56982.html",
-"date": "2026-12-07T08:05",
-"summary": "株式会社インターネットイニシアティブ（IIJ）は11月30日、同社が一部のISP・ケーブルテレビ事業者に提供している「ISP向けMailSaaSソリューション」への不正アクセスについて発表した。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ビューカード会員サイト「VIEW’s NET」に不正アクセス、4,838件の個人情報が漏えい",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56981.html",
-"date": "2026-12-07T08:05",
-"summary": "株式会社ビューカードは12月2日、同社の会員サイト「VIEW’s NET」への不正アクセスについて発表した。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "ScanNetSecurity",
-"title": "チャットでの問い合わせ受付を停止 ～ ヤマトホールディングスで利用するチャットサービスに不正アクセス",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56980.html",
-"date": "2026-12-07T08:05",
-"summary": "ヤマトホールディングス株式会社は11月25日、同社サービスでの問い合わせ対応に利用しているチャットサービスへの不正アクセスについて発表した。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ゴルフダイジェスト・オンラインにリスト型攻撃、1,001件のアカウント情報閲覧",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56979.html",
-"date": "2026-12-07T08:05",
-"summary": "株式会社ゴルフダイジェスト・オンラインは11月25日、同社が運営するサービスへの不正ログインについて発表した。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "ScanNetSecurity",
-"title": "CODE BLUE 2026閉幕、37の国と地域から1,000名超来場 ～ 次回2027/11/30(火)～12/1(水) TAKANAWA GATEWAY",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56978.html",
-"date": "2026-12-07T08:00",
-"summary": "若手技術者・研究者の支援を目的に、25 歳以下の研究者へ講演の機会を提供するユーストラック（U25 枠）では、本年は 2 名が講演した。レビューボードはいずれの講演も高く評価し、審査の結果、リン・ホンテン氏に研究開発奨励金が授与された。奨励金は、レビューボードリーダーの中島 明日香氏から贈呈された。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ネットワークとSOCを連携、セキュアヴェイルとアライドテレシスが基本合意",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56977.html",
-"date": "2026-12-07T08:00",
-"summary": "株式会社セキュアヴェイルは11月10日、アライドテレシス株式会社と協業体制構築に関する基本合意を締結したと発表した。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "ScanNetSecurity",
-"title": "12/10・11開催「SamuraiDX 2026 冬」にHENNGEの石川祐樹氏が登壇 ～ DXを止めない不正アクセス対策とID管理を",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/07/56976.html",
-"date": "2026-12-07T08:00",
-"summary": "HENNGE株式会社は12月1日、12月10日・11日に開催される「SamuraiDX 2026 冬」に同社の石川祐樹氏が登壇すると発表した。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "「Windows 11」のビルドリビジョン、とうとう5桁に到達。4桁前提のシステムは注意！／12月のセキュリティ更新から、「バージョン 24H2/25H2/26H2」で広く展開",
-"url": "https://forest.watch.impress.co.jp/docs/news/2162299.html",
-"date": "2026-12-07T07:55",
-"summary": "「Windows 11 バージョン 24H2/25H2/26H2」でビルドリビジョン番号が4桁から5桁になることで、4桁を前提としたシステムで異常が発生する可能性がある。米Microsoftは12月4日（現地時間）、IT管理者を対象に注意を喚起するメッセージを「Windows message center」に掲載した。",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "【アップデート情報】窓の杜収録ソフト 12月7日 ～「Microsoft Edge」「RubyInstaller」「FastCopy Lite」など",
-"url": "https://forest.watch.impress.co.jp/docs/update/library/2162200.html",
-"date": "2026-12-07T07:30",
-"summary": "AI翻訳サービスのWindows用クライアントアプリ",
-"fetched_at": "2026-12-07T21:36"
-},
-{
-"source": "窓の杜",
-"title": "Microsoft、AIがアプリを作ってくれる「Copilot Code」（プレビュー）をWindows Insiderへ提供開始／プログラミング経験がなくても、「作りたいもの」を説明するだけでAIが代わりに開発",
-"url": "https://forest.watch.impress.co.jp/docs/news/2162295.html",
-"date": "2026-12-07T06:45",
-"summary": "米Microsoftは12月4日（現地時間）、「Copilot Code」（プレビュー）を「Windows Insider Program」の参加者向けに提供開始した。「Microsoft Ignite 2026」で発表されていたWindows版「Copilot」アプリの新機能で、プログラミングの経験がなくても、自然言語で「作りたいもの」を説明するだけで、AIが代わりにアプリやツール、スクリプトなどを生成してくれる。",
 "fetched_at": "2026-12-07T21:36"
 }
 ]
