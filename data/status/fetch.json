@@ -1,7 +1,7 @@
 {
- "at": "2026-12-12T10:30",
- "new_items": 4,
- "inbox": 225,
+ "at": "2026-12-12T19:31",
+ "new_items": 0,
+ "inbox": 200,
  "sources": [
   {
    "name": "サイバーセキュリティ.com",
@@ -31,7 +31,7 @@
   {
    "name": "窓の杜",
    "ok": true,
-   "count": 60
+   "count": 56
   },
   {
    "name": "piyolog",
@@ -41,7 +41,7 @@
   {
    "name": "JVN",
    "ok": true,
-   "count": 18
+   "count": 17
   }
  ]
 }
