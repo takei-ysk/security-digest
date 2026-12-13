@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T19:31",
+"updated": "2026-12-13T09:05",
 "items": [
 {
 "source": "piyolog",
@@ -1346,6 +1346,14 @@
 "fetched_at": "2026-12-08T15:45"
 },
 {
+"source": "JVN",
+"title": "会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性",
+"url": "https://jvn.jp/jp/JVN63837644/",
+"date": "2026-12-08T14:00",
+"summary": "総務省が提供する会計帳簿・収支報告書等作成ソフトには、クロスサイトスクリプティングの脆弱性が存在します。",
+"fetched_at": "2026-12-13T09:05"
+},
+{
 "source": "サイバーセキュリティ.com",
 "title": "ユナイテッドアローズが業務システムへの不正アクセスを発表し顧客情報漏えいのおそれ",
 "url": "https://cybersecurity-jp.com/news/120274",
@@ -1456,150 +1464,6 @@
 "date": "2026-12-08T09:23",
 "summary": "リモートアクセスソリューション「TeamViewer」のクライアントソフトに深刻な脆弱性が明らかとなった。予防措置を講じるとともに、すみやかなアップデートを呼びかけている。",
 "fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "Security NEXT",
-"title": "米当局、「Exchange Server」の脆弱性悪用に注意喚起",
-"url": "https://www.security-next.com/193871",
-"date": "2026-12-08T08:49",
-"summary": "マイクロソフトのメールサーバ製品「Exchange Server」においてゼロデイ脆弱性が確認された問題について、米当局は緩和策をただちに適用するよう注意を呼びかけた。侵害状況の確認も求めている。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "窓の杜",
-"title": "エレコムのHDMIケーブルが最大60％OFF！Amazonでセール中【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2162663.html",
-"date": "2026-12-08T08:45",
-"summary": "Amazon.co.jpのタイムセールコーナーでは現在、エレコム製HDMIケーブルのセールが行われています。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "窓の杜",
-"title": "Amazonで「Kindle本 99円セール」！『メイドインアビス』『キルミーベイベー』などマンガも多数／『まんがサイエンス』『六三四の剣』『小林さんちのメイドラゴン』なども【Book Watch/セール情報】",
-"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2162662.html",
-"date": "2026-12-08T08:41",
-"summary": "",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "オロのSaaS管理サービスapplogで不正アクセス 顧客の認証情報などが漏えい",
-"url": "https://cybersecurity-jp.com/news/120189",
-"date": "2026-12-08T08:40",
-"summary": "オロは12月7日、クラウドサービス「applog（旧名称：dxeco）」で第三者による不正アクセスがあり、お客様情報の一部が外部に漏えいしたと発表した。注目点は、顧客が外部サービスとの連携用に登録したパスワードやAPIキ […]",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "エプソン製インクジェットプリンターにNULLポインタ参照の脆弱性でDoSの恐れ",
-"url": "https://cybersecurity-jp.com/news/120190",
-"date": "2026-12-08T08:39",
-"summary": "JVNは12月7日、セイコーエプソンの複数のインクジェットプリンターにNULLポインタ参照の脆弱性が存在すると公表した。深刻度はCVSS v3.1で5.3の中程度で、影響は可用性に限られるとされる。 概要 JVNによると […]",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Can We Trust AI SOC? Sen Ueno Grills Exaforce with 20 Questions",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56993.html",
-"date": "2026-12-08T08:15",
-"summary": "11月9日に掲載した記事について英訳版を公開したいという申し出があり、このたび掲載することとした。AI への権限委譲や誤判定時の責任の所在から、AI による業務代替が次世代の人材育成に及ぼす影響まで、本誌編集長上野の 20 の質問は、AI SOC の導入・運用に伴う主要な論点を過不足なく押さえ、さらには社会における AI 利活用全般にも通じる問いを含んでおり、こうした質問の網羅性と射程の広さに、言語の壁を越えて共有する価値を見いだされた",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ランサム攻撃受け体制強化、YCC情報システムが「AI SOC」導入",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56992.html",
-"date": "2026-12-08T08:10",
-"summary": "株式会社YCC情報システムは11月26日、NTTドコモビジネス株式会社が提供する「AI SOC」を導入し、2026年11月から運用を開始したと発表した。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「フコク生命お客さまマイページ」に不正アクセス、約52万人の顧客情報が漏えいした可能性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56991.html",
-"date": "2026-12-08T08:05",
-"summary": "富国生命保険相互会社は12月2日、同社が提供する「フコク生命お客さまマイページ」への不正アクセスについて発表した。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "文部科学省の政府調達情報システムを構成するサーバに不正アクセス、データベース内の情報が漏えいした可能性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56990.html",
-"date": "2026-12-08T08:05",
-"summary": "文部科学省は11月25日、同省の政府調達情報システムを構成するサーバへの不正アクセスについて発表した。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「ロリポップ！レンタルサーバー」への不正アクセス、51万6,564件の顧客情報が漏えい",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56989.html",
-"date": "2026-12-08T08:05",
-"summary": "GMOペパボ株式会社は11月27日、同社が運営する「ロリポップ！レンタルサーバー」への不正アクセスについて発表した。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "エーエフシー運営のECサイトに不正アクセス、30万2,580名の顧客情報が漏えいした可能性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56988.html",
-"date": "2026-12-08T08:05",
-"summary": "株式会社エーエフシーは11月26日、同社が運営するECサイトへの不正アクセスについて発表した。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「KARTE」への不正アクセス、最大約374万件の「ニューバランス公式オンラインストア」会員情報が漏えい",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56987.html",
-"date": "2026-12-08T08:05",
-"summary": "株式会社ニューバランス ジャパンは11月26日、同社が利用している株式会社プレイド提供のサービス「KARTE」への不正アクセスについて発表した。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "窓の杜",
-"title": "2026年12月のAndroidセキュリティ情報、ユーザー操作不要の権限昇格脆弱性などに対処／深刻度最高の「Critical」は3件",
-"url": "https://forest.watch.impress.co.jp/docs/news/2162656.html",
-"date": "2026-12-08T08:05",
-"summary": "米Googleは12月7日（現地時間）、Android OSのセキュリティ情報（Android Security Bulletin：ASB）を発表した。216件の脆弱性が修正された11月から一転、今月修正された脆弱性は21件と小規模だ。深刻度の評価は、4段階中最高の「Critical」が3件、2番目の「High」が18件となっている。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "GSXがきらやか銀行全職員に認定資格講座SecuriST「セキュリティパスポート講座」提供",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/08/56986.html",
-"date": "2026-12-08T08:00",
-"summary": "グローバルセキュリティエキスパート株式会社（GSX）は11月24日、株式会社きらやか銀行の全職員630名に認定資格講座SecuriST「セキュリティパスポート講座」を提供すると発表した。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "窓の杜",
-"title": "「Adobe Express Photos」が勝手にインストールされて困るという報告が多数／その理由と消し方、ブロック方法【やじうまの杜】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162524.html",
-"date": "2026-12-08T06:45",
-"summary": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "Security NEXT",
-"title": "共育推進事業サイトで個人情報流出の可能性 - 厚労省",
-"url": "https://www.security-next.com/193759",
-"date": "2026-12-07T21:55",
-"summary": "厚生労働省は、「共働き・共育て推進事業（共育プロジェクト）」の再委託先が運営するウェブサイトが侵害され、個人情報が流出した可能性があることを明らかにした。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "Security NEXT",
-"title": "「Apache OpenMeetings」に脆弱性18件 - 「クリティカル」も複数",
-"url": "https://www.security-next.com/193832",
-"date": "2026-12-07T21:35",
-"summary": "オープンソースのウェブ会議システム「Apache OpenMeetings」に複数の脆弱性が明らかとなった。「クリティカル（Critical）」とされる脆弱性も複数含まれる。",
-"fetched_at": "2026-12-08T15:45"
-},
-{
-"source": "Security NEXT",
-"title": "「Veeam Backup & Replication」関連の脆弱性20件を追加公表",
-"url": "https://www.security-next.com/193772",
-"date": "2026-12-07T19:48",
-"summary": "Veeam Softwareは現地時間2026年12月1日、バックアップソフト「Veeam Backup & Replication」と関連製品に関する脆弱性について明らかにした。",
-"fetched_at": "2026-12-07T21:36"
 }
 ]
 }
