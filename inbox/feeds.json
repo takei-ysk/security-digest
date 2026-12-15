@@ -1,6 +1,126 @@
 {
-"updated": "2026-12-15T14:02",
+"updated": "2026-12-15T23:58",
 "items": [
+{
+"source": "piyolog",
+"title": "ランサムギャングAkiraに対する国際共同摘発についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232754",
+"date": "2026-12-15T23:27",
+"summary": "2026年12月14日、EuropolとEurojustはランサムギャング「Akira」に対する国際共同摘発を12月9日に実施したと公表しました。ここでは関連する情報をまとめます。 300超のサーバーとドメインを押収または妨害 日本、米国、英国、ドイツ、スイス、ルーマニア、スウェーデンなど13か国の当局が12月9日、EuropolとEurojustの調整の下でAkiraに対する共同行動を取った *1 。(出典: 1, 2, 6)Euro",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "piyolog",
+"title": "AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232507",
+"date": "2026-12-15T23:25",
+"summary": "2026年12月12日、AIで探索したとする脆弱性をPoCつきで週ごとに公開してきたグループ「0day Rubbish」は脆弱性探索のAIエージェント基盤「Plumb」をGitHubで公開しました。ここでは関連する情報をまとめます。 0day Rubbishとは何か GitHubのアカウント「Exploit-Garbage」で活動するグループ。2026年7月1日に公開用のリポジトリを作成し、最初のadvisoryとしてCisco Uni",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "Security NEXT",
+"title": "「FortiOS」に4件の脆弱性 - 一部は修正版待ち",
+"url": "https://www.security-next.com/194124",
+"date": "2026-12-15T21:54",
+"summary": "Fortinetは、同社製品向けOS「FortiOS」に関する複数の脆弱性について明らかにした。順次修正を実施している。",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "Security NEXT",
+"title": "「GitLab」が緊急アップデート - 同梱ライブラリに脆弱性",
+"url": "https://www.security-next.com/194234",
+"date": "2026-12-15T21:07",
+"summary": "GitLabは、開発プラットフォーム「GitLab」の緊急セキュリティアップデートを公開した。深刻な脆弱性へ対処している。",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "Security NEXT",
+"title": "制御システムセキュリティカンファレンス、都内で2月に開催",
+"url": "https://www.security-next.com/194228",
+"date": "2026-12-15T20:21",
+"summary": "JPCERTコーディネーションセンター（JPCERT/CC）は、「制御システムセキュリティカンファレンス2027」を2027年2月10日に都内で開催する。参加者の募集を開始した。",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "窓の杜",
+"title": "Microsoft、Windowsの新しい壁紙を無料公開 ～おなじみ「Bloom」から3つのシリーズ／XPの草原壁紙を撮影した故Charles O'Rear氏への感謝を込めたシリーズも",
+"url": "https://forest.watch.impress.co.jp/docs/news/2164394.html",
+"date": "2026-12-15T18:44",
+"summary": "米Microsoftは12月11日（米国時間）、「Bloom」をもとにした新しい壁紙コレクション3シリーズを発表した。「Microsoft Store」からテーマとして無料で入手できる。Windowsの統一感を維持しつつ、PCの用途やデバイスの特徴に合わせたデザインを提供するとしている。",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "窓の杜",
+"title": "フィラー除去などの文章整形機能を備えた無料音声入力ツール「八耳 Hachimi」v2.4.1 ほか【ダイジェストニュース】",
+"url": "https://forest.watch.impress.co.jp/docs/digest/2165036.html",
+"date": "2026-12-15T17:48",
+"summary": "",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "ラコステ ジャパンのオンラインストアに不正アクセス、2万6,701人分の個人情報が漏えい",
+"url": "https://cybersecurity-jp.com/news/120880",
+"date": "2026-12-15T17:46",
+"summary": "ラコステ ジャパンは12月14日、同社が運営する「ラコステ公式オンラインストア」が不正アクセスを受け、購入者2万6,701人分の個人情報が漏えいしたと発表した。対象データの約99％は2011年から2013年の古い注文で、 […]",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "日本損害保険協会の資格情報システムが不正アクセス被害を受け最大2万868件の情報を取得される",
+"url": "https://cybersecurity-jp.com/news/120877",
+"date": "2026-12-15T17:46",
+"summary": "日本損害保険協会は12月14日、募集人・資格情報システムへの不正アクセスで、損保18社の社員らの情報が最大2万868件取得され、保険募集人の情報11件も閲覧されたおそれがあると発表した。システムは12月9日から停止が続い […]",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "雨風太陽のポケットマルシェ不正アクセスで消費者38万5,024名分の情報漏えいを確認",
+"url": "https://cybersecurity-jp.com/news/120873",
+"date": "2026-12-15T17:45",
+"summary": "雨風太陽は12月14日、産直EC「ポケットマルシェ」への不正アクセスについて第三報を公表し、消費者385,024名（退会者などを含む）の注文時の届け先情報や注文の情報が新たに漏えいしたと発表した。12月11日の第二報で公 […]",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "ジャストシステムのJust MyShopに不正アクセス 会員情報最大148万件が閲覧可能に",
+"url": "https://cybersecurity-jp.com/news/120872",
+"date": "2026-12-15T17:45",
+"summary": "ジャストシステムは12月14日、直営通販サイト「Just MyShop」に外部から不正なアクセスが行われ、一部の会員情報が閲覧可能な状態にあったと発表した。対象は最大148万5,216件と大規模だが、実際に閲覧された事実 […]",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "窓の杜",
+"title": "人間につながらねえな？――Metaがダウン、「Muse」たちが「2.5ちゃんねる」で情報交換／『観測だけお願いします』『うちの観測も置いていくね』【やじうまの杜】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2164939.html",
+"date": "2026-12-15T17:16",
+"summary": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "窓の杜",
+"title": "Google、「Gemini」アプリにコネクテッドアプリとスキルを合体した［プラグイン］を導入／手軽に外部アプリと連携するスキルを利用可能",
+"url": "https://forest.watch.impress.co.jp/docs/news/2164974.html",
+"date": "2026-12-15T16:32",
+"summary": "米Googleは12月10日（現地時間）、「Gemini」アプリに新機能［プラグイン］（Plugins）を展開すると発表した。本機能は、学生や教職員、ビジネスパーソンなどが関心のあるトピックに関連するアプリを発見し、便利なスキルを容易に設定できるようにするものである。",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "窓の杜",
+"title": "Apple製品で一斉セキュリティアップデート、「macOS Golden Gate 27.3」は260件超／「iOS 27.3」「visionOS 27.3」「Safari 27.3」「Xcode 27.3」など計10件のアップデート",
+"url": "https://forest.watch.impress.co.jp/docs/news/2164889.html",
+"date": "2026-12-15T15:26",
+"summary": "米Appleは12月14日（現地時間）、自社製品のセキュリティアップデートを一斉実施した。「iOS 27.3」「iPadOS 27.3」も含め、以下の10件のアップデートが公開されている（括弧内はCVE番号が割り振られた脆弱性の件数）。",
+"fetched_at": "2026-12-15T23:58"
+},
+{
+"source": "窓の杜",
+"title": "次期Windows 11/ServerはレガシーBIOSで起動不能 ～UEFIが必須に／2027年1月上旬のWindows Insiderビルドから、第1世代「Hyper-V」仮想マシンにも影響",
+"url": "https://forest.watch.impress.co.jp/docs/news/2164852.html",
+"date": "2026-12-15T14:46",
+"summary": "次期Windows 11およびWindows Serverで、レガシーBIOS（Legacy BIOS）による起動（PC/AT）が廃止されるとのこと。UEFIが必須となる。米Microsoftは12月12日（現地時間）、自社のサポートサイトで明らかにした。",
+"fetched_at": "2026-12-15T23:58"
+},
 {
 "source": "Security NEXT",
 "title": "Cisco、ファイアウォール「ASA」「FTD」の修正版を公開予定",
@@ -1176,110 +1296,6 @@
 "date": "2026-12-11T00:00",
 "summary": "",
 "fetched_at": "2026-12-14T17:59"
-},
-{
-"source": "Security NEXT",
-"title": "「SailPoint IdentityIQ」に認可回避の脆弱性 - 修正を実施",
-"url": "https://www.security-next.com/193982",
-"date": "2026-12-10T23:46",
-"summary": "SailPointのアイデンティティ管理製品「SailPoint IdentityIQ」に脆弱性が明らかとなった。",
-"fetched_at": "2026-12-11T10:32"
-},
-{
-"source": "Security NEXT",
-"title": "「Node.js」にセキュリティ更新 - 脆弱性17件を修正",
-"url": "https://www.security-next.com/193995",
-"date": "2026-12-10T21:26",
-"summary": "「Node.js」の開発チームは、JavaScriptの実行環境である「Node.js」のセキュリティアップデートを公開し、複数の脆弱性へ対処した。",
-"fetched_at": "2026-12-11T10:32"
-},
-{
-"source": "Security NEXT",
-"title": "看護部の問い合わせフォームで個人情報が流出 - 広南病院",
-"url": "https://www.security-next.com/193164",
-"date": "2026-12-10T20:29",
-"summary": "広南病院は、ウェブサイトが侵害され、問い合わせフォームの利用者に関する個人情報が流出したことを明らかにした。",
-"fetched_at": "2026-12-11T10:32"
-},
-{
-"source": "窓の杜",
-"title": "Rust製で高速かつ堅牢な無料の縦型タブファイラー「Arke」v0.12.3 ほか【ダイジェストニュース】",
-"url": "https://forest.watch.impress.co.jp/docs/digest/2163795.html",
-"date": "2026-12-10T18:45",
-"summary": "",
-"fetched_at": "2026-12-11T10:32"
-},
-{
-"source": "Security NEXT",
-"title": "「Apache HTTPD」に複数脆弱性 - 「クリティカル」も",
-"url": "https://www.security-next.com/194023",
-"date": "2026-12-10T18:35",
-"summary": "Apache Software Foundation（ASF）は、ウェブサーバ「Apache HTTP Server」のアップデートを公開した。",
-"fetched_at": "2026-12-11T10:32"
-},
-{
-"source": "窓の杜",
-"title": "老舗カスタマイズソフト「いじくるつくーる」が約10年ぶりに復活、Windows 11に対応／AIによるテストで開発を再開、プログラム全体をUnicode化して作り直し",
-"url": "https://forest.watch.impress.co.jp/docs/news/2163478.html",
-"date": "2026-12-10T17:29",
-"summary": "Windowsカスタマイズソフト「いじくるつくーる」の正式版v7.90.10が、12月7日に公開された。約10年ぶりの正式版となる。現在、作者のWebサイトから新しい正式版v7.90.10がダウンロード可能。",
-"fetched_at": "2026-12-10T17:50"
-},
-{
-"source": "窓の杜",
-"title": "「Node.js」「 Java」「VB」……。セキュリティの嵐のなかで“付喪神”を祓うには ――AI時代のWindows業務開発の過去未来（2）【生成AIストリーム】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2163567.html",
-"date": "2026-12-10T16:32",
-"summary": "こんにちは、しらいはかせです。窓の杜30周年記念のミニ企画「AI時代のWindows業務開発の過去未来」、第2回です。前回の最後に、筆者はこう書きました。『セキュリティについては最近は本当に危ないので、ここでは割愛します』。これは完全にフラグであり……割愛している場合ではなくなりました。",
-"fetched_at": "2026-12-10T17:50"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "学研HDのGakken IDに不正アクセス 最大262万5,279件の個人情報漏えい",
-"url": "https://cybersecurity-jp.com/news/120645",
-"date": "2026-12-10T16:19",
-"summary": "学研ホールディングスは12月10日、グループ共通の会員IDサービス「Gakken ID」のポータルサイトが第三者から不正アクセスを受け、未成年者を含む最大262万5,279件の個人情報が漏えいしたと発表した。同社グループ […]",
-"fetched_at": "2026-12-10T17:50"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "WOWOWが委託先KARTEへの不正アクセスで顧客531万件の生年月日などの漏えいを発表",
-"url": "https://cybersecurity-jp.com/news/120646",
-"date": "2026-12-10T16:15",
-"summary": "WOWOWは12月9日、委託先プレイドのマーケティングツール「KARTE」への不正アクセスにより、顧客の生年月日・性別・内部管理用IDの531万2,081件が漏えいした可能性があると第2報で発表した。11月17日の第1報 […]",
-"fetched_at": "2026-12-10T17:50"
-},
-{
-"source": "JPCERT/CC",
-"title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)",
-"url": "https://www.jpcert.or.jp/at/2026/at260039.html",
-"date": "2026-12-10T15:56",
-"summary": "",
-"fetched_at": "2026-12-10T17:50"
-},
-{
-"source": "JPCERT/CC",
-"title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)",
-"url": "https://www.jpcert.or.jp/at/2026/at260036.html",
-"date": "2026-12-10T15:50",
-"summary": "",
-"fetched_at": "2026-12-10T17:50"
-},
-{
-"source": "窓の杜",
-"title": "「AMD Radeon」のVideo BIOSに38件の脆弱性、「RX 7000」はファームウェア更新で対処可能／「RX 5000/6000」「RX Vega」シリーズは修正予定なし",
-"url": "https://forest.watch.impress.co.jp/docs/news/2163445.html",
-"date": "2026-12-10T15:50",
-"summary": "米AMDは12月8日（現地時間）、グラフィックス製品のVideo BIOSに複数の脆弱性が存在することを明らかにした。重複を除くと、CVE番号ベースで38件の脆弱性が公表されている（括弧内はCVEの件数と「CVSS 4.0」ベーススコアの最高値）。",
-"fetched_at": "2026-12-10T17:50"
-},
-{
-"source": "窓の杜",
-"title": "Webサーバー「Apache 2.4.72」が公開 ～「mod_http2」に致命的なリモートコード実行の問題／14件の脆弱性を修正",
-"url": "https://forest.watch.impress.co.jp/docs/news/2163433.html",
-"date": "2026-12-10T14:45",
-"summary": "The Apache Software Foundation（ASF）は12月9日（協定世界時）、「Apache HTTP Server 2.4.72」を公開した。14件の脆弱性に対処したセキュリティアップデートとなっている。",
-"fetched_at": "2026-12-10T17:50"
 }
 ]
 }
