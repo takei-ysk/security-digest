@@ -1,7 +1,7 @@
 {
- "at": "2026-12-15T23:58",
- "new_items": 15,
- "inbox": 162,
+ "at": "2026-12-16T12:43",
+ "new_items": 25,
+ "inbox": 161,
  "sources": [
   {
    "name": "サイバーセキュリティ.com",
@@ -15,33 +15,33 @@
   },
   {
    "name": "ScanNetSecurity",
-   "ok": true,
-   "count": 42
+   "ok": false,
+   "error": "HTTP Error 502: Gateway Error"
   },
   {
    "name": "IPA",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "JPCERT/CC",
    "ok": true,
-   "count": 1
+   "count": 25
   },
   {
    "name": "窓の杜",
    "ok": true,
-   "count": 51
+   "count": 50
   },
   {
    "name": "piyolog",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "name": "JVN",
    "ok": true,
-   "count": 6
+   "count": 11
   }
  ]
 }
