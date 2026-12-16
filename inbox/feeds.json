@@ -1,6 +1,86 @@
 {
-"updated": "2026-12-16T18:11",
+"updated": "2026-12-17T03:55",
 "items": [
+{
+"source": "piyolog",
+"title": "AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/020343",
+"date": "2026-12-17T02:03",
+"summary": "2026年12月9日、セキュリティ企業のZscalerはAIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃者による攻撃活動の分析を公表しました。ここでは関連する情報をまとめます。 Cairnを使った攻撃活動 Zscaler ThreatLabzの観測によれば、身元不明の中国語話者の攻撃者が2026年9月から11月にかけて、台湾と東南アジアを中心とする50超の組織を標的にした。目的はサイバー諜報と金融データの窃取の2つ。",
+"fetched_at": "2026-12-17T03:55"
+},
+{
+"source": "piyolog",
+"title": "お名前 .com レンタルサーバーへの不正アクセスについてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015951",
+"date": "2026-12-17T01:59",
+"summary": "2026年12月14日、GMOインターネットは「お名前.com レンタルサーバー」への第三者による不正アクセスと、「ConoHa WING」を含む全Webサーバーの停止を公表しました。ここでは関連する情報をまとめます。 一部のWebサーバーで不正アクセスの可能性を検知 経過は次のとおり。 12月12日19時50分頃、お名前.com レンタルサーバーの一部のWebサーバーで不正アクセスの可能性を検知し、調査を開始(出典: 1, 3)。 1",
+"fetched_at": "2026-12-17T03:55"
+},
+{
+"source": "piyolog",
+"title": "Oracle Database の脆弱性 CVE-2026-127507(Oracle24Shell)についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015702",
+"date": "2026-12-17T01:57",
+"summary": "2026年12月15日、Oracle は Critical Security Patch Update(CSPU)で Oracle Database の XML Database に存在する脆弱性 CVE-2026-127507(通称 Oracle24Shell)を修正し、脆弱性情報を公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? Oracle Database Server の XML Database",
+"fetched_at": "2026-12-17T03:55"
+},
+{
+"source": "piyolog",
+"title": "MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015201",
+"date": "2026-12-17T01:52",
+"summary": "2026年12月12日、セキュリティ研究者が MediaTek の Wi-Fi ドライバー mt_wifi の認証回避など複数の脆弱性を、事前の調整なしに技術解説と PoC とともに公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? 研究者は MediaTek のクローズドソースの Wi-Fi ドライバー mt_wifi に、パスワードを知らない端末が WPA2 と WPA3 のネットワークへ接続できる認証回",
+"fetched_at": "2026-12-17T03:55"
+},
+{
+"source": "Security NEXT",
+"title": "中古ゴルフ用品通販サイトに不正アクセス - 個人情報流出",
+"url": "https://www.security-next.com/194275",
+"date": "2026-12-16T23:37",
+"summary": "中古ゴルフ用品の通販、買い取りサイト「ゴルフドゥ！オンラインショップ」が不正アクセスを受け、個人情報が流出したことがわかった。",
+"fetched_at": "2026-12-17T03:55"
+},
+{
+"source": "Security NEXT",
+"title": "10月のフィッシングURL、約47％増 - 悪用ブランドは128件に",
+"url": "https://www.security-next.com/193237",
+"date": "2026-12-16T22:44",
+"summary": "2026年10月におけるフィッシング攻撃の報告数は前月を上回り、3カ月連続で増加となった。悪用されたURL件数やブランド件数も増加している。",
+"fetched_at": "2026-12-17T03:55"
+},
+{
+"source": "Security NEXT",
+"title": "ランサム被害の疑い、約30社の新聞番組表に影響 - 日刊スポーツ",
+"url": "https://www.security-next.com/194011",
+"date": "2026-12-16T22:10",
+"summary": "日刊スポーツホールディングスは、日刊スポーツ新聞東京本社の新聞製作システムで障害が発生したことを明らかにした。",
+"fetched_at": "2026-12-17T03:55"
+},
+{
+"source": "Security NEXT",
+"title": "会員サービスで第三者が個人情報を参照 - 西武HD",
+"url": "https://www.security-next.com/193896",
+"date": "2026-12-16T21:29",
+"summary": "西武ホールディングスと西武・プリンスホテルズワールドワイドは、ウェブサイトより会員情報が外部に流出したことを明らかにした。",
+"fetched_at": "2026-12-17T03:55"
+},
+{
+"source": "窓の杜",
+"title": "ローカル処理で無料の議事録作成ツール「Teams会議ローカル議事録ツール」v1.3.3 ほか【ダイジェストニュース】",
+"url": "https://forest.watch.impress.co.jp/docs/digest/2165456.html",
+"date": "2026-12-16T19:52",
+"summary": "",
+"fetched_at": "2026-12-17T03:55"
+},
+{
+"source": "窓の杜",
+"title": "無料の歌声合成アプリ「VoiSona」にAndroid版が登場／2種類のボイスライブラリが付属、DAWなしで歌声作成が可能",
+"url": "https://forest.watch.impress.co.jp/docs/news/2165385.html",
+"date": "2026-12-16T18:50",
+"summary": "（株）テクノスピーチは12月10日、歌声合成アプリ「VoiSona」のAndroid版をGoogle Playにて無料で提供開始した。これにより、同アプリはWindows/macOS/iOS/iPadOS/Androidのすべての主要OSで利用可能となった。",
+"fetched_at": "2026-12-17T03:55"
+},
 {
 "source": "窓の杜",
 "title": "Googleが判断特化モデル「Gemini Decision 2」を発表 ～価格据え置きで精度・速度向上／長いコンテキストやマルチモーダルの判断などで大きな飛躍",
@@ -1296,38 +1376,6 @@
 "date": "2026-12-13T09:18",
 "summary": "Microsoftは12月10日（米国時間）、IISの定例外のセキュリティ更新を公開した。同社は深刻度をCriticalとし、悪用を確認しているとしている。 概要 脆弱性はCVE-2026-105519。認証なしの攻撃者 […]",
 "fetched_at": "2026-12-13T17:35"
-},
-{
-"source": "piyolog",
-"title": "Amadeus のシステム障害による多数の国内線欠航についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/12/012155",
-"date": "2026-12-12T01:21",
-"summary": "2026年12月9日、日本航空(JAL)と全日本空輸(ANA)で空港のシステムに不具合が発生し、国内線に遅延や欠航が相次ぎました。ここでは関連する情報をまとめます。 保安検査場と搭乗口で搭乗券の読み取りエラー 12月9日12時30分ごろ、羽田空港や福岡空港など国内の複数の空港でJALの保安検査場と搭乗口の端末に不具合が発生した。搭乗券の読み取りでエラーが発生し、一部では端末を使わず係員の手作業の確認に切り替えたことから乗客の通過に時間が",
-"fetched_at": "2026-12-12T10:30"
-},
-{
-"source": "Security NEXT",
-"title": "「BIG-IP APM」に深刻な脆弱性 - すでに悪用を確認",
-"url": "https://www.security-next.com/194087",
-"date": "2026-12-11T23:53",
-"summary": "F5は、同社のアクセス管理製品「BIG-IP Access Policy Manager（APM）」に深刻な脆弱性が明らかになったとして、修正プログラムを公開した。すでに悪用を確認しており、注意を呼びかけている。",
-"fetched_at": "2026-12-12T10:30"
-},
-{
-"source": "Security NEXT",
-"title": "信用情報センターで個人情報流出の可能性 - 全銀協",
-"url": "https://www.security-next.com/194095",
-"date": "2026-12-11T22:18",
-"summary": "全国銀行協会は、全国銀行個人信用情報センターの関連システムがサイバー攻撃を受けたことを明らかにした。個人情報が外部に流出した可能性があるという。",
-"fetched_at": "2026-12-12T10:30"
-},
-{
-"source": "Security NEXT",
-"title": "業務システムで情報流出か、放送への影響は確認されず - テレ朝",
-"url": "https://www.security-next.com/194064",
-"date": "2026-12-11T20:13",
-"summary": "テレビ朝日は、業務システムが侵害され、個人情報を含む情報が外部に流出した可能性があることを明らかにした。",
-"fetched_at": "2026-12-12T10:30"
 }
 ]
 }
