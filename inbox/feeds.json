@@ -1,6 +1,206 @@
 {
-"updated": "2026-12-17T03:55",
+"updated": "2026-12-17T10:24",
 "items": [
+{
+"source": "Security NEXT",
+"title": "Cisco製FWのVPN機能に脆弱性、すでに悪用も - 9月の強化版で対処",
+"url": "https://www.security-next.com/194330",
+"date": "2026-12-17T09:46",
+"summary": "Cisco Systemsは、ファイアウォール製品のVPN機能に深刻な脆弱性があり、すでに悪用されていることを明らかにした。9月に公開したセキュリティ強化版で対策を講じていたという。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "JVN",
+"title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
+"url": "https://jvn.jp/vu/JVNVU97767394/",
+"date": "2026-12-17T09:30",
+"summary": "CERT/CCから本件に関するアドバイザリが公表されました。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "窓の杜",
+"title": "Meta、音声付き動画を作る「Muse Video 2」発表、秘書AI「Muse」にも組み込み／長さは最大30秒、複数シーンを一括生成、つなげて長い動画にも。「Muse Image 2」も同時発表",
+"url": "https://forest.watch.impress.co.jp/docs/news/2165483.html",
+"date": "2026-12-17T09:15",
+"summary": "米Metaは12月16日（現地時間）、動画生成モデル 「Muse Video 2」 と画像生成モデル 「Muse Image 2」 を発表した。同社のパーソナルAIエージェント「Muse」に両モデルを順次導入し、「Meta AI」では「Muse Image 2」で画像の生成・編集を強化する。開発者は「Meta Model API」から両モデルを利用できるほか、「Muse Code」から「Muse Video 2」で動画を作らせることもで",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "Security NEXT",
+"title": "米当局、悪用確認の脆弱性22件に注意喚起 - 18件は対応期限を3日後に",
+"url": "https://www.security-next.com/194322",
+"date": "2026-12-17T09:14",
+"summary": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は現地時間2026年12月16日、「悪用が確認された脆弱性カタログ（KEV）」に22件の脆弱性を追加した。このうち18件は対応期限を3日後とするなど早急な対応を求めている。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "三菱自動車ファイナンスがChatPlus経由で最大2万7,082件の顧客情報漏えいのおそれと発表",
+"url": "https://cybersecurity-jp.com/news/120944",
+"date": "2026-12-17T08:53",
+"summary": "三菱自動車ファイナンス（MMF）は12月15日、利用する外部チャットサービス「ChatPlus」の提供元で第三者による不正アクセスが発生し、顧客情報が漏えいした可能性があると発表した。対象は最大2万7,082件で、運転免 […]",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "名鉄観光サービスがWebへの不正アクセスで最大約400万件の情報流出の可能性を公表",
+"url": "https://cybersecurity-jp.com/news/120943",
+"date": "2026-12-17T08:52",
+"summary": "名鉄観光サービスは12月15日、同社が管理するWEBシステムで不正アクセスの痕跡を確認し、顧客の個人情報を含むデータが外部へ流出した可能性があると発表した。調査対象のデータは最大約400万件で、パスポート番号を含む。12 […]",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "NHNテコラスがMMDS不正アクセスの第4報で契約34社すべてを漏えいとして扱うと発表",
+"url": "https://cybersecurity-jp.com/news/120956",
+"date": "2026-12-17T08:50",
+"summary": "NHNテコラスは12月16日、メール配信サービス「MMDS」への不正アクセスの第4報で、契約する34社すべてを情報漏えいがあったものとして扱うと発表した。一部ではデータの持ち出しも確認している。第3報の「全顧客が対象の可 […]",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "窓の杜",
+"title": "Oracle、今年最後の「CSPU」で305件のセキュリティパッチ ～「10.0」満点の脆弱性も／「Oracle Communications」が110件で最多、「Oracle VM VirtualBox」も15件",
+"url": "https://forest.watch.impress.co.jp/docs/news/2165271.html",
+"date": "2026-12-17T08:32",
+"summary": "米Oracleは12月15日（現地時間）、月例のセキュリティ更新「Critical Security Patch Update」（CSPU）を実施した。今回の新規セキュリティパッチは計305件。今年最後の定例セキュリティ更新となる。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "教えて杉浦さん ～ 日本ハッカー協会 杉浦隆幸に聞く 1,000万件級漏えいが止まらない理由",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57087.html",
+"date": "2026-12-17T08:15",
+"summary": "11月25日、東京両国で、セキュリティ業界の井上陽水と奥田民生とでも言うべき、2 名の専門家による一夜限りのセッションが開催された。ちなみに、武田一城と杉浦隆幸のどっちが井上陽水でどっちが奥田民生なのかなどとは決して聞かないでほしい。理由は、そこまで考えていないからだ。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "GSX、アクセンチュアによるTOB成立 1,081億円規模",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57086.html",
+"date": "2026-12-17T08:10",
+"summary": "アクセンチュア株式会社は12月16日、グローバルセキュリティエキスパート株式会社（代表取締役社長 青柳史郎、東京証券取引所グロース市場、以下GSX）に対する公開買付けが成立したと発表した。実質的な取引対価1,081億円でGSXを取得する予定。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "ベリサーブ、IoT製品メーカー向け「JC-STAR適合ラベル申請支援サービス」提供開始 実機テストも",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57085.html",
+"date": "2026-12-17T08:10",
+"summary": "株式会社ベリサーブは12月1日、「JC-STAR適合ラベル申請支援サービス」の提供を開始した。インターネット通信が可能なIoT製品を開発・製造・販売する事業者のうち、JC-STAR★1の適合ラベル取得を目指す事業者が対象。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "品質保証エンジニアの6割超がセキュリティ実務に関与、課題首位は「専門人材不足」ベリサーブ500名調査",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57084.html",
+"date": "2026-12-17T08:10",
+"summary": "株式会社ベリサーブは11月24日、同社が運営するオウンドメディア「Hello, Quality World!（HQW!）」で実施した「QAエンジニアの業務・キャリア・生成AI活用に関する調査」の結果を発表した。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "フロンティアAI時代の脆弱性対応へ、ベリサーブが優先順位付けから復旧まで支援",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57083.html",
+"date": "2026-12-17T08:10",
+"summary": "株式会社ベリサーブは11月12日、脆弱性対応から復旧体制整備までを一貫して支援する「サイバーセキュリティ強化ソリューション」の提供を開始した。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "ソースネクスト、2,251万件の会員情報流出の最終報告公表 2023年から認証なしのAPIが外部露出",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57082.html",
+"date": "2026-12-17T08:05",
+"summary": "ソースネクストが不正アクセスの最終報告を公表し、2251万9986件の会員情報の流出を確定しました。内部専用のAPIが2023年7月の稼働時から外部に露出し、パスワードを判読可能な状態で返していたと説明しています。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "名鉄観光サービスに不正アクセス、パスポート番号など最大約400万件が漏えいの可能性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57081.html",
+"date": "2026-12-17T08:05",
+"summary": "名鉄観光サービスは12月15日、旅行予約用のWEBシステムが不正アクセスを受け、氏名や住所、パスポート番号などを含む最大約400万件のデータが漏えいした可能性があると公表しました。予約サービスは停止しており、再開時期は未定です。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "お名前.comとConoHa WING、サービス再開遅延 一部サーバでデータ閲覧の懸念",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57080.html",
+"date": "2026-12-17T08:05",
+"summary": "GMOインターネットは、不正アクセスで停止中の「お名前.com レンタルサーバー」と「ConoHa WING」の再開が遅延していると告知しました。新環境へのデータ復元を続けており、一部顧客のデータを第三者が閲覧したおそれも公表しています。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "「アララメッセージ」への不正アクセス、サーバに存在したSQLインジェクションの脆弱性を悪用",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57079.html",
+"date": "2026-12-17T08:05",
+"summary": "アララ株式会社は12月4日、10月29日に公表した同社提供のメール配信サービス「アララメッセージ」への不正アクセスについて、調査結果を発表した。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "「m3.com」のポイント交換サービス「Point Club」委託先に不正アクセス",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57078.html",
+"date": "2026-12-17T08:05",
+"summary": "エムスリー株式会社は12月4日、同社が運営する医療従事者専門サイト「m3.com」のポイント交換サービス「Point Club」に関し、交換商品の手配・配送業務を委託している株式会社クレアンスメアードへの不正アクセスについて発表した。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "犬山市職員が児童生徒と保護者の個人情報が記載された文書ファイル1冊を紛失、戒告の処分に",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57077.html",
+"date": "2026-12-17T08:05",
+"summary": "愛知県犬山市は12月1日、同市職員の懲戒処分について発表した。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "サッポロドラッグストアー委託先のサイバーエージェントで個人情報を含むファイルを誤って公開、見舞金として500円相当のポイント付与",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57076.html",
+"date": "2026-12-17T08:05",
+"summary": "株式会社サッポロドラッグストアーは12月4日、11月25日に公表した同社がアプリの開発・運用を委託している株式会社サイバーエージェントでの個人情報流出について、第二報を発表した。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "試験申込・受験システムに不正アクセス、ログインID・パスワードを改ざんし不正ログイン",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57075.html",
+"date": "2026-12-17T08:05",
+"summary": "株式会社シー・ビー・ティ・ソリューションズは12月2日、同社が運営する試験申込・受験システム（apps.ibt-cloud.com）への不正アクセスについて発表した。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "買い物AIエージェント、日本人の65％が決済情報の提供を拒否 ～ Okta調査",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57074.html",
+"date": "2026-12-17T08:00",
+"summary": "Oktaは、買い物を代行するAIエージェントに関する9か国1万68人の消費者調査を公表しました。商品検索では78％が信頼する一方、確認なしの決済を信頼する人は36％で、日本では65％が決済情報の提供を拒否しました。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "AeyeScan、富士キメラ総研調査のWebアプリケーション脆弱性検査ツールのクラウド市場でベンダーシェア1位",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57073.html",
+"date": "2026-12-17T08:00",
+"summary": "株式会社エーアイセキュリティラボは12月8日(火)、株式会社富士キメラ総研が調査した2025年度国内セキュリティ検査ツールのうち、クラウド型Webアプリケーション脆弱性検査ツールのクラウド市場で、ベンダーシェア1位を獲得したと発表した。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "ScanNetSecurity",
+"title": "決算や開示のBCP ～ MBSDが「サイバー決算継続支援サービス」提供開始",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57072.html",
+"date": "2026-12-17T08:00",
+"summary": "三井物産セキュアディレクション株式会社は12月3日、ランサムウェアなどの被害からの復旧体制を整備・検証するサービス「サイバーレジリエンス・リハーサル」の提供を開始した。国内企業とそのグループ会社・海外拠点を対象とし、料金は個別見積。",
+"fetched_at": "2026-12-17T10:24"
+},
+{
+"source": "窓の杜",
+"title": "Windows版「Chrome」の動画エンコードが「Direct3D 12」ベースに、対応形式も拡充／「Chrome 158」以降の対応環境で「WebCodecs」「WebRTC」「MediaRecorder」に自動適用",
+"url": "https://forest.watch.impress.co.jp/docs/news/2165128.html",
+"date": "2026-12-17T06:45",
+"summary": "米Googleは12月11日（現地時間）、Windows版「Google Chrome」でハードウェアアクセラレーションによる動画エンコードに「Direct3D 12」（D3D12）の動画エンコードAPIを用いるようになったと発表した。「Chrome 158」以降、安定（Stable）版ユーザーへの段階展開を経て、対応環境で既定有効となる。",
+"fetched_at": "2026-12-17T10:24"
+},
 {
 "source": "piyolog",
 "title": "AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた",
