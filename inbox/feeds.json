@@ -1,6 +1,118 @@
 {
-"updated": "2026-12-18T00:03",
+"updated": "2026-12-18T08:37",
 "items": [
+{
+"source": "ScanNetSecurity",
+"title": "nancoco、飼い主が急病や事故で倒れた際にペットの世話を引き継ぐアプリ「うちの子バトン」公開",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57098.html",
+"date": "2026-12-18T08:10",
+"summary": "株式会社スペースデータは11月24日、カメラ映像から猫の普段どおりの行動と異常な行動を見分ける見守り技術を開発したと発表した。ロボットの現場実装基盤「RobotBrain」の活用例として開発した。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "ScanNetSecurity",
+"title": "デロイト トーマツ サイバー完全子会社 ストーンビートセキュリティ解散",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57097.html",
+"date": "2026-12-18T08:05",
+"summary": "経営管理の効率化とガバナンス強化の一環としている。今後は清算手続きを進め、2027年3月に清算を結了する予定。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "ScanNetSecurity",
+"title": "NHK文化センターに不正アクセス、受講者 約121万人の情報が漏えい",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57096.html",
+"date": "2026-12-18T08:05",
+"summary": "株式会社NHK文化センターは12月2日、11月29日に公表した同社サイトへの不正アクセスについて、第2報を発表した。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "ScanNetSecurity",
+"title": "日本漢字能力検定協会「団体向けWeb書籍注文サイト」委託先に不正アクセス、サービスを一時停止",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html",
+"date": "2026-12-18T08:05",
+"summary": "公益財団法人日本漢字能力検定協会は12月7日、同協会が運営している「団体向けWeb書籍注文サイト」のサービス提供事業者（委託先）である株式会社フライトソリューションズのサーバへの不正アクセスについて発表した。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "ScanNetSecurity",
+"title": "東京都建設局第六建設事務所で事業に関する問い合わせの回答を誤送信",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57094.html",
+"date": "2026-12-18T08:05",
+"summary": "東京都は12月6日、建設局第六建設事務所でのメール誤送信について発表した。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "ScanNetSecurity",
+"title": "コンタクトレンズ注文サービス「ClickMiru」に不正アクセス、一部顧客の情報が漏えいした可能性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57093.html",
+"date": "2026-12-18T08:05",
+"summary": "株式会社メニコンは12月4日、同社が展開するコンタクトレンズ注文サービス「ClickMiru」システムへの不正アクセスについて発表した。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "ScanNetSecurity",
+"title": "HENNGE One、現場データ管理プラットフォーム「Proceedクラウド」と SSO 連携",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57092.html",
+"date": "2026-12-18T08:00",
+"summary": "HENNGE株式会社は12月14日、「HENNGE One」が株式会社東京ファクトリーの提供する現場データ管理プラットフォーム「Proceedクラウド」へのシングルサインオン連携に対応したと発表した。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "ScanNetSecurity",
+"title": "「AeyeScan」にビジネスロジックの脆弱性を自動で検出する「DeepAI機能」を有償オプションとして提供",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57091.html",
+"date": "2026-12-18T08:00",
+"summary": "株式会社エーアイセキュリティラボは12月15日、クラウド型Webアプリケーション脆弱性診断ツール「AeyeScan」にビジネスロジックの脆弱性を自動で検出する「DeepAI機能」を、有償オプションとして提供すると発表した。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "ScanNetSecurity",
+"title": "NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能に既知のテスト用鍵がそのまま使用されている問題",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57090.html",
+"date": "2026-12-18T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月16日、NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題について「Japan Vulnerability Notes（JVN）」で発表した。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Berri AI製LiteLLMにアクセス制限不備の脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57089.html",
+"date": "2026-12-18T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月16日、Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Hinemosに認証不備の脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57088.html",
+"date": "2026-12-18T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月16日、Hinemosにおける認証不備の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "piyolog",
+"title": "12月に修正されたPHPの脆弱性についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
+"date": "2026-12-18T07:38",
+"summary": "2026年12月17日、PHPを開発するThe PHP Groupは5系統のセキュリティリリース(PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37)を公開し、複数の脆弱性を修正しました。ここでは関連する情報をまとめます。 どんな脆弱性が修正されたの? The PHP Groupは12月16日、17日14時から14時30分(協定世界時、日本時間23時から23時30分)に定例のセキュリティリリースを行うと予告。サポ",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "窓の杜",
+"title": "【アップデート情報】窓の杜収録ソフト 12月18日 ～「Firefox」「foobar2000」「Oracle VM VirtualBox」など",
+"url": "https://forest.watch.impress.co.jp/docs/update/library/2165854.html",
+"date": "2026-12-18T07:30",
+"summary": "プラグインで機能拡張できる多機能なテキストエディター",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "窓の杜",
+"title": "Windows 11の12月パッチがエラー「0x800f081f」で適用できない問題、自動修復で緩和／修復されない場合は設定の［Windows Update で問題を解決する］で再インストールを",
+"url": "https://forest.watch.impress.co.jp/docs/news/2165821.html",
+"date": "2026-12-18T06:45",
+"summary": "Windows 11の2026年12月セキュリティ更新プログラム「KB5135566」およびそれ以降の更新プログラムのインストールが繰り返し失敗する問題について、米Microsoftは12月16日（現地時間）、ステータスを“緩和済み”（Mitigated）に改めた。問題が発生したデバイスで「Windows Update」を介した自動修復が始まり、パッチをインストールできるようになるという。",
+"fetched_at": "2026-12-18T08:37"
+},
 {
 "source": "窓の杜",
 "title": "「PHP」で15件の脆弱性を修正、「CVSS 4.0」の基本値は最高「9.3」／v8.6.1、v8.5.14、v8.4.29、v8.3.38、v8.2.37が公開",
@@ -8,6 +120,30 @@
 "date": "2026-12-17T23:33",
 "summary": "スクリプト言語「PHP」の開発チームは12月17日（協定世界時）、予告どおり「PHP」のセキュリティアップデートを実施した。現在、以下の修正版が利用可能。",
 "fetched_at": "2026-12-18T00:03"
+},
+{
+"source": "Security NEXT",
+"title": "Oracle、月例更新でのべ305件の修正パッチを提供",
+"url": "https://www.security-next.com/194378",
+"date": "2026-12-17T22:51",
+"summary": "Oracleは現地時間2026年12月15日、月例のセキュリティ更新「Critical Security Patch Update（CSPU）」を公開した。のべ305件のセキュリティパッチを提供している。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "Security NEXT",
+"title": "ECサイト「Just MyShop」で個人情報流出の可能性 - ジャストシステム",
+"url": "https://www.security-next.com/194213",
+"date": "2026-12-17T22:31",
+"summary": "ジャストシステムは、公式通信販売サイト「Just MyShop」において、顧客の個人情報が流出した可能性があることを明らかにした。",
+"fetched_at": "2026-12-18T08:37"
+},
+{
+"source": "Security NEXT",
+"title": "委託先が個人情報を再委託先へ提供 - 協会けんぽ",
+"url": "https://www.security-next.com/194349",
+"date": "2026-12-17T20:55",
+"summary": "全国健康保険協会は、委託先が業務委託契約に反して一部業務を外部業者へ再委託していたことを明らかにした。個人情報も提供されていたという。",
+"fetched_at": "2026-12-18T08:37"
 },
 {
 "source": "窓の杜",
