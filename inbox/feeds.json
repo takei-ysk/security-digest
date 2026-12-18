@@ -1,6 +1,14 @@
 {
-"updated": "2026-12-18T23:59",
+"updated": "2026-12-19T08:41",
 "items": [
+{
+"source": "窓の杜",
+"title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
+"date": "2026-12-19T06:45",
+"summary": "米Googleは12月18日（現地時間）、「Gemini Helium」を発表した。高い推論能力を維持しながら、処理速度とコスト効率を改善したモデルで、同日より開発者、企業、一般ユーザー向けにグローバルで展開が始まっている。",
+"fetched_at": "2026-12-19T08:41"
+},
 {
 "source": "Security NEXT",
 "title": "「コナミスタイル」、登録者や配送先が流出した可能性",
@@ -11,11 +19,27 @@
 },
 {
 "source": "Security NEXT",
+"title": "米当局、悪用カタログに脆弱性3件を追加 - PingAMやDrupalなど",
+"url": "https://www.security-next.com/194458",
+"date": "2026-12-18T22:55",
+"summary": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、現地時間2026年12月17日、「悪用が確認された脆弱性カタログ（KEV）」に3件の脆弱性を追加した。",
+"fetched_at": "2026-12-19T08:41"
+},
+{
+"source": "Security NEXT",
 "title": "VMware製品にKubernetes由来のクリティカル脆弱性 - 回避策を案内",
 "url": "https://www.security-next.com/194446",
 "date": "2026-12-18T22:36",
 "summary": "Broadcomは、コンテナ管理基盤「Kubernetes」の脆弱性がVMwareの複数製品に影響を及ぼすことを明らかにした。修正パッチの提供に先立ち、回避策を案内している。",
 "fetched_at": "2026-12-18T23:59"
+},
+{
+"source": "Security NEXT",
+"title": "サービス申込システムから本人確認書類が流出 - 北陸電力G会社",
+"url": "https://www.security-next.com/194020",
+"date": "2026-12-18T21:53",
+"summary": "北陸電力送配電は、電力メーター情報発信サービス申込システムが侵害され、顧客の本人確認書類が流出したことを明らかにした。",
+"fetched_at": "2026-12-19T08:41"
 },
 {
 "source": "窓の杜",
@@ -1912,198 +1936,6 @@
 "date": "2026-12-14T09:15",
 "summary": "米Microsoftは12月11日（現地時間）、Windows 11に関係する既知の不具合を新たに発表した。2026年11月のWindows非セキュリティプレビュー更新プログラムなど、対象のWindows更新プログラムを適用した一部の環境で、「タスク マネージャー」でCPUの速度が正しく表示されない場合があるという。",
 "fetched_at": "2026-12-14T17:59"
-},
-{
-"source": "窓の杜",
-"title": "Amazon「マンガ年末7DAYS祭」で50％還元！『ホイホ・ホイホイホ』『魔力枯れのダークエルフ』『ケツバトラー』など／7日間連続でマンガが日替わりポイント還元中【Book Watch/セール情報】",
-"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2164389.html",
-"date": "2026-12-14T08:13",
-"summary": "",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "英国、サイバー犯罪の捜査対象者に性犯罪容疑者向けと同種の行動制限を計画 専門家は効果に疑問",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57040.html",
-"date": "2026-12-14T08:10",
-"summary": "「サイバーリスク命令が悪質なハッカーを思いとどまらせる可能性はきわめて低い」と、ESET のグローバル・サイバーセキュリティ・アドバイザーで、ドーセット警察の元コンピューターフォレンジック専門家であるジェイク・ムーア（ Jake Moore ）は述べた。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "イードが運営する2媒体の会員情報漏えい、業務システムの脆弱性を悪用",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57039.html",
-"date": "2026-12-14T08:10",
-"summary": "株式会社イードは12月11日、同社が運営する「レスポンス」および「Media Innovation」の会員情報の漏えいについて発表した。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "窓の杜",
-"title": "【PowerPoint】プレゼン作成の前段階で箇条書きをCopilotに図解させると捗る理由【残業を減らす！Officeテクニック】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/offitech/2164241.html",
-"date": "2026-12-14T08:07",
-"summary": "PowerPointでプレゼン資料を作成する時、まずは伝えたいことを箇条書きにして整理する人も多いでしょう。一見すると筋が通っているようでも、実は書かれていない情報を自分の頭の中で補っていることがあります。そのままスライドを作り始めると、あとから説明不足や論理の飛躍に気付き、作り直すことにもなりかねません。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "JPCERT/CC「ベストレポーター賞 2026」発表、不審メールを350件超報告した伊藤忠サイバー＆インテリジェンス 武田康博氏が受賞",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57038.html",
-"date": "2026-12-14T08:05",
-"summary": "一般社団法人JPCERTコーディネーションセンター（JPCERT/CC）は11月27日(金)、「ベストレポーター賞 2026」の受賞者を発表した。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "情報セキュリティ関連予算は増額基調が続く見通し ～ ＭＭ総研調査",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57037.html",
-"date": "2026-12-14T08:05",
-"summary": "株式会社ＭＭ総研は10月28日、「企業における情報セキュリティ商材の導入状況とニーズ調査」（2026年8～9月）を発表した。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "楽天証券の情報漏えい、検証環境で「未加工の本番データ」を規定違反で利用 WAFの設定不備と重なり侵入許す",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57036.html",
-"date": "2026-12-14T08:05",
-"summary": "楽天証券が情報漏えいの第3報を公表しました。加工していない本番データを検証用の環境に保存し、防御設定の漏れを突いた攻撃者が持ち出したと説明しています。社内規定の例外手続きも実施していませんでした。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ダークウェブでの会員情報販売報道、楽天グループが「事実確認されず」と見解",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57035.html",
-"date": "2026-12-14T08:05",
-"summary": "楽天グループは、ダークウェブ上で同社の会員情報が販売されている可能性があるとの報道に対し、当該情報が同社グループの会員情報であることを示す事実は確認していないとする見解を公表しました。楽天証券の漏えい事案との関連も確認していないとしています。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "西武「SEIBU PRINCE CLUB」会員約286万人の個人情報が漏えい、アプリ向けの照会機能に第三者が直接アクセス",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57034.html",
-"date": "2026-12-14T08:05",
-"summary": "西武ホールディングスは、ポイントプログラム「SEIBU PRINCE CLUB」の会員約286万人の個人情報が漏えいしたと公表しました。第三者がアプリ向けの会員情報照会の仕組みに直接アクセスしており、パスワードとクレジットカード番号は対象外です。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "PASMOがカードからAndroidへの移行機能を停止 ～ 西武「SEIBU PRINCE CLUB」会員情報漏えいを受け",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57033.html",
-"date": "2026-12-14T08:05",
-"summary": "パスモは、西武の会員情報漏えいにPASMO ID番号が含まれると確認し、PASMOカードをAndroid端末へ取り込む機能を12月7日に停止しました。取り込み済みの利用者とApple PayのPASMOに影響はありません。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「モンベル・ウェブサイト」に不正アクセス、のべ約439万件の個人情報漏えい",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57032.html",
-"date": "2026-12-14T08:05",
-"summary": "モンベルは12月8日、ウェブサイトへの不正アクセスにより会員らの個人情報 延べ約439万件が漏えいしたと公表しました。カード番号の一部と有効期限も対象に含み、サイトは一時停止中です。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "関西のデジタル乗車券「スルッとQRtto」基盤に不正アクセス",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57031.html",
-"date": "2026-12-14T08:05",
-"summary": "株式会社スルッとKANSAIは12月1日、スルッとQRtto基盤への不正アクセスについて発表した。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "森ビルホスピタリティ、アークヒルズクラブ会員専用ページへの不正アクセスで最大1,200名の情報漏えい懸念",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57030.html",
-"date": "2026-12-14T08:05",
-"summary": "株式会社森ビルホスピタリティコーポレーションは12月1日、アークヒルズクラブウェブサイト会員専用ページへの不正アクセスについて発表した。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ビックカメラの一部システムに不正アクセス、配送に関する情報と取引先情報が漏えいした可能性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html",
-"date": "2026-12-14T08:05",
-"summary": "株式会社ビックカメラは11月27日、同社の一部システムへの不正アクセスについて発表した。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "窓の杜",
-"title": "発火リスクを抑えたバッファローの半固体モバイルバッテリー、4色揃ってセール中【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2164387.html",
-"date": "2026-12-14T08:03",
-"summary": "Amazon.co.jpのバッファロー（BUFFALO）のストアでは現在、同社の半固体モバイルバッテリーがセール中です。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": ".NET Framework脆弱性「NemesIIS」の国内被害確認、MSはIISの別件にも定例外パッチを公開",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57028.html",
-"date": "2026-12-14T08:00",
-"summary": "JPCERT/CCは12月11日、.NET Frameworkの脆弱性を悪用した攻撃について、国内組織からも被害の報告を受けたと公表しました。マイクロソフトはIISの別の脆弱性にも定例外の更新プログラムを公開しており、両方の適用が必要です。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Stichting NLnet Labs製Unboundにサービス運用妨害（DoS）につながる脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57027.html",
-"date": "2026-12-14T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月10日、Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Apache OpenOfficeのインストーラにDLL読み込みに関する脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57026.html",
-"date": "2026-12-14T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月9日、Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "ScanNetSecurity",
-"title": "GMOサイバー攻撃ネットde診断 ASMに「資産のラベリング」「自動トリアージ」機能追加",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/14/57025.html",
-"date": "2026-12-14T08:00",
-"summary": "GMOサイバーセキュリティ byイエラエ株式会社は12月1日、「GMOサイバー攻撃ネットde診断 ASM」にて「資産のラベリング」機能と「自動トリアージ」機能の提供を11月26日から開始したと発表した。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "窓の杜",
-"title": "【アップデート情報】窓の杜収録ソフト 12月14日 ～「Thunderbird」「Process Explorer」「WinSCP」など",
-"url": "https://forest.watch.impress.co.jp/docs/update/library/2164253.html",
-"date": "2026-12-14T07:30",
-"summary": "アプリケーションのアンインストールを支援するソフト",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "窓の杜",
-"title": "今、個人情報を守るために、あなたのPCとスマホでできること[Sponsored]",
-"url": "https://forest.watch.impress.co.jp/docs/topic/special/2161959.html",
-"date": "2026-12-14T06:55",
-"summary": "最近、企業への不正アクセスや個人情報の流出が毎日のように報じられています。流出元は、通販サイトや会員制サービスなどさまざまで、どんなに自分が気を付けても、犯罪者の手に渡ってしまうことがあるでしょう。流出情報を悪用するフィッシング詐欺やアカウントの乗っ取りもあり、さらにランサムウェアで大切な写真や仕事の書類が暗号化されてしまう危険もあります。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "窓の杜",
-"title": "「Microsoft 365」（Office）デスクトップアプリのライセンス認証でエラー／現在はすでに解消【やじうまの杜】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2164351.html",
-"date": "2026-12-14T05:35",
-"summary": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
-"fetched_at": "2026-12-14T08:45"
-},
-{
-"source": "Security NEXT",
-"title": "開発環境狙う攻撃、「Vite」脆弱性を悪用 - マルウェア展開",
-"url": "https://www.security-next.com/194111",
-"date": "2026-12-14T01:21",
-"summary": "ウェブアプリケーションの開発ツール「Vite」の脆弱性を悪用し、マルウェアを展開する攻撃が確認された。米当局も注意を呼びかけている。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "窓の杜",
-"title": "Microsoft、Windows 11の定例外（OOB）パッチをリリース ～今月はこれで2回目／Bluetoothハンズフリー通話の不具合に対処",
-"url": "https://forest.watch.impress.co.jp/docs/news/2164343.html",
-"date": "2026-12-14T00:05",
-"summary": "米Microsoftは12月11日（現地時間）、Windows 11向けの定例外（OOB）更新プログラムをリリースした。12月の月例セキュリティ更新プログラムを適用した環境で、Bluetoothのハンズフリー通話が利用できなくなる問題が修正されている。",
-"fetched_at": "2026-12-14T08:45"
 }
 ]
 }
