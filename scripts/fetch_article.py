@@ -1,8 +1,10 @@
 """記事ページの本文を取り出して表示する(標準ライブラリだけ。結果はリポジトリに保存しない)。
 使い方: python3 scripts/fetch_article.py <URL> [最大文字数(既定 8000)]
 """
+import ipaddress
 import re
 import sys
+import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 
@@ -70,8 +72,30 @@ def tidy(parts):
     return "\n".join(l for l in lines if len(l) >= 2)
 
 
+def check_url(url):
+    """https 以外・IPアドレス直接指定・localhost は読まない。問題があれば理由を返す。"""
+    u = urllib.parse.urlsplit(url)
+    if u.scheme != "https":
+        return "https:// 以外のURLは読みません"
+    host = (u.hostname or "").rstrip(".").lower()
+    if not host:
+        return "ホスト名がありません"
+    if host == "localhost" or host.endswith(".localhost"):
+        return "localhost は読みません"
+    try:
+        ipaddress.ip_address(host)
+        return "IPアドレスを直接指定したURLは読みません"
+    except ValueError:
+        pass
+    return ""
+
+
 def main():
     url, limit = sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 8000
+    bad = check_url(url)
+    if bad:
+        print(f"エラー: {bad}: {url}", file=sys.stderr)
+        sys.exit(1)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; PersonalDigestBot/1.0; personal study)"})
     with urllib.request.urlopen(req, timeout=20) as r:
         html = decode(r.read(), r.headers.get("Content-Type"))

@@ -13,6 +13,12 @@ DETAIL_SINCE = "2026-12-19"  # この日以降に作られた号から detail(�
 READS = {"full", "partial", "none"}
 TCATS = {"attack", "proto", "net", "crypto", "vuln", "incident", "ops", "cloud"}
 errors = []
+BAD = ("<script", "javascript:", "<iframe", "onerror=", "onload=")
+# 例外:この変更より前からある用語の説明文(XSS の仕組みとして「<script>」という文字を説明しているだけ。画面では文字として表示される)。
+# 文字列が完全に一致するときだけ許す。書き換えたり、新しく同じ文字を入れたりすればエラーになる。
+ALLOW = {
+    "利用者の入力をHTMLにそのまま出力すると、<script>などがタグとして解釈される。入力が保存されて表示される格納型、URLの値が即座に反映される反射型、ブラウザ上のスクリプトだけで起きるDOMベース型がある。",
+}
 
 
 def err(msg):
@@ -87,6 +93,33 @@ for i, t in enumerate(terms):
         err(f"terms.json [{i}]: cat が不正 {t.get('cat')}")
     ids.add(t.get("id"))
     names.add(str(t.get("term", "")).lower())
+
+
+
+def strings(v):
+    if isinstance(v, str):
+        yield v
+    elif isinstance(v, dict):
+        for k, x in v.items():
+            yield from strings(k)
+            yield from strings(x)
+    elif isinstance(v, list):
+        for x in v:
+            yield from strings(x)
+
+
+for p in sorted(ROOT.rglob("*.json")):  # 号・用語・状態の全ての文字列に、スクリプトになりうる文字列がないか
+    try:
+        doc = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        continue  # 読めないファイルは上のチェックで報告済み(又は対象外)
+    for s in strings(doc):
+        if s in ALLOW:
+            continue
+        low = s.lower()
+        hit = [b for b in BAD if b in low]
+        if hit:
+            err(f"{p.relative_to(ROOT)}: 危険な文字列 {hit[0]} を含みます: {s[:60]}")
 
 if errors:
     print("NG:\n" + "\n".join(errors[:50]))

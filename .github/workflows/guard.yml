@@ -1,0 +1,30 @@
+name: コード変更の通知
+# main に push されたとき、data/ と inbox/ 以外(画面・スクリプト・手順書など)が変わっていたら Issue を作って知らせる。
+# 自分で頼んだ変更なら Issue を閉じるだけ。身に覚えがなければ、そのコミットを取り消す。
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: data/ と inbox/ 以外の変更を調べて、あれば Issue を作る
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then BEFORE="$AFTER~1"; fi
+          files=$(git diff --name-only "$BEFORE" "$AFTER" | grep -vE '^(data/|inbox/)' || true)
+          [ -z "$files" ] && exit 0
+          msgs=$(git log --format='- %h %s (%an)' "$BEFORE..$AFTER" | head -20)
+          body=$(printf 'main ブランチで、data/・inbox/ 以外のファイルが変更されました。\n\n変更されたファイル:\n%s\n\nコミット:\n%s\n\npush した人: %s\n\n自分で頼んだ変更なら、この Issue を閉じてください。身に覚えがない場合は、そのコミットを取り消してください(Claude Code に「このコミットを取り消して」と頼めます)。' "$(echo "$files" | sed 's/^/- /')" "$msgs" "$ACTOR")
+          gh issue create --title "コードの変更がありました($(date -u +%Y-%m-%d))" --body "$body"
