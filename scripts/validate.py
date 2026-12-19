@@ -9,6 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "data"
 CATS = {"now", "tech", "defense"}
+DETAIL_SINCE = "2026-12-19"  # この日以降に作られた号から detail(詳しい解説)を確かめる
+READS = {"full", "partial", "none"}
 TCATS = {"attack", "proto", "net", "crypto", "vuln", "incident", "ops", "cloud"}
 errors = []
 
@@ -53,6 +55,21 @@ for e in eds:
             err(f"{p.name} items[{i}]: cats が不正 {it.get('cats')}")
         if it.get("importance") not in (1, 2, 3, 4, 5):
             err(f"{p.name} items[{i}]: importance は1〜5の整数")
+        if str(ed.get("created_at", "")) < DETAIL_SINCE:
+            continue
+        d = it.get("detail")
+        if d is None:
+            if it.get("importance") in (4, 5):
+                err(f"{p.name} items[{i}]: 重要度4以上なのに detail がありません")
+            continue
+        if not isinstance(d, dict) or d.get("read") not in READS:
+            err(f"{p.name} items[{i}]: detail.read は full / partial / none のどれか")
+            continue
+        if d["read"] != "none":
+            for k in ("points", "body"):
+                v = d.get(k)
+                if not isinstance(v, list) or not 1 <= len(v) <= 3 or not all(isinstance(x, str) and x.strip() for x in v):
+                    err(f"{p.name} items[{i}]: detail.{k} は1〜3個の空でない文字列")
 
 terms = load(ROOT / "terms.json") or []
 ids, names = set(), set()

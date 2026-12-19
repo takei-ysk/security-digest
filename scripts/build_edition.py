@@ -11,7 +11,7 @@ from pathlib import Path
 JST = timezone(timedelta(hours=9))
 DATA = Path(__file__).resolve().parent.parent / "data"
 KEEP = 40
-FIELDS = ("title", "url", "source", "date", "cats", "importance", "summary", "point", "action", "terms")
+FIELDS = ("title", "url", "source", "date", "cats", "importance", "summary", "point", "action", "terms", "detail")
 
 
 def load(p, d):

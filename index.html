@@ -112,6 +112,9 @@ nav.tb em{position:absolute;top:4px;left:calc(50% + 6px);font-style:normal;font-
 .db h2{font-size:24px;line-height:1.4;font-weight:800;margin:10px 0 8px;text-wrap:pretty}
 .db .m{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--sub)}
 .db .sum{font-size:17px;line-height:1.8;margin:12px 0}
+.dx{border:1px solid var(--line);border-radius:6px;padding:0 6px;color:var(--ink)}
+.dtl h6{margin:14px 0 4px;font-size:13px;color:var(--sub)}.dtl ul{margin:0;padding-left:1.3em}.dtl li{font-size:16px;line-height:1.7;margin:2px 0;font-weight:700}
+.dtl p{font-size:16.5px;line-height:1.85;margin:0 0 10px}.dtl .pn{font-size:12.5px;color:var(--sub);margin:4px 0 0}
 .box{border-radius:16px;padding:14px 16px;margin:10px 0}
 .box h6{margin:0 0 4px;font-size:13px}.box p{margin:0;font-size:15.5px}
 .bx1{background:var(--techbg)}.bx1 h6{color:var(--tech)}.bx2{background:var(--defbg)}.bx2 h6{color:var(--def)}
@@ -254,7 +257,7 @@ function home(){
  `<div class="sec"><h3>記録のバックアップ</h3></div><p class="note" style="margin:0 0 8px">既読・保存・学習の記録はこのiPhoneの中にあります。ときどきファイルに保存しておくと、機種変更や消えたときに戻せます(共有シートで「"ファイル"に保存」)。</p><div class="bk"><button data-x="backup">記録をファイルに保存</button><button data-x="restore">ファイルから復元</button></div>`;
 }
 function rowsHtml(xs,list){return xs.map(i=>{const k=key(i.url),c=cats(i);return `<div class="row${isRead(i)?' read':''}" role="button" tabindex="0" data-o="${k}" data-l="${list}">
- <div class="m"><span class="ud"></span><span class="lv l${lv(i)}">${LV[lv(i)]}</span>${c.map(x=>`<span class="cp ${x}">${CAT[x].t}</span>`).join('')}<span>${esc(i.source)}</span></div>
+ <div class="m"><span class="ud"></span><span class="lv l${lv(i)}">${LV[lv(i)]}</span>${c.map(x=>`<span class="cp ${x}">${CAT[x].t}</span>`).join('')}${hasD(i)?'<span class="cp dx">詳しい解説</span>':''}<span>${esc(i.source)}</span></div>
  <div><h5>${esc(i.title)}</h5><p>${esc(i.summary)}</p></div>
  <button class="sv${st.saved[k]?' on':''}" data-s="${k}" aria-label="保存"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button></div>`}).join('')}
 function groups(xs,list){const G=[[5,'緊急 — 悪用が確認されたものなど、最優先'],[4,'重要 — 早めに確認'],[3,'注目'],[2,'参考']];
@@ -278,6 +281,10 @@ function savedV(){
 }
 
 /* ---------- 詳細 ---------- */
+function hasD(it){const d=it&&it.detail;return !!(d&&Array.isArray(d.points)&&d.points.some(x=>String(x||'').trim()))}
+function detailHtml(it){const d=it.detail,ps=d.points.map(String).filter(x=>x.trim()),bs=(Array.isArray(d.body)?d.body:[]).map(String).filter(x=>x.trim());
+ return `<div class="dtl"><h6>3行でいうと</h6><ul>${ps.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${bs.length?`<h6>詳しく</h6>${bs.map(x=>`<p>${esc(x)}</p>`).join('')}`:''}${d.read==='partial'?'<p class="pn">有料記事などのため、読める範囲をもとにしています</p>':''}</div>`}
+function cleanD(d){if(!d||typeof d!=='object')return undefined;const L=v=>(Array.isArray(v)?v:[]).map(String);return {read:String(d.read||''),points:L(d.points),body:L(d.body)}}
 function find(k){return items().find(i=>key(i.url)===k)||Object.values(edCache).flatMap(e=>e.items||[]).find(i=>key(i.url)===k)||st.saved[k]||null}
 function openD(k,term){
  const it=find(k);if(!it)return;openK=k;openT=null;chat={msgs:[],busy:false,ctrl:null};chatCtx=ctx(it);$('#dsave').hidden=false;
@@ -288,7 +295,7 @@ function openD(k,term){
  const ix=openList.indexOf(k),nx=ix>=0?find(openList[ix+1]):null;
  $('#dbody').innerHTML=`<div class="m"><span class="lv l${lv(it)}">${LV[lv(it)]}</span>${c.map(x=>`<span class="cp ${x}">${CAT[x].l}</span>`).join('')}</div>
  <h2>${esc(it.title)}</h2><div class="m"><span>${esc(it.source)}</span><span>${esc(it.date)}</span></div>
- <p class="sum">${esc(it.summary)}</p>
+ ${hasD(it)?detailHtml(it):`<p class="sum">${esc(it.summary)}</p>`}
  ${it.point?`<div class="box bx1"><h6>ポイント</h6><p>${esc(it.point)}</p></div>`:''}
  ${it.action?`<div class="box bx2"><h6>すべきこと</h6><p>${esc(it.action)}</p></div>`:''}
  ${(it.terms||[]).length?`<div class="terms">${it.terms.map(t=>{const d=tfind(t);return d?`<button class="term dict" data-tid="${esc(d.id)}">${esc(d.term)} の用語カード</button>`:`<button class="term" data-t="${esc(t)}">${esc(t)} とは？</button>`}).join('')}</div>`:''}
@@ -301,7 +308,7 @@ function openD(k,term){
 }
 function closeD(){$('#dt').classList.remove('open');document.body.style.overflow='';openK=null;openT=null;render()}
 const PRE='あなたは情報セキュリティの実務に詳しく、初心者に分かりやすく教える先生です。読者は情報処理安全確保支援士試験の勉強を終えた社会人です。日本語で、専門用語には短い説明を添え、記事にないことは一般論として区別し、確かでないことは確かでないと書いてください。短い段落と箇条書きで答えてください。\n\n';
-function ctx(it){return `【記事】${it.title}\n情報源:${it.source}(${it.date})\nURL:${safe(it.url)}\n要約:${it.summary}\nポイント:${it.point||''}\nすべきこと:${it.action||''}`}
+function ctx(it){return `【記事】${it.title}\n情報源:${it.source}(${it.date})\nURL:${safe(it.url)}\n要約:${it.summary}\n${hasD(it)?`詳しく:${it.detail.points.join(' / ')} ${(Array.isArray(it.detail.body)?it.detail.body:[]).join(' ')}\n`:''}ポイント:${it.point||''}\nすべきこと:${it.action||''}`}
 function bubble(c,t){const d=document.createElement('div');d.className='msg '+c;d.textContent=t;$('#msgs').appendChild(d);return d}
 function ask(text,label){
  text=String(text||'').trim();if(!text||!chatCtx)return;
@@ -421,7 +428,7 @@ function answer(j){
 function persist(){try{localStorage.setItem('sd-state',JSON.stringify(st))}catch(_){}}
 function toggleSave(k){const it=find(k);if(!it)return;
  if(st.saved[k]){delete st.saved[k];toast('保存を外しました')}
- else{st.saved[k]={title:String(it.title||''),url:safe(it.url),source:String(it.source||''),date:String(it.date||''),summary:String(it.summary||''),point:String(it.point||''),action:String(it.action||''),terms:(it.terms||[]).map(String),cats:cats(it),importance:lv(it)};toast('保存しました')}
+ else{st.saved[k]={title:String(it.title||''),url:safe(it.url),source:String(it.source||''),date:String(it.date||''),summary:String(it.summary||''),point:String(it.point||''),action:String(it.action||''),terms:(it.terms||[]).map(String),cats:cats(it),importance:lv(it),detail:cleanD(it.detail)};toast('保存しました')}
  persist()}
 
 /* ---------- 操作 ---------- */
