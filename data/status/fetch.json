@@ -1,7 +1,7 @@
 {
- "at": "2026-12-19T08:41",
- "new_items": 3,
- "inbox": 242,
+ "at": "2026-12-19T23:07",
+ "new_items": 9,
+ "inbox": 227,
  "sources": [
   {
    "name": "サイバーセキュリティ.com",
@@ -36,12 +36,12 @@
   {
    "name": "piyolog",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "name": "JVN",
    "ok": true,
-   "count": 17
+   "count": 15
   }
  ]
 }
