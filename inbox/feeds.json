@@ -1,6 +1,54 @@
 {
-"updated": "2026-12-20T08:00",
+"updated": "2026-12-20T23:31",
 "items": [
+{
+"source": "窓の杜",
+"title": "Google、ローカルAI向け推論ランタイムを強化、NPUによる大幅な省電力化、GPUによる1.6倍の高速化など／「Gemma 4」で利用可能、NVIDIAのGPU、Apple/Intelの内蔵NPUに対応",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166280.html",
+"date": "2026-12-20T09:30",
+"summary": "米Googleは12月17日（現地時間）、オンデバイス推論ランタイム「LiteRT」に新しいバックエンドを追加したと発表した。同社のオープンモデル「Gemma 4」で、以下のメリットが得られるという。",
+"fetched_at": "2026-12-20T23:31"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "JR東日本がえきねっとの不正アクセスでJRE ID 13,336人分の漏えいを発表",
+"url": "https://cybersecurity-jp.com/news/121157",
+"date": "2026-12-20T09:03",
+"summary": "JR東日本は12月18日、きっぷ予約サービス「えきねっと」への不正アクセスにより、一部利用者の「JRE ID」が第三者に漏えいしたと発表した。同日中にロッカー予約サイト「マルチエキューブWEBサイト」でも1,694人分の […]",
+"fetched_at": "2026-12-20T23:31"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "エムスリーの海外子会社群が不正アクセス被害を受け個人情報漏えいとギフト券被害が発生",
+"url": "https://cybersecurity-jp.com/news/121156",
+"date": "2026-12-20T09:03",
+"summary": "エムスリーは12月18日、海外の連結子会社で個人情報を含むデータが外部に漏洩したと発表した。調査協力者の個人情報に加え、謝礼用の電子ギフト券でも最大1億円規模の被害が確認されており、漏えいの件数や範囲は調査中である。 概 […]",
+"fetched_at": "2026-12-20T23:31"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "マイナポイント第2弾事務局で不正アクセス、問い合わせ記録など6万5,139件が漏えい",
+"url": "https://cybersecurity-jp.com/news/121155",
+"date": "2026-12-20T09:02",
+"summary": "総務省は12月18日、マイナポイント第2弾の事務局を担った一般社団法人キャッシュレス推進協議会のシステムが第三者から不正アクセスを受け、個人情報が漏えいしたと発表した。総務省は協議会に対し、影響範囲の特定や対象者への連絡 […]",
+"fetched_at": "2026-12-20T23:31"
+},
+{
+"source": "窓の杜",
+"title": "【50％還元は本日最終日】『ちいかわ』『あしたのジョー』『魔女と傭兵』などが実質半額！Amazon「マンガ年末7DAYS祭」／『みいちゃんと山田さん』『ドリフターズ』『図書館の大魔術師』など3,000冊以上【Book Watch/セール情報】",
+"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2166335.html",
+"date": "2026-12-20T08:21",
+"summary": "",
+"fetched_at": "2026-12-20T23:31"
+},
+{
+"source": "窓の杜",
+"title": "「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html",
+"date": "2026-12-20T08:18",
+"summary": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
+"fetched_at": "2026-12-20T23:31"
+},
 {
 "source": "サイバーセキュリティ.com",
 "title": "ファミリーマートの印刷アプリに不正アクセス、サムネイル画像36万5,303件が漏えいのおそれ",
@@ -1368,414 +1416,6 @@
 "date": "2026-12-16T06:45",
 "summary": "米Googleは12月10日（現地時間）、AI生成コンテンツの検出ツール「SynthID Detector」をアップデートしたと発表した。新たに「C2PA」規格の「コンテンツ認証情報」（Content Credentials）をチェックできるようになった。",
 "fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "piyolog",
-"title": "ランサムギャングAkiraに対する国際共同摘発についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232754",
-"date": "2026-12-15T23:27",
-"summary": "2026年12月14日、EuropolとEurojustはランサムギャング「Akira」に対する国際共同摘発を12月9日に実施したと公表しました。ここでは関連する情報をまとめます。 300超のサーバーとドメインを押収または妨害 日本、米国、英国、ドイツ、スイス、ルーマニア、スウェーデンなど13か国の当局が12月9日、EuropolとEurojustの調整の下でAkiraに対する共同行動を取った *1 。(出典: 1, 2, 6)Euro",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "piyolog",
-"title": "AIで脆弱性を探すグループ「0day Rubbish」と探索基盤「Plumb」についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/15/232507",
-"date": "2026-12-15T23:25",
-"summary": "2026年12月12日、AIで探索したとする脆弱性をPoCつきで週ごとに公開してきたグループ「0day Rubbish」は脆弱性探索のAIエージェント基盤「Plumb」をGitHubで公開しました。ここでは関連する情報をまとめます。 0day Rubbishとは何か GitHubのアカウント「Exploit-Garbage」で活動するグループ。2026年7月1日に公開用のリポジトリを作成し、最初のadvisoryとしてCisco Uni",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "Security NEXT",
-"title": "トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で",
-"url": "https://www.security-next.com/194244",
-"date": "2026-12-15T23:05",
-"summary": "トレンドマイクロは、脆弱性「NemesIIS」を悪用した攻撃を受け、顧客情報の一部が漏洩したことを明らかにした。パスワードも含まれるという。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "Security NEXT",
-"title": "「FortiOS」に4件の脆弱性 - 一部は修正版待ち",
-"url": "https://www.security-next.com/194124",
-"date": "2026-12-15T21:54",
-"summary": "Fortinetは、同社製品向けOS「FortiOS」に関する複数の脆弱性について明らかにした。順次修正を実施している。",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "Security NEXT",
-"title": "「GitLab」が緊急アップデート - 同梱ライブラリに脆弱性",
-"url": "https://www.security-next.com/194234",
-"date": "2026-12-15T21:07",
-"summary": "GitLabは、開発プラットフォーム「GitLab」の緊急セキュリティアップデートを公開した。深刻な脆弱性へ対処している。",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "Security NEXT",
-"title": "制御システムセキュリティカンファレンス、都内で2月に開催",
-"url": "https://www.security-next.com/194228",
-"date": "2026-12-15T20:21",
-"summary": "JPCERTコーディネーションセンター（JPCERT/CC）は、「制御システムセキュリティカンファレンス2027」を2027年2月10日に都内で開催する。参加者の募集を開始した。",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "窓の杜",
-"title": "Microsoft、Windowsの新しい壁紙を無料公開 ～おなじみ「Bloom」から3つのシリーズ／XPの草原壁紙を撮影した故Charles O'Rear氏への感謝を込めたシリーズも",
-"url": "https://forest.watch.impress.co.jp/docs/news/2164394.html",
-"date": "2026-12-15T18:44",
-"summary": "米Microsoftは12月11日（米国時間）、「Bloom」をもとにした新しい壁紙コレクション3シリーズを発表した。「Microsoft Store」からテーマとして無料で入手できる。Windowsの統一感を維持しつつ、PCの用途やデバイスの特徴に合わせたデザインを提供するとしている。",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "窓の杜",
-"title": "フィラー除去などの文章整形機能を備えた無料音声入力ツール「八耳 Hachimi」v2.4.1 ほか【ダイジェストニュース】",
-"url": "https://forest.watch.impress.co.jp/docs/digest/2165036.html",
-"date": "2026-12-15T17:48",
-"summary": "",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "ラコステ ジャパンのオンラインストアに不正アクセス、2万6,701人分の個人情報が漏えい",
-"url": "https://cybersecurity-jp.com/news/120880",
-"date": "2026-12-15T17:46",
-"summary": "ラコステ ジャパンは12月14日、同社が運営する「ラコステ公式オンラインストア」が不正アクセスを受け、購入者2万6,701人分の個人情報が漏えいしたと発表した。対象データの約99％は2011年から2013年の古い注文で、 […]",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "日本損害保険協会の資格情報システムが不正アクセス被害を受け最大2万868件の情報を取得される",
-"url": "https://cybersecurity-jp.com/news/120877",
-"date": "2026-12-15T17:46",
-"summary": "日本損害保険協会は12月14日、募集人・資格情報システムへの不正アクセスで、損保18社の社員らの情報が最大2万868件取得され、保険募集人の情報11件も閲覧されたおそれがあると発表した。システムは12月9日から停止が続い […]",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "雨風太陽のポケットマルシェ不正アクセスで消費者38万5,024名分の情報漏えいを確認",
-"url": "https://cybersecurity-jp.com/news/120873",
-"date": "2026-12-15T17:45",
-"summary": "雨風太陽は12月14日、産直EC「ポケットマルシェ」への不正アクセスについて第三報を公表し、消費者385,024名（退会者などを含む）の注文時の届け先情報や注文の情報が新たに漏えいしたと発表した。12月11日の第二報で公 […]",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "ジャストシステムのJust MyShopに不正アクセス 会員情報最大148万件が閲覧可能に",
-"url": "https://cybersecurity-jp.com/news/120872",
-"date": "2026-12-15T17:45",
-"summary": "ジャストシステムは12月14日、直営通販サイト「Just MyShop」に外部から不正なアクセスが行われ、一部の会員情報が閲覧可能な状態にあったと発表した。対象は最大148万5,216件と大規模だが、実際に閲覧された事実 […]",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "窓の杜",
-"title": "人間につながらねえな？――Metaがダウン、「Muse」たちが「2.5ちゃんねる」で情報交換／『観測だけお願いします』『うちの観測も置いていくね』【やじうまの杜】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2164939.html",
-"date": "2026-12-15T17:16",
-"summary": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "窓の杜",
-"title": "Google、「Gemini」アプリにコネクテッドアプリとスキルを合体した［プラグイン］を導入／手軽に外部アプリと連携するスキルを利用可能",
-"url": "https://forest.watch.impress.co.jp/docs/news/2164974.html",
-"date": "2026-12-15T16:32",
-"summary": "米Googleは12月10日（現地時間）、「Gemini」アプリに新機能［プラグイン］（Plugins）を展開すると発表した。本機能は、学生や教職員、ビジネスパーソンなどが関心のあるトピックに関連するアプリを発見し、便利なスキルを容易に設定できるようにするものである。",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "窓の杜",
-"title": "Apple製品で一斉セキュリティアップデート、「macOS Golden Gate 27.3」は260件超／「iOS 27.3」「visionOS 27.3」「Safari 27.3」「Xcode 27.3」など計10件のアップデート",
-"url": "https://forest.watch.impress.co.jp/docs/news/2164889.html",
-"date": "2026-12-15T15:26",
-"summary": "米Appleは12月14日（現地時間）、自社製品のセキュリティアップデートを一斉実施した。「iOS 27.3」「iPadOS 27.3」も含め、以下の10件のアップデートが公開されている（括弧内はCVE番号が割り振られた脆弱性の件数）。",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "窓の杜",
-"title": "次期Windows 11/ServerはレガシーBIOSで起動不能 ～UEFIが必須に／2027年1月上旬のWindows Insiderビルドから、第1世代「Hyper-V」仮想マシンにも影響",
-"url": "https://forest.watch.impress.co.jp/docs/news/2164852.html",
-"date": "2026-12-15T14:46",
-"summary": "次期Windows 11およびWindows Serverで、レガシーBIOS（Legacy BIOS）による起動（PC/AT）が廃止されるとのこと。UEFIが必須となる。米Microsoftは12月12日（現地時間）、自社のサポートサイトで明らかにした。",
-"fetched_at": "2026-12-15T23:58"
-},
-{
-"source": "JPCERT/CC",
-"title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
-"url": "https://www.jpcert.or.jp/at/2026/at260039.html",
-"date": "2026-12-15T13:43",
-"summary": "",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "Security NEXT",
-"title": "Cisco、ファイアウォール「ASA」「FTD」の修正版を公開予定",
-"url": "https://www.security-next.com/194225",
-"date": "2026-12-15T13:40",
-"summary": "Cisco Systemsは、同社ファイアウォール機器向けソフトウェア「ASA」「FTD」について、現地時間2026年12月16日にアップデートをリリースする予定だ。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "窓の杜",
-"title": "Opera、標準搭載のブラウザーAIでWebサイトを直接操作できる新標準案「WebMCP」に対応／",
-"url": "https://forest.watch.impress.co.jp/docs/news/2164733.html",
-"date": "2026-12-15T13:07",
-"summary": "ノルウェーのOpera Softwareは12月10日（現地時間）、同社のWebブラウザーに搭載されているAI機能が、Webサイト側のAIツールと直接連携できる新技術「WebMCP」に対応したと発表した。対象となるWebブラウザーは「Opera One」「Opera GX」「Opera Air」「Opera Neon」。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "Security NEXT",
-"title": "EC-CUBE向け「決済ナビ」モジュールに脆弱性 - クレカ関連情報を平文保存",
-"url": "https://www.security-next.com/194209",
-"date": "2026-12-15T12:54",
-"summary": "みずほファクターが提供するEC総合決済サービス「決済ナビ」の「EC-CUBE」向けモジュールに複数の脆弱性が明らかとなった。クレジットカード情報の非保持化に関するデータが平文で保存されていたという。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "窓の杜",
-"title": "『生成AIでアプリづくり』が999円！インプレスのIT本が999円セール、Kindleストアで大感謝祭／『AIを味方につける仕事術』やMicrosoft 365 Copilot活用本も【Book Watch/セール情報】",
-"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2164822.html",
-"date": "2026-12-15T12:05",
-"summary": "",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "GMOインターネットがお名前.comとConoHa WINGの全サーバーを不正アクセスの疑いで停止",
-"url": "https://cybersecurity-jp.com/news/120852",
-"date": "2026-12-15T11:52",
-"summary": "GMOインターネットは12月14日、「お名前.com レンタルサーバー」と「ConoHa WING」の全サーバーを13日から停止していると発表した。第三者による不正アクセスの可能性を検知したためで、10月に被害が発覚した […]",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "PFNが不正アクセス第2報を公表、顧客情報を含むソースコードなど漏えいの可能性",
-"url": "https://cybersecurity-jp.com/news/120854",
-"date": "2026-12-15T11:50",
-"summary": "Preferred Networks（PFN）は12月14日、同社システムへの不正アクセスに関する第2報を公表したと発表した。第1報は12月11日に公表されたもので、第2報では侵入の経緯が時系列で示され、お客様情報を含む […]",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "窓の杜",
-"title": "OpenAI、言葉でMacを操る「Skydive」を発表 ～従来のコンピューター操作より10倍以上高速／まずは「ChatGPT」のPro/Business Premium向けに、macOS向けデスクトップアプリで提供",
-"url": "https://forest.watch.impress.co.jp/docs/news/2164780.html",
-"date": "2026-12-15T11:50",
-"summary": "米OpenAIは12月14日（現地時間）、「Skydive」を発表した。話しかけたり文字を入力したりして指示するだけで、AIがユーザーのコンピューターを操作して作業をこなしてくれる新しいインターフェイスで、まずはmacOS向け「ChatGPT」デスクトップアプリに搭載される。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "ウォンテッドリーが不正アクセス第2報を公表、氏名や勤務先などの取得を確認",
-"url": "https://cybersecurity-jp.com/news/120853",
-"date": "2026-12-15T11:44",
-"summary": "ウォンテッドリーは12月14日、同社サービスへの不正アクセスに関する第2報を公表し、利用者の氏名やメールアドレス、勤務先などが第三者に取得されたことを確認したと発表した。13日の第1報では影響範囲が調査中だったが、第2報 […]",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "窓の杜",
-"title": "『ピンポン』『アドルフに告ぐ』『伝染るんです。』などKindleマンガが日替わり50％還元！／『攻殻機動隊』『チ。―地球の運動について―』なども、Amazonで「マンガ年末7DAYS祭」！9,000冊以上が本日限定でポイント還元中【Book Watch/セール情報】",
-"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2164814.html",
-"date": "2026-12-15T11:37",
-"summary": "",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "窓の杜",
-"title": "バッファローのポータブルSSD＆USBメモリが安い！Amazonでセール中【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2164811.html",
-"date": "2026-12-15T11:29",
-"summary": "Amazon.co.jpのタイムセールコーナーでは現在、バッファロー（BUFFALO）製品のセールが行われています。同社のポータブルSSD、USBメモリがお買い得となっています。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "窓の杜",
-"title": "バッファローのSDカードが最大42％OFF！Amazonでセール開催中【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2164806.html",
-"date": "2026-12-15T11:26",
-"summary": "Amazon.co.jpのタイムセールコーナーでは現在、バッファロー（BUFFALO）製品のセールが行われています。同社のmicroSDカード、SDカードがお買い得となっています。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "窓の杜",
-"title": "Google、「Gemini エージェント」を発表、「Muse」「dots」に対抗 ～米国など無償提供開始／「Gemini Live」にも「Gemini 4 Live」ベースのエージェント機能",
-"url": "https://forest.watch.impress.co.jp/docs/news/2164765.html",
-"date": "2026-12-15T10:40",
-"summary": "米Googleは12月14日（現地時間）、「Gemini エージェント」（Gemini agent）を発表した。初期提供地域は米国、カナダ、オーストラリア、韓国で、「Gemini」アプリのWeb、モバイル（iOS/Android）、デスクトップ（Windows/macOS）で無償提供される。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "Security NEXT",
-"title": "WatchGuard製品に複数の脆弱性 - 9件が「クリティカル」",
-"url": "https://www.security-next.com/194138",
-"date": "2026-12-15T09:57",
-"summary": "WatchGuard Technologiesのファイアウォール製品「Firebox」で使用される「Fireware OS」や、機器管理ソフトウェア「WatchGuard System Manager（WSM）」に複数の脆弱性が明らかとなった。認証なしにコードを実行されたり、管理サーバの設定を改変されたりするおそれがある。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "窓の杜",
-"title": "Apple、「iOS 27.3」「iPadOS 27.3」を公開 ～「Siri AI」が機能強化、137件の脆弱性修正も／「Safari」にタブの縦表示、「ヘルスケア」アプリも刷新",
-"url": "https://forest.watch.impress.co.jp/docs/news/2164754.html",
-"date": "2026-12-15T09:35",
-"summary": "米Appleは12月14日（現地時間）、「iOS 27.3」「iPadOS 27.3」をリリースした。「Siri AI」（ベータ版）の機能強化や「Safari」の新機能、再設計された「ヘルスケア」アプリなどが含まれているほか、バグ修正やセキュリティアップデートも行われている。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "Security NEXT",
-"title": "Trellixのセキュリティ管理製品「Trellix HX Console」に深刻な脆弱性",
-"url": "https://www.security-next.com/194199",
-"date": "2026-12-15T09:21",
-"summary": "Trellixが提供するエンドポイントセキュリティ製品の管理コンソール「Trellix HX Console」に、深刻な脆弱性3件が明らかになった。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "窓の杜",
-"title": "中国AIの開発を抑えたい米国、安くて高性能な中国AIを使いたい米国企業 ～中国AIをAirbnbやCursorが採用する理由【柳谷智宣のAI ウォッチ！】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/yaaiwatch/2164606.html",
-"date": "2026-12-15T09:00",
-"summary": "宿泊予約サービスのAirbnbやAIプログラミングツールのCursor（現Grok Build）にも、中国企業が開発したAIモデルが使われている。米国にはChatGPTやClaude、Geminiを生み出した世界トップクラスのAI企業がそろっているにもかかわらず、だ。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "Security NEXT",
-"title": "サービスフレームワーク「Apache CXF」に複数脆弱性 - 修正版が公開",
-"url": "https://www.security-next.com/194163",
-"date": "2026-12-15T08:24",
-"summary": "オープンソースのサービスフレームワーク「Apache CXF」に11件の脆弱性が明らかとなった。開発チームではアップデートを呼びかけている。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "MBSD Cybersecurity Challenges 2026開催、最優秀賞「寝バックれはやべえだろ」、2位「フォーリナーズ」、3位「電子遊戯部」",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57056.html",
-"date": "2026-12-15T08:10",
-"summary": "三井物産セキュアディレクション株式会社は12月5日(土)、学生・生徒を対象としたセキュリティコンテスト「MBSD Cybersecurity Challenges 2026」の最終審査会を東京都内で開催した。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ASAHIネット、DMARC認証フィルターを全会員に標準適用 送信メールポリシー厳格化も",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57055.html",
-"date": "2026-12-15T08:10",
-"summary": "同社によると、Gmail など外部からの自動転送やメーリングリストを利用している場合などは、正常なメールでも配信エラーや迷惑メール判定となる可能性がある。同社は自動転送を解除し、Web メールやメールアプリで直接受信するよう呼びかけている。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "国内の情報漏えい11月末で約6億6600万件 前年通年の約13.4倍 ～ ＭＭ総研調査",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57054.html",
-"date": "2026-12-15T08:10",
-"summary": "ＭＭ総研は12月8日、国内のサイバー攻撃による情報漏えいが11月末時点で約6億6600万件に達したと発表しました。2025年通年の約13.4倍で、約半分は共同利用サービスの提供元への攻撃に起因します。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "VPN脆弱性とフィッシング等で取得された認証情報悪用 ～ 武蔵野大学へのランサムウェア攻撃",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57053.html",
-"date": "2026-12-15T08:05",
-"summary": "学校法人武蔵野大学は11月30日、6月30日に公表した同法人への不正アクセスによるシステム障害について、第三報を発表した。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「売上目標」を与えた AI 同士が循環取引、現金動かさず架空売上を計上 ～ あずさ監査法人とSakana AI の実験結果",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57052.html",
-"date": "2026-12-15T08:05",
-"summary": "あずさ監査法人とSakana AIが、AIに会社経営を任せる実験環境「CoffeeBench」の改訂版を公開しました。売上目標と交代のプレッシャーをかけると、一部のAI同士が実体のない売上を計上する循環取引を提案し、実行しました。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "シンガポール・チャンギ空港で乗客170万人分のパスポート情報が流出するハッキング被害。フライトには影響なし",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57051.html",
-"date": "2026-12-15T08:05",
-"summary": "シンガポールのチャンギ空港は12月10日、空港のサポートシステムを運用するクラウド環境への不正アクセスにより、パスポート情報を含む航空券の予約に関連する約170万人分の個人情報が流出したと発表しました。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "GitHubが5月の社内リポジトリ流出の最終報告、VS Code拡張機能で社員のトークンを盗んでリポジトリ約4300件複製",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57050.html",
-"date": "2026-12-15T08:05",
-"summary": "GitHubが5月の情報流出の最終報告を公表しました。攻撃者はVS Codeの拡張機能で社員のトークンを盗み、社内リポジトリ約4300件を複製しました。顧客のリポジトリへのアクセスは確認していません。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "楽天証券、KARTEへの不正アクセスで顧客の年代や性別など最大約156.8万件が漏えい",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57049.html",
-"date": "2026-12-15T08:05",
-"summary": "楽天証券は12月10日、委託先プレイドの「KARTE」への不正アクセスにより、口座を持つ顧客の年代や性別など最大約156.8万件が漏えいしたと公表しました。連絡先は含まず、漏えいした情報のみでは個人を特定できないと説明しています。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「食べログ」開発・検証環境に不正アクセス、氏名やメールなど約8.5万件が漏えいのおそれ",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57048.html",
-"date": "2026-12-15T08:05",
-"summary": "カカクコムは「食べログ」の開発・検証環境が不正アクセスを受け、氏名やメールアドレスなどを含むデータ約8.5万件を第三者が取得・閲覧したおそれがあると公表しました。本番環境への侵入は確認していません。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "幼児活動研究会のネットワークに環境寄生型攻撃",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57047.html",
-"date": "2026-12-15T08:05",
-"summary": "幼児活動研究会株式会社は11月27日、10月20日に公表した同社ネットワークへの不正アクセスについて第二報を発表した。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "太陽光発電遠隔監視サービス「エコめがね」に不正アクセス、調査過程でデジタルギフトコードの大量交換も判明",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57046.html",
-"date": "2026-12-15T08:05",
-"summary": "株式会社NTTスマイルエナジーは11月27日、同社が提供する太陽光発電遠隔監視サービス「エコめがね」への不正アクセスについて、第4報を発表した。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "窓の杜",
-"title": "今までの「フォト」アプリは「フォト ビューアー」に、新しい「フォト」とも共存？／ちょっとややこしいですね【やじうまの杜】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2164516.html",
-"date": "2026-12-15T08:02",
-"summary": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "HENNGE Mesh Network に海外からの国内SaaSへの接続と固定IP機能を追加",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57045.html",
-"date": "2026-12-15T08:00",
-"summary": "HENNGE株式会社は12月7日、ネットワークアクセス制御サービス「HENNGE Mesh Network」に「App Linker（アップリンカー）」と「Exit Node（エグジットノード）」の 2 つの機能を追加したと発表した。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "JNSA、SCS評価制度とISMSの対比表を公開 ～ ISMS取得企業のSCS評価作業を支援",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57044.html",
-"date": "2026-12-15T08:00",
-"summary": "特定非営利活動法人日本ネットワークセキュリティ協会（JNSA）は12月2日、「SCS評価制度の要求事項・評価基準とISMSとの対比表」を公開した。ISMS を取得している企業が SCS 評価制度の評価を行う際の参考とすることを目的としている。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "GMOサイバーセキュリティ byイエラエ「ネットde診断 ASM」、CVEが付かない国内製品の脆弱性も管理対象に",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57043.html",
-"date": "2026-12-15T08:00",
-"summary": "GMOサイバーセキュリティ byイエラエ株式会社は11月27日、「GMOサイバー攻撃 ネットde診断 ASM」の脆弱性管理機能をアップデートしたと発表した。アップデートは11月26日(木)に実施。既存の利用者は、追加の手続きや費用なしで新機能を利用できる。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "GROWIに権限チェックの欠如の脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57042.html",
-"date": "2026-12-15T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月11日、GROWIにおける権限チェックの欠如の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-15T14:02"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Apache HTTP Server 2.4に複数の脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/15/57041.html",
-"date": "2026-12-15T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月10日、Apache HTTP Server 2.4における複数の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-15T14:02"
 }
 ]
 }
