@@ -1,6 +1,278 @@
 {
-"updated": "2026-12-21T08:32",
+"updated": "2026-12-22T02:53",
 "items": [
+{
+"source": "Security NEXT",
+"title": "開発終了の「Apache Submarine」に脆弱性 - 修正予定なし",
+"url": "https://www.security-next.com/194122",
+"date": "2026-12-21T22:39",
+"summary": "ディープラーニング（深層学習）のアプリケーション開発を支援する「Apache Submarine」に深刻な脆弱性が明らかとなった。開発は終了しており、修正版の提供予定はない。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "Security NEXT",
+"title": "通販サイトで個人情報流出、大半は2013年以前のデータ - ラコステ",
+"url": "https://www.security-next.com/194208",
+"date": "2026-12-21T20:46",
+"summary": "ラコステジャパンは、公式オンラインストアにおいて顧客の個人情報が流出したことを明らかにした。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "Security NEXT",
+"title": "「Dell ThinOS」に深刻な脆弱性 - 10月の更新で対処",
+"url": "https://www.security-next.com/194501",
+"date": "2026-12-21T19:39",
+"summary": "Dellは、シンクライアント向けOS「Dell ThinOS」に複数の深刻な脆弱性があることを明らかにした。認証なしにリモートからコードを実行されるおそれがある。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "Security NEXT",
+"title": "ConnectWiseのバックアップ製品に深刻な脆弱性 - 認証回避のおそれ",
+"url": "https://www.security-next.com/194509",
+"date": "2026-12-21T19:13",
+"summary": "ConnectWiseのバックアップ関連製品に深刻な脆弱性が明らかとなった。認証なしにリモートからコマンドを実行されるおそれがあるという。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "エイシスのCi-enで不正アクセス続報、クリエイター2万4,756名の情報が閲覧可能な状態に",
+"url": "https://cybersecurity-jp.com/news/121246",
+"date": "2026-12-21T19:05",
+"summary": "エイシスは12月18日、運営するクリエイター支援サービス「Ci-en」の不正アクセスについて続報を発表した。情報の閲覧・取得が可能な状態となっていたクリエイターは24,756名で、うち振込先口座情報の登録があるのは16, […]",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "カインズが不正アクセス第三報を公表、会員情報最大175万8,036件に漏えいの可能性",
+"url": "https://cybersecurity-jp.com/news/121245",
+"date": "2026-12-21T19:05",
+"summary": "カインズは12月21日、12月6日から8日にかけて受けた不正アクセスについて第三報を公表し、会員情報最大1,758,036件とECサイト利用者の情報最大17,344件に漏えいの可能性があると発表した。第二報で公表された約 […]",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "数百GBのファイルも開ける無料のバイナリエディター「Hex Editor」v0.1.0 ほか【ダイジェストニュース】",
+"url": "https://forest.watch.impress.co.jp/docs/digest/2166671.html",
+"date": "2026-12-21T19:01",
+"summary": "",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "Epic Games/Steam/Amazonなどの無料キャンペーンゲームを自動登録「Free Game Claimer」／Webブラウザー拡張機能でEpic Games Storeの年末年始無料キャンペーンを漏らさず獲得！【レビュー】",
+"url": "https://forest.watch.impress.co.jp/docs/review/2166239.html",
+"date": "2026-12-21T18:01",
+"summary": "年末年始、ゲーム好きが地味に期待しているのがEpic Games Storeで開催される無料ゲーム配信の日替わり更新だ。配信されるゲームには思わぬ掘り出し物が含まれることもあり、今年はどんなゲームが登場するのかワクワクしている人もいるだろう。しかし、毎日更新ともなると、受け取り忘れる日もでてきがちだ。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "AIが従来の暗号を解いてしまうかも…… Microsoft、ポスト量子暗号への移行を2年前倒し／目標を2029年から2027年末へ",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166541.html",
+"date": "2026-12-21T17:16",
+"summary": "米Microsoftは12月18日（現地時間）、主要な製品・サービスを、従来の暗号とポスト量子暗号（PQC）を組み合わせたハイブリッド暗号へ移行する目標を、2029年から2027年末へ前倒しすると発表した。AIによって従来の暗号で数学的な弱点が見つかるリスクが高まっていることを受けたもの。移行計画とロードマップの詳細は、2027年1月下旬に明らかにされる予定だ。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "AIエージェント「Hermes Agent」に公式スマホアプリが登場 ～iOS/Androidに対応／外出先からタスクを依頼、エージェントからの承認要請にも指先で",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166520.html",
+"date": "2026-12-21T16:49",
+"summary": "米Nous Researchは12月16日（現地時間）、オープンソースのAIエージェント「Hermes Agent」の公式モバイルアプリ「Hermes Mobile」を公開した。iOS/Androidに対応しており、それぞれのアプリストアから無償でダウンロードできる（アプリ内課金あり）。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "JetBrainsが統合開発環境（IDE）戦略を大転換 ～新製品「JetBrains Focus」を来年提供へ／人とAIエージェントが協働する環境へ。IDEをヘッドレスで動かす「IDE CLI」も開発中",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166511.html",
+"date": "2026-12-21T16:12",
+"summary": "チェコのJetBrainsは12月15日（現地時間）、統合開発環境（IDE）の製品戦略を根本的に見直す方針を明らかにした。従来の『人間がコードを書くためのIDE』から、『人間とAIエージェントが協力してソフトウェアを開発する環境』への転換を進める。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "piyolog",
+"title": "旧iOSで「三井住友銀行アプリ」利用者が被害にあった不正送金についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/21/160920",
+"date": "2026-12-21T16:09",
+"summary": "2026年12月19日、三井住友銀行のアプリが何者かに不正操作され、兵庫県内の会社員の口座から預金が引き出されたと報じられました。ここでは関連する情報をまとめます。 更新を尋ねる表示の後に操作不能 兵庫県内に住む40代の会社員によると、2026年12月17日夜、自身のスマートフォンで三井住友銀行アプリの画面をタップすると更新を尋ねる表示が出た。「はい」を押した後、しばらくして操作不能となった。取引明細では普通預金から4回にわたり出金され",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "「PostgreSQL」の定例マイナー更新は2カ月ごとに、脆弱性報告の急増を受け2027年2月から／過去6カ月で修正した脆弱性はそれ以前の10年分を上回る",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166488.html",
+"date": "2026-12-21T15:33",
+"summary": "PostgreSQL Global Development Groupは12月11日（現地時間）、オープンソースのデータベース「PostgreSQL」のマイナーアップデートのリリース頻度を引き上げると発表した。定例のマイナーアップデートはこれまでは少なくとも3カ月に1回だったが、2027年2月からは偶数月の第2木曜日に、サポート中の各バージョン向けにリリースされる。重大な不具合や脆弱性には、必要に応じて定例外でも対応する。2027年の予",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "どのアプリにも「Claude」で音声入力 ～デスクトップ版に［クイック入力］がベータ提供／言い淀みは自動で整えてくれる。言葉で依頼して下書きや編集を代行してもらうことも",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166474.html",
+"date": "2026-12-21T14:17",
+"summary": "米Anthropicは12月17日（現地時間、以下同）、「Claude」デスクトップアプリの新機能 ［クイック入力］（quick write） を発表した。「Free」「Pro」「Max」「Ultra」プランを対象に、ベータ版として順次展開される。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "トーハンのe-honが不正アクセスを受け会員約300万人の情報漏えいのおそれ",
+"url": "https://cybersecurity-jp.com/news/121191",
+"date": "2026-12-21T13:44",
+"summary": "トーハンは12月18日、ECサイト「全国書店ネットワークe-hon」への不正アクセスで会員約300万人の個人情報が漏えいした可能性があると発表した。12月15日の第1報に続く第2報で、会員情報が書き出された痕跡を確認した […]",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "ベネフィット・ワンの管理システムが不正アクセスを受け金券コードが流出し一部で不正利用",
+"url": "https://cybersecurity-jp.com/news/121194",
+"date": "2026-12-21T13:42",
+"summary": "ベネフィット・ワンは12月18日、福利厚生サービス「ベネフィット・ステーション」の管理システムが不正アクセスを受け、「お客様番号」と「購入済み金券コード」が流出したと発表した。金券コードの一部は購入者が使う前に不正に使わ […]",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "Cisco ASAとFTDのVPNにCVSS10.0の脆弱性 悪用確認済みで回避策なし",
+"url": "https://cybersecurity-jp.com/news/121193",
+"date": "2026-12-21T13:42",
+"summary": "シスコは12月16日、Cisco Secure Firewall ASAとFTDのVPN Webサーバーに関するアドバイザリを公開した。脆弱性の深刻度は最高のCVSS10.0で、同社は2026年11月に悪用を確認している […]",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "PPIHの電子マネーmajicaで不正アクセス 顧客74万8,515件の情報が漏えい",
+"url": "https://cybersecurity-jp.com/news/121192",
+"date": "2026-12-21T13:42",
+"summary": "パン・パシフィック・インターナショナルホールディングス（PPIH）は12月18日、電子マネー「majica」のサーバーが不正アクセスを受け、会員情報など約75万件が漏えいしたと発表した。発表は、majicaを運営するパン […]",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "ノジマ、社内分析システムへの不正アクセスでモバイル会員最大約1,848万件が漏えいと発表",
+"url": "https://cybersecurity-jp.com/news/121190",
+"date": "2026-12-21T13:41",
+"summary": "ノジマは12月18日、社内のデータ分析用システムが第三者による不正アクセスを受け、お客様情報（最大約1,848万件）と従業員情報（398名分）が漏えいしたと発表した。同社は11月にも、ECサイト「ノジマオンライン」など6 […]",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "Windowsの不要機能を一括除去する「WinScript」v3.0.0が公開、AI機能の削除を強化／全129の調整項目を独立したPowerShellスクリプトに再構成",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166414.html",
+"date": "2026-12-21T13:10",
+"summary": "Windowsのカスタマイズツール「WinScript」の最新版v3.0.0が、12月13日（現地時間）に公開された。メジャーバージョンアップとなる今回は、Windowsに組み込まれたAI機能の除去が大幅に強化されている。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "JVN",
+"title": "mackerel-agentにおけるアクセス制限不備の脆弱性",
+"url": "https://jvn.jp/vu/JVNVU96673373/",
+"date": "2026-12-21T12:30",
+"summary": "株式会社はてなが提供するmackerel-agentには、アクセス制限不備の脆弱性が存在します。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "【私の推しツール】【私の推しツール】AI日本語入力Mozkeyを推す理由",
+"url": "https://forest.watch.impress.co.jp/docs/serial/30threctool/2164504.html",
+"date": "2026-12-21T12:20",
+"summary": "窓の杜創刊30周年と、技術書読み放題サービス「TechLib（テックリブ）」のサービス開始1周年を記念した合同企画「私の推しツール＆技術書レビュー大賞2026」へのご応募、まことにありがとうございました。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "Security NEXT",
+"title": "米当局、悪用脆弱性リストに新規10件 - 8件は「MiCollab」関連",
+"url": "https://www.security-next.com/194495",
+"date": "2026-12-21T12:15",
+"summary": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、現地時間2026年12月18日、「悪用が確認された脆弱性カタログ（KEV）」に10件の脆弱性を追加した。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "Microsoft 365の「勝手にサインアウト」やPHPの再度の脆弱性が話題に ～窓の杜アクセスランキング［2026/12/14～2026/12/20]【記事アクセスランキング】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/accessranking/2166405.html",
+"date": "2026-12-21T11:45",
+"summary": "前週に閲覧数の多かった記事を、上位10位までレポートします。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "国産リモートデスクトップ「Brynhildr 4」が正式公開、2年ぶりのメジャーアップデート／「Twofish」で暗号化、新コアエンジン「RIKUGOU」を搭載",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166401.html",
+"date": "2026-12-21T11:05",
+"summary": "国産の高速リモートデスクトップ接続ツール 「Brynhildr 4」 （ブリュンヒルデ）が12月16日、ベータ版を卒業して正式公開された。「Brynhildr 3」の後継製品にあたる。ちなみに、ソースコードはAIを使わず、すべて人の手で書かれているとのこと。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "JVN",
+"title": "Cente MQTTcにおける境界外読み取りの脆弱性",
+"url": "https://jvn.jp/vu/JVNVU99894117/",
+"date": "2026-12-21T10:00",
+"summary": "DMG MORI Digital株式会社が開発し、NXTech株式会社が提供するCente MQTTcには、境界外読み取りの脆弱性が存在します。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "Meta、ローカルAIモデル「Muse Glimmer 1.5」を公開 ～GPU1枚のPCでも驚きの性能／パラメーターは300億、コンテキスト長は100万トークンに",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166366.html",
+"date": "2026-12-21T09:45",
+"summary": "米Metaは12月18日（現地時間）、オープンウェイトモデル「Muse Glimmer 1.5」を公開した。「Muse Glimmer」シリーズの最新版で、コンシューマー向けGPUを1枚搭載したPCや対応するMacでローカル（オフライン）実行が可能。パラメーター数は300億（30B）で、同サイズのモデルとしては最高水準のエージェント・コーディング性能を備えるという。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "Security NEXT",
+"title": "SonicWallのメール対策製品に脆弱性 - 判定結果改ざんのおそれ",
+"url": "https://www.security-next.com/194376",
+"date": "2026-12-21T09:32",
+"summary": "メールセキュリティ製品「SonicWall Email Security」に、検体の判定結果を改ざんしたり、機密情報を取得できる脆弱性が明らかとなった。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "2.5/3.5インチのHDD/SSDをPCなどの外付けドライブにできるスタンドケースがAmazonでセール中【本日みつけたお買い得情報】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2166367.html",
+"date": "2026-12-21T09:25",
+"summary": "Amazon.co.jpのORICOのストアでは現在、同社のHDD/SSDスタンドのセールが行われています。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "Security NEXT",
+"title": "Acronis、バックアッププラグインの複数脆弱性を修正 - 一部悪用も",
+"url": "https://www.security-next.com/194478",
+"date": "2026-12-21T09:24",
+"summary": "Acronisがウェブホスティング環境向けに提供するバックアッププラグインに複数の脆弱性が明らかとなった。少なくとも2件の脆弱性で悪用が確認されている。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "こだわり打鍵感のコンパクトキーボード「HHKB Classic Type-S」がAmazonでセール中【本日みつけたお買い得情報】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2166362.html",
+"date": "2026-12-21T09:10",
+"summary": "Amazon.co.jpのPFUのストアでは現在、ハイエンドキーボード「HHKB」シリーズのセールが行われています。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "Security NEXT",
+"title": "先週注目された記事（2026年12月13日〜2026年12月19日）",
+"url": "https://www.security-next.com/194472",
+"date": "2026-12-21T08:38",
+"summary": "2026年12月13日から2026年12月19日までの1週間にSecurity NEXTにおいて注目度が高かった上位10記事は以下のとおり。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "Security NEXT",
+"title": "プロキシサーバ「Apache Traffic Server」が複数脆弱性を修正",
+"url": "https://www.security-next.com/194474",
+"date": "2026-12-21T08:33",
+"summary": "プロキシサーバ「Apache Traffic Server」の開発チームは、アップデートをリリースし、複数の脆弱性に対応した。",
+"fetched_at": "2026-12-22T02:53"
+},
+{
+"source": "窓の杜",
+"title": "「Snipping Tool」に文字入れ機能が追加、共有もより手軽に／Experimental/Beta/Release Previewチャネルでテスト展開中",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166361.html",
+"date": "2026-12-21T08:33",
+"summary": "米Microsoftは12月15日（現地時間）、Windows 11標準のデスクトップ撮影・録画アプリ「Snipping Tool」v11.2611.29.0を発表した。現在、「Windows Insider Program」のExperimental/Beta/Release Previewチャネルで展開されている。",
+"fetched_at": "2026-12-22T02:53"
+},
 {
 "source": "ScanNetSecurity",
 "title": "サポートセンターからのおしらせ：ScanNetSecurity温泉旅館タオル本日発送予定",
@@ -1104,310 +1376,6 @@
 "date": "2026-12-17T06:45",
 "summary": "米Googleは12月11日（現地時間）、Windows版「Google Chrome」でハードウェアアクセラレーションによる動画エンコードに「Direct3D 12」（D3D12）の動画エンコードAPIを用いるようになったと発表した。「Chrome 158」以降、安定（Stable）版ユーザーへの段階展開を経て、対応環境で既定有効となる。",
 "fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "piyolog",
-"title": "AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/020343",
-"date": "2026-12-17T02:03",
-"summary": "2026年12月9日、セキュリティ企業のZscalerはAIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃者による攻撃活動の分析を公表しました。ここでは関連する情報をまとめます。 Cairnを使った攻撃活動 Zscaler ThreatLabzの観測によれば、身元不明の中国語話者の攻撃者が2026年9月から11月にかけて、台湾と東南アジアを中心とする50超の組織を標的にした。目的はサイバー諜報と金融データの窃取の2つ。",
-"fetched_at": "2026-12-17T03:55"
-},
-{
-"source": "piyolog",
-"title": "お名前 .com レンタルサーバーへの不正アクセスについてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015951",
-"date": "2026-12-17T01:59",
-"summary": "2026年12月14日、GMOインターネットは「お名前.com レンタルサーバー」への第三者による不正アクセスと、「ConoHa WING」を含む全Webサーバーの停止を公表しました。ここでは関連する情報をまとめます。 一部のWebサーバーで不正アクセスの可能性を検知 経過は次のとおり。 12月12日19時50分頃、お名前.com レンタルサーバーの一部のWebサーバーで不正アクセスの可能性を検知し、調査を開始(出典: 1, 3)。 1",
-"fetched_at": "2026-12-17T03:55"
-},
-{
-"source": "piyolog",
-"title": "Oracle Database の脆弱性 CVE-2026-127507(Oracle24Shell)についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015702",
-"date": "2026-12-17T01:57",
-"summary": "2026年12月15日、Oracle は Critical Security Patch Update(CSPU)で Oracle Database の XML Database に存在する脆弱性 CVE-2026-127507(通称 Oracle24Shell)を修正し、脆弱性情報を公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? Oracle Database Server の XML Database",
-"fetched_at": "2026-12-17T03:55"
-},
-{
-"source": "piyolog",
-"title": "MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015201",
-"date": "2026-12-17T01:52",
-"summary": "2026年12月12日、セキュリティ研究者が MediaTek の Wi-Fi ドライバー mt_wifi の認証回避など複数の脆弱性を、事前の調整なしに技術解説と PoC とともに公開しました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? 研究者は MediaTek のクローズドソースの Wi-Fi ドライバー mt_wifi に、パスワードを知らない端末が WPA2 と WPA3 のネットワークへ接続できる認証回",
-"fetched_at": "2026-12-17T03:55"
-},
-{
-"source": "IPA",
-"title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
-"url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
-"date": "2026-12-17T00:00",
-"summary": "",
-"fetched_at": "2026-12-18T00:03"
-},
-{
-"source": "Security NEXT",
-"title": "中古ゴルフ用品通販サイトに不正アクセス - 個人情報流出",
-"url": "https://www.security-next.com/194275",
-"date": "2026-12-16T23:37",
-"summary": "中古ゴルフ用品の通販、買い取りサイト「ゴルフドゥ！オンラインショップ」が不正アクセスを受け、個人情報が流出したことがわかった。",
-"fetched_at": "2026-12-17T03:55"
-},
-{
-"source": "Security NEXT",
-"title": "10月のフィッシングURL、約47％増 - 悪用ブランドは128件に",
-"url": "https://www.security-next.com/193237",
-"date": "2026-12-16T22:44",
-"summary": "2026年10月におけるフィッシング攻撃の報告数は前月を上回り、3カ月連続で増加となった。悪用されたURL件数やブランド件数も増加している。",
-"fetched_at": "2026-12-17T03:55"
-},
-{
-"source": "Security NEXT",
-"title": "ランサム被害の疑い、約30社の新聞番組表に影響 - 日刊スポーツ",
-"url": "https://www.security-next.com/194011",
-"date": "2026-12-16T22:10",
-"summary": "日刊スポーツホールディングスは、日刊スポーツ新聞東京本社の新聞製作システムで障害が発生したことを明らかにした。",
-"fetched_at": "2026-12-17T03:55"
-},
-{
-"source": "Security NEXT",
-"title": "会員サービスで第三者が個人情報を参照 - 西武HD",
-"url": "https://www.security-next.com/193896",
-"date": "2026-12-16T21:29",
-"summary": "西武ホールディングスと西武・プリンスホテルズワールドワイドは、ウェブサイトより会員情報が外部に流出したことを明らかにした。",
-"fetched_at": "2026-12-17T03:55"
-},
-{
-"source": "窓の杜",
-"title": "ローカル処理で無料の議事録作成ツール「Teams会議ローカル議事録ツール」v1.3.3 ほか【ダイジェストニュース】",
-"url": "https://forest.watch.impress.co.jp/docs/digest/2165456.html",
-"date": "2026-12-16T19:52",
-"summary": "",
-"fetched_at": "2026-12-17T03:55"
-},
-{
-"source": "窓の杜",
-"title": "無料の歌声合成アプリ「VoiSona」にAndroid版が登場／2種類のボイスライブラリが付属、DAWなしで歌声作成が可能",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165385.html",
-"date": "2026-12-16T18:50",
-"summary": "（株）テクノスピーチは12月10日、歌声合成アプリ「VoiSona」のAndroid版をGoogle Playにて無料で提供開始した。これにより、同アプリはWindows/macOS/iOS/iPadOS/Androidのすべての主要OSで利用可能となった。",
-"fetched_at": "2026-12-17T03:55"
-},
-{
-"source": "窓の杜",
-"title": "Googleが判断特化モデル「Gemini Decision 2」を発表 ～価格据え置きで精度・速度向上／長いコンテキストやマルチモーダルの判断などで大きな飛躍",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165242.html",
-"date": "2026-12-16T17:29",
-"summary": "米Googleは12月15日（現地時間）、新しい判断特化モデル「Gemini Decision 2」（gemini-decision-2）を発表した。現在、「Google AI Studio」の「Gemini Decisions API」で利用可能。法人向けの「Gemini for business」（「Google Cloud」経由）でも、パブリックプレビューとして提供される。",
-"fetched_at": "2026-12-16T18:11"
-},
-{
-"source": "窓の杜",
-"title": "「Google ドライブ」上のHTMLを直接プレビュー、「Google サイト」で編集・公開が可能に／",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165327.html",
-"date": "2026-12-16T16:12",
-"summary": "米Googleは12月10日（現地時間）、「Google ドライブ」に保存されたHTML（.html）ファイルの取り扱いを大幅に強化する2つの新機能を発表した。Web版の「Google ドライブ」上でHTMLファイルをレンダリングされた状態で直接プレビューできる機能に加え、ワンクリックで「Google サイト」で新しいサイトの下書きとして開き、編集・公開できる機能が導入される。",
-"fetched_at": "2026-12-16T18:11"
-},
-{
-"source": "JVN",
-"title": "Hinemosにおける認証不備の脆弱性",
-"url": "https://jvn.jp/jp/JVN11272932/",
-"date": "2026-12-16T16:00",
-"summary": "株式会社NTTデータ先端技術が提供するHinemosには、認証不備の脆弱性が存在します。",
-"fetched_at": "2026-12-16T18:11"
-},
-{
-"source": "Security NEXT",
-"title": "「サイボウズ リモートサービス」にDoS脆弱性 - 6月に修正済み",
-"url": "https://www.security-next.com/194272",
-"date": "2026-12-16T15:56",
-"summary": "外部から社内システムへアクセスするための機能を提供する「サイボウズ リモートサービス」にDoS攻撃を受けるおそれがある脆弱性が明らかとなった。",
-"fetched_at": "2026-12-16T18:11"
-},
-{
-"source": "Security NEXT",
-"title": "「Firefox 162.0.1」が公開 - 重要度「高」の脆弱性を修正",
-"url": "https://www.security-next.com/194289",
-"date": "2026-12-16T15:43",
-"summary": "Mozilla Foundationは現地時間2026年12月15日、ブラウザ「Firefox」のセキュリティアップデート「Firefox 162.0.1」を公開した。",
-"fetched_at": "2026-12-16T18:11"
-},
-{
-"source": "窓の杜",
-"title": "「Firefox 162.0.1」が公開 ～起動後に最大30秒フリーズする問題を修正／深刻度「High」の脆弱性1件にも対処",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165125.html",
-"date": "2026-12-16T15:12",
-"summary": "Mozillaは12月15日（米国時間）、デスクトップ向け「Firefox」の最新版v162.0.1をリリースチャネルで公開した。「Firefox 162」のマイナーアップデートで、以下の不具合に対処している。",
-"fetched_at": "2026-12-16T18:11"
-},
-{
-"source": "窓の杜",
-"title": "「GitLab」に緊急パッチ、同梱の「ExifTool」にコード実行のおそれ／v19.6.4/v19.5.11/v19.4.13が公開",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165126.html",
-"date": "2026-12-16T14:21",
-"summary": "米GitLabは12月15日（現地時間）、「GitLab」の緊急パッチ v19.6.4、v19.5.11、v19.4.13 をリリースした。「Community Edition」（CE）と「Enterprise Edition」（EE）が対象。同社は、自分で運用しているすべての「GitLab」を、ただちにこれらのバージョンへアップグレードするよう強く推奨している。",
-"fetched_at": "2026-12-16T18:11"
-},
-{
-"source": "窓の杜",
-"title": "「Google Chrome 159」で236件の脆弱性修正、半数以上はAnthropicの研究者が報告／深刻度が4段階中最高の「Critical」（致命的）は22件",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165130.html",
-"date": "2026-12-16T13:35",
-"summary": "米Googleは12月15日（現地時間）、デスクトップ向け「Google Chrome」の安定（Stable）チャネルをアップデートした。Windows/Mac環境にはv159.0.8154.107/.108、Linux環境にはv159.0.8154.107が、今後数日から数週間のうちに展開される。",
-"fetched_at": "2026-12-16T18:11"
-},
-{
-"source": "窓の杜",
-"title": "BIツール未経験でも安心！ いちばんやさしいGoogleデータポータル実践講座が配信開始、窓の杜読者限定でクーポン配布／4時間で「作れる」ビジネスダッシュボード超入門【ラーニング】",
-"url": "https://forest.watch.impress.co.jp/docs/learning/introba/2164985.html",
-"date": "2026-12-16T13:00",
-"summary": "（株）インプレスは、人気書籍と連動して動画化した実務で役立つスキルや考え方が学べるオンデマンド配信講座「Impress Books Academy（インプレス・ブックス・アカデミー）」において、新講座「いちばんやさしいGoogleデータポータル実践講座」を、12月16日より配信開始した。受講料は、電子書籍セットプランが27,500円、講座（動画）のみプランが26,400円。窓の杜読者限定で、10％OFFの割引クーポンが配布されている（ク",
-"fetched_at": "2026-12-16T18:11"
-},
-{
-"source": "JVN",
-"title": "Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性",
-"url": "https://jvn.jp/jp/JVN57289356/",
-"date": "2026-12-16T12:00",
-"summary": "Berri AIが提供するLiteLLMには、アクセス制限不備の脆弱性が存在します。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "JVN",
-"title": "NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
-"url": "https://jvn.jp/jp/JVN11335265/",
-"date": "2026-12-16T12:00",
-"summary": "NECパーソナルコンピュータ株式会社が提供する複数のタブレットのAVB（Android Verified Boot）機能では、AOSP（Android Open Source Project）で公開されているテスト用の鍵をそのまま使用しています。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "Security NEXT",
-"title": "「iOS 27.3」で脆弱性137件を修正 - 悪用確認済みも",
-"url": "https://www.security-next.com/194262",
-"date": "2026-12-16T11:00",
-"summary": "Appleは、スマートフォン「iPhone」向けに「iOS 27.3」をリリースした。悪用が確認された脆弱性を含め、100件以上の脆弱性に対処している。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "JVN",
-"title": "Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）",
-"url": "https://jvn.jp/vu/JVNVU92029921/",
-"date": "2026-12-16T11:00",
-"summary": "The Apache Software Foundationから、Apache Tomcatの17件の脆弱性に関するアドバイザリが公開されました。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "JVN",
-"title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月15日）",
-"url": "https://jvn.jp/vu/JVNVU92950774/",
-"date": "2026-12-16T11:00",
-"summary": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "JVN",
-"title": "SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性",
-"url": "https://jvn.jp/vu/JVNVU91150771/",
-"date": "2026-12-16T11:00",
-"summary": "CERT/CCから本件に関するアドバイザリが公表されました。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "JVN",
-"title": "SmartOSにおけるADTRANおよびSmartRGルーターに影響を与える複数の脆弱性",
-"url": "https://jvn.jp/vu/JVNVU91554235/",
-"date": "2026-12-16T11:00",
-"summary": "CERT/CCから本件に関するアドバイザリが公表されました。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "JVN",
-"title": "MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性",
-"url": "https://jvn.jp/vu/JVNVU90965513/",
-"date": "2026-12-16T11:00",
-"summary": "CERT/CCから本件に関するアドバイザリが公表されました。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "窓の杜",
-"title": "【本日限定】『蟲師』『僕ヤバ』『岳』『アオイホノオ』など50％還元！Amazon「マンガ年末7DAYS祭」／『ずっと青春ぽいですよ』『ゆるキャン△』など3,000冊以上が実質半額【Book Watch/セール情報】",
-"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2165167.html",
-"date": "2026-12-16T10:56",
-"summary": "",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "窓の杜",
-"title": "Windows 11のデータ消去（サニタイズ）機能が強化、PCを廃棄・譲渡する前の安全なデータ消去に／「クラウド リビルド」へ統合、さらにコマンドラインツール「DataSanitization.exe」も提供",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165123.html",
-"date": "2026-12-16T10:55",
-"summary": "Windows 11/Windows Server 2025で、データ消去（サニタイズ）機能が強化されているとのこと。米Microsoftが12月11日（現地時間）、公式ブログ「Windows IT Pro Blog」でその詳細を案内している。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "窓の杜",
-"title": "ロジテックのポータブルSSDが安い！Amazonで最大24％OFF【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2165161.html",
-"date": "2026-12-16T10:52",
-"summary": "Amazon.co.jpのロジテックダイレクトのストアでは現在、ロジテック製ポータブルSSDのセールが行われています。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "JVN",
-"title": "Siemens製品に対するアップデート（2026年12月）",
-"url": "https://jvn.jp/vu/JVNVU94213869/",
-"date": "2026-12-16T09:45",
-"summary": "Siemensから各製品向けのアドバイザリが公表されました。",
-"fetched_at": "2026-12-16T18:11"
-},
-{
-"source": "窓の杜",
-"title": "Oracleの仮想化ソフト「VirtualBox」の先行きに暗雲、開発チーム解雇の噂が浮上するもv7.2.24はなんとかリリース／11月の「CSPU」は修正版なし、12月にようやく新版【やじうまの杜】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165118.html",
-"date": "2026-12-16T09:25",
-"summary": "「やじうまの杜」では、ニュース・レビューにこだわらない幅広い話題をお伝えします。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "Security NEXT",
-"title": "「VMware vCenter」と「ONLYOFFICE」の脆弱性を悪用に注意",
-"url": "https://www.security-next.com/194258",
-"date": "2026-12-16T09:21",
-"summary": "「VMware vCenter Server」や「ONLYOFFICE Workspace」の脆弱性がサイバー攻撃に悪用されているとして、米当局が注意を呼びかけている。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "piyolog",
-"title": "ジョーシスへの不正アクセスとコロプラへの波及についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
-"date": "2026-12-16T09:10",
-"summary": "2026年12月4日、ジョーシスは「Josys」への第三者による不正アクセスで利用企業が登録した外部アプリケーション連携用のアクセスキーが窃取された可能性があると公表し、12月15日にはコロプラが、この不正アクセスで窃取された認証情報が自社の一部の業務用端末で用いられたと公表しました。ここでは関連する情報をまとめます。 連携用アクセスキーが窃取された可能性 「Josys」はジョーシスが提供するアイデンティティセキュリティ基盤。 ジョーシ",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "JPCERT/CC",
-"title": "Weekly Report: Sambaに複数の脆弱性",
-"url": "https://www.jpcert.or.jp/wr/2026/wr261216.html",
-"date": "2026-12-16T09:09",
-"summary": "Sambaに複数の脆弱性",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "Security NEXT",
-"title": "「Chrome 159」で脆弱性236件を修正 - 22件がクリティカル",
-"url": "https://www.security-next.com/194253",
-"date": "2026-12-16T08:48",
-"summary": "Googleは、ブラウザ「Chrome 159」のセキュリティアップデートを公開した。200件以上の脆弱性に対応しており、重要度がもっとも高い「クリティカル（Critical）」とされる脆弱性は22件にのぼる。",
-"fetched_at": "2026-12-16T12:43"
-},
-{
-"source": "窓の杜",
-"title": "Google、音楽生成AIモデル「Lyria 4」を発表 ～言葉で編曲できる“音楽生成の「Nano Banana」”／日本語を含む歌詞翻訳などにも対応。「Google Flow Music」などで提供開始",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165122.html",
-"date": "2026-12-16T08:40",
-"summary": "米Googleは12月15日（現地時間）、新しい音楽生成モデル「Lyria 4」を発表した。音楽制作サービス「Google Flow Music」で同日より利用できる。",
-"fetched_at": "2026-12-16T12:43"
 }
 ]
 }
