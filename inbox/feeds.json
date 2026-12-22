@@ -1,6 +1,174 @@
 {
-"updated": "2026-12-22T02:53",
+"updated": "2026-12-22T11:08",
 "items": [
+{
+"source": "piyolog",
+"title": "三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631",
+"date": "2026-12-22T11:06",
+"summary": "2026年12月21日、三井住友信託銀行は確定拠出年金(DC)と積立貯蓄等の顧客向けに提供している「三井住友信託ライフガイド」が第三者による不正アクセスを受け、顧客情報の一部が外部に漏えいした可能性があると公表しました。ここでは関連する情報をまとめます。 ライフガイドへの不正アクセス 三井住友信託ライフガイドはDCの資産残高や運用商品情報等の案内、積立貯蓄等の申込みのためにインターネットで提供されているサービス(出典: 1, 3, 4)",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "Security NEXT",
+"title": "データウェアハウス製品「Netezza Appliance」で200件超の脆弱性を修正",
+"url": "https://www.security-next.com/194507",
+"date": "2026-12-22T10:19",
+"summary": "IBMは、データウェアハウス製品「IBM Netezza Appliance」のセキュリティアップデートを公開した。すでに悪用が確認されているサードパーティ製ソフトウェアの脆弱性も含め、200件以上に対応している。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "窓の杜",
+"title": "Apple、「iOS 27.3.1」「iPadOS 27.3.1」～標的型攻撃に悪用か、3件の脆弱性を修正／「macOS」や「watchOS」、「Safari」などにも一斉セキュリティアップデート",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166739.html",
+"date": "2026-12-22T10:15",
+"summary": "米Appleは12月21日（現地時間）、「iOS 27.3.1」および「iPadOS 27.3.1」をリリースした。CVE番号ベースで3件の脆弱性を修正するセキュリティアップデートで、悪用された可能性のあるものも含まれている。内容は以下のとおり。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "窓の杜",
+"title": "「Google Antigravity」にスマホアプリ登場、スマホでエージェントを指揮、開発可能／PCを閉じてもクラウドでタスクを実行、PC上のエージェントにも遠隔で指示",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166713.html",
+"date": "2026-12-22T09:55",
+"summary": "米Googleは12月21日（現地時間）、エージェント開発環境「Google Antigravity」のモバイルアプリを公開した。iOS/iPadOSおよびAndroidに対応しており、それぞれのアプリストアから無償でダウンロードできる（アプリ内課金あり）。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "三井住友信託銀行のライフガイドに不正アクセス、顧客情報最大約377万件が漏えいの可能性",
+"url": "https://cybersecurity-jp.com/news/121272",
+"date": "2026-12-22T08:55",
+"summary": "三井住友信託銀行は12月21日、確定拠出年金（DC）の資産残高の案内や積立貯蓄等の申込みに使うWebサービス「三井住友信託ライフガイド」と関連システムが第三者による不正アクセスを受け、顧客情報の一部が外部に漏えいした可能 […]",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "損保ジャパンが委託先の不正アクセスで顧客情報など最大約2757万件漏えいの可能性",
+"url": "https://cybersecurity-jp.com/news/121273",
+"date": "2026-12-22T08:54",
+"summary": "損害保険ジャパンは12月21日、外部委託先スカラコミュニケーションズの総合アンケートシステム「i-entry」の一部サーバーが不正アクセスを受けた事案について、第2報を公表した。第1報では件数が未公表だったが、今回は区分 […]",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "ファンケルオンラインが再び不正アクセスを受け会員67万712人の個人情報が閲覧される",
+"url": "https://cybersecurity-jp.com/news/121274",
+"date": "2026-12-22T08:53",
+"summary": "ファンケルは12月21日、ECサイト「ファンケルオンライン」が不正アクセスを受け、会員67万712人の氏名や住所などの個人情報が閲覧されたと発表した。10月16日に公表した会員情報の漏えいから約2か月で、同じECサイトの […]",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "隠して守る（security through obscurity）時代の終焉 すべてのソフトウェアはオープンソースであるべき",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57127.html",
+"date": "2026-12-22T08:15",
+"summary": "正気を疑われそうだが、クローズドソースのソフトウェアをすっかりやめたらどうだろうか。対価は今と同じ料金で払い続けるが、買うものは変わる。これまでは、潜在的なセキュリティ上の脅威ごと封をされた箱を買っていた。これからは、ソースコードを公開したうえで、安定稼働とセキュリティを一緒に守るパートナーシップを買うことになる。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "日本企業の「VPNの呪縛」とは？ HENNGE Mesh Network、PM 安齋 早央里に聞く",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57126.html",
+"date": "2026-12-22T08:10",
+"summary": "HENNGE Mesh Network には、予想外の反響があったという。新プランを発表してから、パートナーやエンドユーザーから問い合わせが相次いだ。提供開始前の段階でこれほどの引き合いがあったのは、過去の製品にはなかったことだそうだ。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "「NemesIIS」を悪用した攻撃、トレンドマイクロ 法人向けパートナーポータル登録者情報が漏えい",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57125.html",
+"date": "2026-12-22T08:05",
+"summary": "トレンドマイクロ株式会社は12月15日、法人向けパートナーポータル登録者情報の漏えいについて発表した。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "東建コーポレーションにランサムウェア攻撃、決算発表を延期",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57124.html",
+"date": "2026-12-22T08:05",
+"summary": "東証プライム上場企業の東建コーポレーション株式会社は12月10日、同社へのサイバー攻撃による決算発表の延期について発表した。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "JETRO「お客様情報の登録・確認・変更ページ」不正アクセス、16,215人分の個人情報を不正閲覧した形跡",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57123.html",
+"date": "2026-12-22T08:05",
+"summary": "独立行政法人日本貿易振興機構（JETRO）は12月10日、「お客様情報の登録・確認・変更ページ」への不正アクセスについて発表した。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "カカクコムの開発・検証環境に不正アクセス",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57122.html",
+"date": "2026-12-22T08:05",
+"summary": "株式会社カカクコムは12月10日、同社サービスの開発・検証環境への不正アクセスについて発表した。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "アフィリエイトサービス「afb」に不正アクセス、トラッキングや成果計測等の主要機能への影響は確認されず",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57121.html",
+"date": "2026-12-22T08:05",
+"summary": "株式会社フォーイットは12月10日、同社が運営するアフィリエイトサービス「afb」への不正アクセスについて発表した。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "新潟県運営の婚活マッチングシステム「ハートマッチにいがた」に不正アクセス",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57120.html",
+"date": "2026-12-22T08:05",
+"summary": "新潟県は12月8日、同県が運営する婚活マッチングシステム「ハートマッチにいがた」への不正アクセスについて発表した。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "「フコク生命お客さまマイページ」に不正アクセス、新たに預り金残高の漏えいが判明",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57119.html",
+"date": "2026-12-22T08:05",
+"summary": "富国生命保険相互会社は12月8日、12月2日に公表した同社が提供する「フコク生命お客さまマイページ」への不正アクセスについて、第二報を発表した。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Cloudbase、NECグループを通じ国産クラウドセキュリティプラットフォーム「Cloudbase」の販売開始",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57118.html",
+"date": "2026-12-22T08:00",
+"summary": "Cloudbase 株式会社は12月17日、日本電気株式会社（NEC）および NEC セキュリティ株式会社を通じて、国産クラウドセキュリティプラットフォーム「Cloudbase」の販売を12月14日から開始したと発表した。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "SMS認証は7割減少 セキュリティ質問も5割減少 突破されやすい従来型認証の廃止が日本で急速に進む ～ Okta年次レポート",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57117.html",
+"date": "2026-12-22T08:00",
+"summary": "日本では、MFA 導入率が 62.5 ％から 67.4 ％に、Okta FastPass が 25.1 ％から 33.9 ％に上昇した。SMS の利用率は 3.5 ％から 0.9 ％へ約 74 ％、セキュリティ質問の利用率は 1.6 ％から 0.8 ％へ約 50 ％、それぞれ前年比で減少した。同レポートは、攻撃者に突破されやすい従来型の認証要素の廃止が日本で急速に進んでいるとしている。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Proofpoint、2026年Gartner Magic QuadrantのEメールセキュリティ部門で「リーダー」に選出",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/22/57116.html",
+"date": "2026-12-22T08:00",
+"summary": "Proofpoint, Inc. は12月3日、2026年11月に発行された「2026年 Gartner Magic Quadrant（マジック・クアドラント）Eメールセキュリティ部門」で「リーダー」に選出されたことを発表した。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "窓の杜",
+"title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上／年末年始は有料プランの利用上限が最大2倍",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166715.html",
+"date": "2026-12-22T07:55",
+"summary": "米Anthropicは12月21日（現地時間、以下同）、「Claude Opus 5.6」と「Claude Sonnet 5.6」を発表した。「Opus 5.5」と「Sonnet 5.5」の後継モデルで、コーディングや分析、デザインの能力が大きく向上したという。トークンあたりの価格はいずれも先代から据え置かれている。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "窓の杜",
+"title": "OpenAI、最先端モデル「GPT-Ada」を発表 ～「OpenAI Voyager」プログラムで限定提供／2日でJavaScriptエンジンを構築、チップ設計やロボット制御でも大きな飛躍",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166712.html",
+"date": "2026-12-22T06:45",
+"summary": "米OpenAIは12月21日（現地時間）、新しいプログラム 「OpenAI Voyager」 を発表した。最先端のAIモデルや開発中の機能をパートナーに提供し、単にAIを利用してもらうだけでなく、ともにAIの能力を高めようという試み。その最初のモデルとして、 「GPT-Ada」 が提供される。",
+"fetched_at": "2026-12-22T11:08"
+},
 {
 "source": "Security NEXT",
 "title": "開発終了の「Apache Submarine」に脆弱性 - 修正予定なし",
@@ -803,6 +971,14 @@
 },
 {
 "source": "JVN",
+"title": "Siemens製品に対するアップデート（2026年12月）",
+"url": "https://jvn.jp/vu/JVNVU94213869/",
+"date": "2026-12-18T09:00",
+"summary": "Siemensから各製品向けのアドバイザリが公表されました。",
+"fetched_at": "2026-12-22T11:08"
+},
+{
+"source": "JVN",
 "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）",
 "url": "https://jvn.jp/vu/JVNVU94611426/",
 "date": "2026-12-18T08:45",
@@ -1144,238 +1320,6 @@
 "date": "2026-12-17T11:32",
 "summary": "プログラミング言語「PHP」のセキュリティチームは、12月17日に深刻な脆弱性を修正するアップデートを公開する予定であることを明らかにした。利用者に注意を呼びかけている。",
 "fetched_at": "2026-12-18T00:03"
-},
-{
-"source": "窓の杜",
-"title": "【本日限定】『チー付与』『進撃の巨人』『三国志』など50％還元！Amazon「マンガ年末7DAYS祭」／【宇宙兄弟』『釣りキチ三平』『GAMBLE FISH』『つげ義春大全』も！6,000冊以上が実質半額【Book Watch/セール情報】",
-"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2165536.html",
-"date": "2026-12-17T11:07",
-"summary": "",
-"fetched_at": "2026-12-18T00:03"
-},
-{
-"source": "窓の杜",
-"title": "「推し活マウス」がセール中！手のひらに”推し”がすっぽり♡ 、3490円【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2165535.html",
-"date": "2026-12-17T11:02",
-"summary": "Amazon.co.jpのタイムセールコーナーでは現在、サンワダイレクト製マウスのセールが行われています。「推し活ケース付きマウス」「空中マウス」がお買い得となっています。",
-"fetched_at": "2026-12-18T00:03"
-},
-{
-"source": "Security NEXT",
-"title": "「Drupal」に脆弱性、悪用も - サポート終了直後の「同10」にも修正版",
-"url": "https://www.security-next.com/194335",
-"date": "2026-12-17T10:59",
-"summary": "コンテンツ管理システム「Drupal」で、アクセスが制限された情報を認証なしに取得されるおそれがある脆弱性が明らかとなった。すでに攻撃への悪用が確認されている。",
-"fetched_at": "2026-12-18T00:03"
-},
-{
-"source": "窓の杜",
-"title": "「PHP」に今月も“致命的”な脆弱性、日本時間17日夜にセキュリティリリースへ／サポート中の全バージョンが対象。「PHP 8.2」は年末でサポート終了",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165505.html",
-"date": "2026-12-17T10:24",
-"summary": "スクリプト言語「PHP」のセキュリティチームは12月16日（協定世界時）、「PHP」のセキュリティリリースを行うと事前告知した。リリースは12月17日14時から14時30分（協定世界時、日本時間では同日23時から23時30分）に予定されている。",
-"fetched_at": "2026-12-18T00:03"
-},
-{
-"source": "Security NEXT",
-"title": "Cisco製FWのVPN機能に脆弱性、すでに悪用も - 9月の強化版で対処",
-"url": "https://www.security-next.com/194330",
-"date": "2026-12-17T09:46",
-"summary": "Cisco Systemsは、ファイアウォール製品のVPN機能に深刻な脆弱性があり、すでに悪用されていることを明らかにした。9月に公開したセキュリティ強化版で対策を講じていたという。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "JVN",
-"title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
-"url": "https://jvn.jp/vu/JVNVU97767394/",
-"date": "2026-12-17T09:30",
-"summary": "CERT/CCから本件に関するアドバイザリが公表されました。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "窓の杜",
-"title": "Meta、音声付き動画を作る「Muse Video 2」発表、秘書AI「Muse」にも組み込み／長さは最大30秒、複数シーンを一括生成、つなげて長い動画にも。「Muse Image 2」も同時発表",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165483.html",
-"date": "2026-12-17T09:15",
-"summary": "米Metaは12月16日（現地時間）、動画生成モデル 「Muse Video 2」 と画像生成モデル 「Muse Image 2」 を発表した。同社のパーソナルAIエージェント「Muse」に両モデルを順次導入し、「Meta AI」では「Muse Image 2」で画像の生成・編集を強化する。開発者は「Meta Model API」から両モデルを利用できるほか、「Muse Code」から「Muse Video 2」で動画を作らせることもで",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "Security NEXT",
-"title": "米当局、悪用確認の脆弱性22件に注意喚起 - 18件は対応期限を3日後に",
-"url": "https://www.security-next.com/194322",
-"date": "2026-12-17T09:14",
-"summary": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は現地時間2026年12月16日、「悪用が確認された脆弱性カタログ（KEV）」に22件の脆弱性を追加した。このうち18件は対応期限を3日後とするなど早急な対応を求めている。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "三菱自動車ファイナンスがChatPlus経由で最大2万7,082件の顧客情報漏えいのおそれと発表",
-"url": "https://cybersecurity-jp.com/news/120944",
-"date": "2026-12-17T08:53",
-"summary": "三菱自動車ファイナンス（MMF）は12月15日、利用する外部チャットサービス「ChatPlus」の提供元で第三者による不正アクセスが発生し、顧客情報が漏えいした可能性があると発表した。対象は最大2万7,082件で、運転免 […]",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "名鉄観光サービスがWebへの不正アクセスで最大約400万件の情報流出の可能性を公表",
-"url": "https://cybersecurity-jp.com/news/120943",
-"date": "2026-12-17T08:52",
-"summary": "名鉄観光サービスは12月15日、同社が管理するWEBシステムで不正アクセスの痕跡を確認し、顧客の個人情報を含むデータが外部へ流出した可能性があると発表した。調査対象のデータは最大約400万件で、パスポート番号を含む。12 […]",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "NHNテコラスがMMDS不正アクセスの第4報で契約34社すべてを漏えいとして扱うと発表",
-"url": "https://cybersecurity-jp.com/news/120956",
-"date": "2026-12-17T08:50",
-"summary": "NHNテコラスは12月16日、メール配信サービス「MMDS」への不正アクセスの第4報で、契約する34社すべてを情報漏えいがあったものとして扱うと発表した。一部ではデータの持ち出しも確認している。第3報の「全顧客が対象の可 […]",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "窓の杜",
-"title": "Oracle、今年最後の「CSPU」で305件のセキュリティパッチ ～「10.0」満点の脆弱性も／「Oracle Communications」が110件で最多、「Oracle VM VirtualBox」も15件",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165271.html",
-"date": "2026-12-17T08:32",
-"summary": "米Oracleは12月15日（現地時間）、月例のセキュリティ更新「Critical Security Patch Update」（CSPU）を実施した。今回の新規セキュリティパッチは計305件。今年最後の定例セキュリティ更新となる。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "教えて杉浦さん ～ 日本ハッカー協会 杉浦隆幸に聞く 1,000万件級漏えいが止まらない理由",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57087.html",
-"date": "2026-12-17T08:15",
-"summary": "11月25日、東京両国で、セキュリティ業界の井上陽水と奥田民生とでも言うべき、2 名の専門家による一夜限りのセッションが開催された。ちなみに、武田一城と杉浦隆幸のどっちが井上陽水でどっちが奥田民生なのかなどとは決して聞かないでほしい。理由は、そこまで考えていないからだ。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "GSX、アクセンチュアによるTOB成立 1,081億円規模",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57086.html",
-"date": "2026-12-17T08:10",
-"summary": "アクセンチュア株式会社は12月16日、グローバルセキュリティエキスパート株式会社（代表取締役社長 青柳史郎、東京証券取引所グロース市場、以下GSX）に対する公開買付けが成立したと発表した。実質的な取引対価1,081億円でGSXを取得する予定。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ベリサーブ、IoT製品メーカー向け「JC-STAR適合ラベル申請支援サービス」提供開始 実機テストも",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57085.html",
-"date": "2026-12-17T08:10",
-"summary": "株式会社ベリサーブは12月1日、「JC-STAR適合ラベル申請支援サービス」の提供を開始した。インターネット通信が可能なIoT製品を開発・製造・販売する事業者のうち、JC-STAR★1の適合ラベル取得を目指す事業者が対象。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "品質保証エンジニアの6割超がセキュリティ実務に関与、課題首位は「専門人材不足」ベリサーブ500名調査",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57084.html",
-"date": "2026-12-17T08:10",
-"summary": "株式会社ベリサーブは11月24日、同社が運営するオウンドメディア「Hello, Quality World!（HQW!）」で実施した「QAエンジニアの業務・キャリア・生成AI活用に関する調査」の結果を発表した。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "フロンティアAI時代の脆弱性対応へ、ベリサーブが優先順位付けから復旧まで支援",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57083.html",
-"date": "2026-12-17T08:10",
-"summary": "株式会社ベリサーブは11月12日、脆弱性対応から復旧体制整備までを一貫して支援する「サイバーセキュリティ強化ソリューション」の提供を開始した。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ソースネクスト、2,251万件の会員情報流出の最終報告公表 2023年から認証なしのAPIが外部露出",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57082.html",
-"date": "2026-12-17T08:05",
-"summary": "ソースネクストが不正アクセスの最終報告を公表し、2251万9986件の会員情報の流出を確定しました。内部専用のAPIが2023年7月の稼働時から外部に露出し、パスワードを判読可能な状態で返していたと説明しています。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "名鉄観光サービスに不正アクセス、パスポート番号など最大約400万件が漏えいの可能性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57081.html",
-"date": "2026-12-17T08:05",
-"summary": "名鉄観光サービスは12月15日、旅行予約用のWEBシステムが不正アクセスを受け、氏名や住所、パスポート番号などを含む最大約400万件のデータが漏えいした可能性があると公表しました。予約サービスは停止しており、再開時期は未定です。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "お名前.comとConoHa WING、サービス再開遅延 一部サーバでデータ閲覧の懸念",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57080.html",
-"date": "2026-12-17T08:05",
-"summary": "GMOインターネットは、不正アクセスで停止中の「お名前.com レンタルサーバー」と「ConoHa WING」の再開が遅延していると告知しました。新環境へのデータ復元を続けており、一部顧客のデータを第三者が閲覧したおそれも公表しています。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「アララメッセージ」への不正アクセス、サーバに存在したSQLインジェクションの脆弱性を悪用",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57079.html",
-"date": "2026-12-17T08:05",
-"summary": "アララ株式会社は12月4日、10月29日に公表した同社提供のメール配信サービス「アララメッセージ」への不正アクセスについて、調査結果を発表した。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「m3.com」のポイント交換サービス「Point Club」委託先に不正アクセス",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57078.html",
-"date": "2026-12-17T08:05",
-"summary": "エムスリー株式会社は12月4日、同社が運営する医療従事者専門サイト「m3.com」のポイント交換サービス「Point Club」に関し、交換商品の手配・配送業務を委託している株式会社クレアンスメアードへの不正アクセスについて発表した。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "犬山市職員が児童生徒と保護者の個人情報が記載された文書ファイル1冊を紛失、戒告の処分に",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57077.html",
-"date": "2026-12-17T08:05",
-"summary": "愛知県犬山市は12月1日、同市職員の懲戒処分について発表した。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "サッポロドラッグストアー委託先のサイバーエージェントで個人情報を含むファイルを誤って公開、見舞金として500円相当のポイント付与",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57076.html",
-"date": "2026-12-17T08:05",
-"summary": "株式会社サッポロドラッグストアーは12月4日、11月25日に公表した同社がアプリの開発・運用を委託している株式会社サイバーエージェントでの個人情報流出について、第二報を発表した。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "試験申込・受験システムに不正アクセス、ログインID・パスワードを改ざんし不正ログイン",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57075.html",
-"date": "2026-12-17T08:05",
-"summary": "株式会社シー・ビー・ティ・ソリューションズは12月2日、同社が運営する試験申込・受験システム（apps.ibt-cloud.com）への不正アクセスについて発表した。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "買い物AIエージェント、日本人の65％が決済情報の提供を拒否 ～ Okta調査",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57074.html",
-"date": "2026-12-17T08:00",
-"summary": "Oktaは、買い物を代行するAIエージェントに関する9か国1万68人の消費者調査を公表しました。商品検索では78％が信頼する一方、確認なしの決済を信頼する人は36％で、日本では65％が決済情報の提供を拒否しました。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "AeyeScan、富士キメラ総研調査のWebアプリケーション脆弱性検査ツールのクラウド市場でベンダーシェア1位",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57073.html",
-"date": "2026-12-17T08:00",
-"summary": "株式会社エーアイセキュリティラボは12月8日(火)、株式会社富士キメラ総研が調査した2025年度国内セキュリティ検査ツールのうち、クラウド型Webアプリケーション脆弱性検査ツールのクラウド市場で、ベンダーシェア1位を獲得したと発表した。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "ScanNetSecurity",
-"title": "決算や開示のBCP ～ MBSDが「サイバー決算継続支援サービス」提供開始",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/17/57072.html",
-"date": "2026-12-17T08:00",
-"summary": "三井物産セキュアディレクション株式会社は12月3日、ランサムウェアなどの被害からの復旧体制を整備・検証するサービス「サイバーレジリエンス・リハーサル」の提供を開始した。国内企業とそのグループ会社・海外拠点を対象とし、料金は個別見積。",
-"fetched_at": "2026-12-17T10:24"
-},
-{
-"source": "窓の杜",
-"title": "Windows版「Chrome」の動画エンコードが「Direct3D 12」ベースに、対応形式も拡充／「Chrome 158」以降の対応環境で「WebCodecs」「WebRTC」「MediaRecorder」に自動適用",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165128.html",
-"date": "2026-12-17T06:45",
-"summary": "米Googleは12月11日（現地時間）、Windows版「Google Chrome」でハードウェアアクセラレーションによる動画エンコードに「Direct3D 12」（D3D12）の動画エンコードAPIを用いるようになったと発表した。「Chrome 158」以降、安定（Stable）版ユーザーへの段階展開を経て、対応環境で既定有効となる。",
-"fetched_at": "2026-12-17T10:24"
 }
 ]
 }
