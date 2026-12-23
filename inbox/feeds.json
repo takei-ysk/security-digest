@@ -1,6 +1,190 @@
 {
-"updated": "2026-12-23T00:51",
+"updated": "2026-12-23T09:28",
 "items": [
+{
+"source": "Security NEXT",
+"title": "「ServiceNow」や「iOS」の脆弱性悪用に注意喚起 - 米当局",
+"url": "https://www.security-next.com/194588",
+"date": "2026-12-23T09:18",
+"summary": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、現地時間2026年12月22日、悪用が確認されている2件の脆弱性について注意喚起を行った。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "JVN",
+"title": "OpenSSLの脆弱性に関するアップデート（2026年12月22日）",
+"url": "https://jvn.jp/vu/JVNVU99579794/",
+"date": "2026-12-23T09:00",
+"summary": "OpenSSL ProjectからOpenSSL Security Advisory [22nd December 2026]が公開されました。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "Security NEXT",
+"title": "「Samba」が今月2度目のセキュ更新 - 深刻な脆弱性など修正",
+"url": "https://www.security-next.com/194582",
+"date": "2026-12-23T08:30",
+"summary": "ファイル共有ソフトウェア「Samba」の開発チームは、複数の深刻な脆弱性を修正するセキュリティアップデートを公開した。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "TeamCity のエージェントとの通信プロトコルにおける遠隔からの任意のコード実行が可能となる権限設定の不備（Scan Tech Report）",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57144.html",
+"date": "2026-12-23T08:15",
+"summary": "2026 年 7 月に修正された、JetBrains 社の TeamCity の脆弱性を悪用するエクスプロイトコードが公開されています。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "窓の杜",
+"title": "デスクトップがランチャー代わりな人に朗報、老舗アプリ「PopUp Icons」がWindows 11対応／［無変換］キーをポンポンと押すと、ウィンドウに隠れたデスクトップアイコンが手前に",
+"url": "https://forest.watch.impress.co.jp/docs/news/2166818.html",
+"date": "2026-12-23T08:15",
+"summary": "よくアクセスするアプリやフォルダーのアイコンをデスクトップに置いて作業している人は少なくないだろう。デスクトップ全体をアプリ・ファイルランチャーとして運用するスタイルだ。しかし、このようなスタイルではアプリの全画面表示とあまり相性がよくない。デスクトップアイコンがウィンドウに隠れてしまい、いったん除けないとアクセスできなくなるためだ。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "首相も対策を呼びかけたあの脆弱性は何だったのか ～ PHP2Shell・Java4Shell・NGINX2Root【Tenableに20の質問】",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57143.html",
+"date": "2026-12-23T08:10",
+"summary": "今年の年末年始は、2000 年問題のときのように、事前に体制を決めて、どう動くかを確認しておいたほうがいいのかもしれません。もちろん、あのときほどの規模である必要はありません。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "全国銀行個人信用情報センターのインターネット本人申告・本人開示システムに不正アクセス",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57142.html",
+"date": "2026-12-23T08:05",
+"summary": "一般社団法人全国銀行協会は12月10日、全国銀行個人信用情報センターのインターネット本人申告・本人開示システムへの不正アクセスについて発表した。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "カインズ会員情報、最大175万件が漏えいの恐れ 退会者13万件と非会員EC利用者も対象",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57141.html",
+"date": "2026-12-23T08:05",
+"summary": "カインズは12月21日、不正アクセスの第三報を公表し、会員情報が最大175万8036件漏えいした可能性があると明らかにしました。氏名や住所を含み、退会者と非会員のEC利用者も対象です。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "ドンキの電子マネー「majica」の問い合わせ記録74万8,515件が漏えい 不正アクセス受け複数DBに侵入",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57140.html",
+"date": "2026-12-23T08:05",
+"summary": "ドン・キホーテなどを展開するPPIHは、電子マネー「majica」のサーバーが不正アクセスを受け、問い合わせ記録74万8515件などが漏えいしたと公表しました。カード番号やパスポート番号も一部含みます。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "ノジマ、最大約1,848万件の会員情報漏えいを公表 氏名やカード情報、パスワードは含まず",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57139.html",
+"date": "2026-12-23T08:05",
+"summary": "ノジマは社内のデータ分析用システムが不正アクセスを受け、ノジマモバイル会員の情報が最大約1848万件漏えいしたと公表しました。氏名や電話番号、カード情報は対象外です。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "コナミスタイルに不正アクセス、約23年分の登録情報が最大約224万件流出のおそれ",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57138.html",
+"date": "2026-12-23T08:05",
+"summary": "コナミデジタルエンタテインメントが通販「コナミスタイル」への不正アクセスを公表しました。約23年分の登録情報が最大約224万件、配送情報が延べ最大約600万件流出した可能性があり、サービスを停止しています。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "パーク24株式会社代表取締役社長CEOが会長に異動 不正アクセス経営責任踏まえて",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57137.html",
+"date": "2026-12-23T08:05",
+"summary": "東証プライム上場企業のパーク24株式会社は12月15日、9月25日に公表した連結子会社であるタイムズモビリティ株式会社への不正アクセスについて、第5報を発表した。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "プレミアムバンダイ委託先への不正アクセスで最大4万1,807人分の情報漏えい、氏名やカード番号は対象外",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57136.html",
+"date": "2026-12-23T08:05",
+"summary": "BANDAI SPIRITSは、「プレミアムバンダイ」のイベント会場受取機能で利用する委託先のサービスが不正アクセスを受け、最大4万1807人の会員IDや生年月日などが漏えいしたと公表しました。氏名やカード番号は対象外です。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "学研グループ共通会員IDサービス「Gakken ID」に不正アクセス、最大 262万5,279件の利用者情報が漏えい",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57135.html",
+"date": "2026-12-23T08:05",
+"summary": "株式会社学研ホールディングスは12月10日、同社グループの共通会員IDサービス「Gakken ID」への不正アクセスについて発表した。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "プレイド提供の「KARTE」への不正アクセス、楽天証券の一部顧客の情報が漏えい",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57134.html",
+"date": "2026-12-23T08:05",
+"summary": "楽天証券株式会社は12月10日、楽天証券ウェブサイト上での情報発信やキャンペーンの実施、注意喚起などの顧客への各種コミュニケーションで利用している株式会社プレイド提供の「KARTE」への不正アクセスにについて発表した。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "テレビ朝日の社内業務システムに不正アクセス、個人情報が漏えいした可能性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57133.html",
+"date": "2026-12-23T08:05",
+"summary": "株式会社テレビ朝日は12月10日、同社内業務システムへの不正アクセスについて発表した。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "ヤマダデンキのリフォーム管理システムに不正アクセス、見積データを保管するサーバのみデータが持ち出された可能性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57132.html",
+"date": "2026-12-23T08:05",
+"summary": "株式会社ヤマダデンキは12月9日、11月13日に公表した同社リフォーム管理システムへの不正アクセスについて、第2報を発表した。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "JFA公式アプリ「JFA Passport」に不正アクセス、漏えいのおそれを否定できないものと判断",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57131.html",
+"date": "2026-12-23T08:05",
+"summary": "公益財団法人日本サッカー協会（JFA）は12月9日、10月17日に公表したJFA公式アプリ「JFA Passport」への不正アクセスについて、第4報を発表した。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Cloudbase、脆弱性の悪用成立条件を静的に検証する「攻撃成立判定AI」Private β版提供開始 ～ ファイルパスと行番号で根拠を提示",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57130.html",
+"date": "2026-12-23T08:00",
+"summary": "新機能が対象とするのはすでに悪用が報告されている脆弱性で、AI が攻撃の成立条件を洗い出し、リソース内のファイル、設定、コードと突き合わせる。判定は次の 4 つの観点で行う。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "NRIセキュア、経営が判断すべき「7つの意思決定」をまとめたレポート「Cyber Decisions 2026」公開",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57129.html",
+"date": "2026-12-23T08:00",
+"summary": "レポートは、すべての脆弱性に同じ期限で対応することはできないとしたうえで、深刻度のスコアだけで判断せず、悪用の状況、自社システムの外部への露出、業務への影響を合わせて優先順位を決めることを提案している。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "ScanNetSecurity",
+"title": "AIエージェントによる侵入の約半数は「長期アクセスキー」の露出、AWSが実例と防御策を公開",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/23/57128.html",
+"date": "2026-12-23T08:00",
+"summary": "AWSは、AIエージェントが自動で侵入を進める攻撃の実態と防御策を公開しました。手口は従来と同じで、露出したアクセスキーや未更新のアプリを人間より速く悪用します。同社は行動の監視と入口の封鎖を求めています。",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "窓の杜",
+"title": "【アップデート情報】窓の杜収録ソフト 12月23日 ～「Firefox」「FastCopy」「アタッシェケース」など",
+"url": "https://forest.watch.impress.co.jp/docs/update/library/2167095.html",
+"date": "2026-12-23T07:30",
+"summary": "英文の文法ミスやスペルミスを添削・修正してくれるアプリ",
+"fetched_at": "2026-12-23T09:28"
+},
+{
+"source": "窓の杜",
+"title": "打ち間違いもAIが補正！ 独自の小型AIモデルを採用した無料の日本語IME「shunti IME」／『よろしくおねぎあします』のような打ち間違いも正しく補正可能。Android版も【レビュー】",
+"url": "https://forest.watch.impress.co.jp/docs/review/2165465.html",
+"date": "2026-12-23T06:45",
+"summary": "「shunti IME」は、小型のAIモデルを利用した日本語入力システム。Windows/Linux/Android/HarmonyOSに対応しており、GitHubのプロジェクトページからダウンロードできる。前後の文脈を考慮したかな漢字変換に加えて、入力ミスの自動補正にも対応するのが特徴だ。現在は試用版が公開されており、無料で利用できる。",
+"fetched_at": "2026-12-23T09:28"
+},
 {
 "source": "Security NEXT",
 "title": "確定拠出年金の案内システムで個人情報流出か - 三井住友信託銀",
@@ -24,6 +208,14 @@
 "date": "2026-12-22T23:02",
 "summary": "2026年12月22日、NHKは配信サービス「NHK ONE」のアカウントを管理するシステムが不正アクセスを受け、個人情報が漏えいしたと公表しました。ここでは関連する情報をまとめます。 本人の操作なしでパスワード再設定 NHK ONEアカウントはサービスの利用に使うもので、世帯で1つ登録し家族で共有する(出典: 4)。不正アクセスの流れは次のとおり。 12月21日午後11時すぎから、アカウントを管理するシステムに対して特定の複数のIPア",
 "fetched_at": "2026-12-23T00:51"
+},
+{
+"source": "Security NEXT",
+"title": "マンション管理向け振込承認サービスで情報流出か - りそな銀",
+"url": "https://www.security-next.com/194336",
+"date": "2026-12-22T22:59",
+"summary": "りそな銀行は、マンション管理会社および管理組合向けに提供している「りそな振込承認サービス」がサイバー攻撃を受けたことを明らかにした。",
+"fetched_at": "2026-12-23T09:28"
 },
 {
 "source": "窓の杜",
@@ -1184,166 +1376,6 @@
 "date": "2026-12-18T09:45",
 "summary": "米Googleは12月17日（現地時間）、デスクトップ向け「Google Chrome」の安定（Stable）チャネルをアップデートした。15日に続く今週2回目のセキュリティ更新で、Windows/Mac環境にはv159.0.8154.112/.113、Linux環境にはv159.0.8154.112が、今後数日から数週間のうちに展開される。",
 "fetched_at": "2026-12-18T23:59"
-},
-{
-"source": "Security NEXT",
-"title": "「VMware ESX」など複数製品にクリティカル脆弱性 - 修正版公開",
-"url": "https://www.security-next.com/194393",
-"date": "2026-12-18T09:01",
-"summary": "Broadcomは現地時間2026年12月17日、「VMware ESX」などに関する複数の脆弱性を明らかにした。一部の脆弱性は、仮想マシン内の管理者権限を持つ第三者にホスト側でコードを実行されるおそれがあるという。",
-"fetched_at": "2026-12-18T23:59"
-},
-{
-"source": "窓の杜",
-"title": "「黒塗りしたから大丈夫」は間違い!? AI時代にPDFの機密情報の漏洩を防ぐひと手間【教えて！助けて!! Adobe先生】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/adobetech/2164943.html",
-"date": "2026-12-18T09:00",
-"summary": "AIの普及により、仕事においても生成AIを活用することが当たり前になりつつあります。実際の業務でも、文章の翻訳や資料分析、議事録の作成など、資料をAIに読み込ませる機会も増えているでしょう。しかし、資料に機密情報が含まれている場合は、セキュリティ上の注意が不可欠です。共有する資料に、機密事項や個人情報が含まれていないかをまず確認し、受け取り手が資料を生成AIに読み込ませるかもしれないという前提で準備することが必要になります。",
-"fetched_at": "2026-12-18T23:59"
-},
-{
-"source": "JVN",
-"title": "Siemens製品に対するアップデート（2026年12月）",
-"url": "https://jvn.jp/vu/JVNVU94213869/",
-"date": "2026-12-18T09:00",
-"summary": "Siemensから各製品向けのアドバイザリが公表されました。",
-"fetched_at": "2026-12-22T11:08"
-},
-{
-"source": "JVN",
-"title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）",
-"url": "https://jvn.jp/vu/JVNVU94611426/",
-"date": "2026-12-18T08:45",
-"summary": "米国CISAがCISA ICS Advisory / ICS Medical Advisoryを公表しました。",
-"fetched_at": "2026-12-18T23:59"
-},
-{
-"source": "窓の杜",
-"title": "「Google Vids」で最大25本のAI動画を無料生成、2027年1月末までの期間限定／個人の「Google アカウント」でもOK",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165842.html",
-"date": "2026-12-18T08:39",
-"summary": "米Googleは12月16日（現地時間）、「Google Vids」で最大25本の動画をAIで無料生成できるようにしたと発表した。2027年1月31日までの期間限定で、個人の「Google アカウント」と「Google Workspace」アカウントのすべてが対象となる。",
-"fetched_at": "2026-12-18T23:59"
-},
-{
-"source": "Security NEXT",
-"title": "「PHP」脆弱性15件を修正 - 5件が「クリティカル」",
-"url": "https://www.security-next.com/194396",
-"date": "2026-12-18T08:38",
-"summary": "プログラミング言語「PHP」の開発チームは現地時間2026年12月17日、セキュリティアップデートを公開した。",
-"fetched_at": "2026-12-18T23:59"
-},
-{
-"source": "ScanNetSecurity",
-"title": "nancoco、飼い主が急病や事故で倒れた際にペットの世話を引き継ぐアプリ「うちの子バトン」公開",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57098.html",
-"date": "2026-12-18T08:10",
-"summary": "株式会社スペースデータは11月24日、カメラ映像から猫の普段どおりの行動と異常な行動を見分ける見守り技術を開発したと発表した。ロボットの現場実装基盤「RobotBrain」の活用例として開発した。",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "ScanNetSecurity",
-"title": "デロイト トーマツ サイバー完全子会社 ストーンビートセキュリティ解散",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57097.html",
-"date": "2026-12-18T08:05",
-"summary": "経営管理の効率化とガバナンス強化の一環としている。今後は清算手続きを進め、2027年3月に清算を結了する予定。",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "ScanNetSecurity",
-"title": "NHK文化センターに不正アクセス、受講者 約121万人の情報が漏えい",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57096.html",
-"date": "2026-12-18T08:05",
-"summary": "株式会社NHK文化センターは12月2日、11月29日に公表した同社サイトへの不正アクセスについて、第2報を発表した。",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "ScanNetSecurity",
-"title": "日本漢字能力検定協会「団体向けWeb書籍注文サイト」委託先に不正アクセス、サービスを一時停止",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html",
-"date": "2026-12-18T08:05",
-"summary": "公益財団法人日本漢字能力検定協会は12月7日、同協会が運営している「団体向けWeb書籍注文サイト」のサービス提供事業者（委託先）である株式会社フライトソリューションズのサーバへの不正アクセスについて発表した。",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "ScanNetSecurity",
-"title": "東京都建設局第六建設事務所で事業に関する問い合わせの回答を誤送信",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57094.html",
-"date": "2026-12-18T08:05",
-"summary": "東京都は12月6日、建設局第六建設事務所でのメール誤送信について発表した。",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "ScanNetSecurity",
-"title": "コンタクトレンズ注文サービス「ClickMiru」に不正アクセス、一部顧客の情報が漏えいした可能性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57093.html",
-"date": "2026-12-18T08:05",
-"summary": "株式会社メニコンは12月4日、同社が展開するコンタクトレンズ注文サービス「ClickMiru」システムへの不正アクセスについて発表した。",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "ScanNetSecurity",
-"title": "HENNGE One、現場データ管理プラットフォーム「Proceedクラウド」と SSO 連携",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57092.html",
-"date": "2026-12-18T08:00",
-"summary": "HENNGE株式会社は12月14日、「HENNGE One」が株式会社東京ファクトリーの提供する現場データ管理プラットフォーム「Proceedクラウド」へのシングルサインオン連携に対応したと発表した。",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「AeyeScan」にビジネスロジックの脆弱性を自動で検出する「DeepAI機能」を有償オプションとして提供",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57091.html",
-"date": "2026-12-18T08:00",
-"summary": "株式会社エーアイセキュリティラボは12月15日、クラウド型Webアプリケーション脆弱性診断ツール「AeyeScan」にビジネスロジックの脆弱性を自動で検出する「DeepAI機能」を、有償オプションとして提供すると発表した。",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "ScanNetSecurity",
-"title": "NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能に既知のテスト用鍵がそのまま使用されている問題",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57090.html",
-"date": "2026-12-18T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月16日、NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Berri AI製LiteLLMにアクセス制限不備の脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57089.html",
-"date": "2026-12-18T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月16日、Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Hinemosに認証不備の脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/18/57088.html",
-"date": "2026-12-18T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月16日、Hinemosにおける認証不備の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "piyolog",
-"title": "12月に修正されたPHPの脆弱性についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
-"date": "2026-12-18T07:38",
-"summary": "2026年12月17日、PHPを開発するThe PHP Groupは5系統のセキュリティリリース(PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37)を公開し、複数の脆弱性を修正しました。ここでは関連する情報をまとめます。 どんな脆弱性が修正されたの? The PHP Groupは12月16日、17日14時から14時30分(協定世界時、日本時間23時から23時30分)に定例のセキュリティリリースを行うと予告。サポ",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "窓の杜",
-"title": "【アップデート情報】窓の杜収録ソフト 12月18日 ～「Firefox」「foobar2000」「Oracle VM VirtualBox」など",
-"url": "https://forest.watch.impress.co.jp/docs/update/library/2165854.html",
-"date": "2026-12-18T07:30",
-"summary": "プラグインで機能拡張できる多機能なテキストエディター",
-"fetched_at": "2026-12-18T08:37"
-},
-{
-"source": "窓の杜",
-"title": "Windows 11の12月パッチがエラー「0x800f081f」で適用できない問題、自動修復で緩和／修復されない場合は設定の［Windows Update で問題を解決する］で再インストールを",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165821.html",
-"date": "2026-12-18T06:45",
-"summary": "Windows 11の2026年12月セキュリティ更新プログラム「KB5135566」およびそれ以降の更新プログラムのインストールが繰り返し失敗する問題について、米Microsoftは12月16日（現地時間）、ステータスを“緩和済み”（Mitigated）に改めた。問題が発生したデバイスで「Windows Update」を介した自動修復が始まり、パッチをインストールできるようになるという。",
-"fetched_at": "2026-12-18T08:37"
 }
 ]
 }
