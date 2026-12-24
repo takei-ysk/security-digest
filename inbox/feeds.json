@@ -1,6 +1,166 @@
 {
-"updated": "2026-12-24T00:47",
+"updated": "2026-12-24T09:19",
 "items": [
+{
+"source": "サイバーセキュリティ.com",
+"title": "きらやか銀行と仙台銀行がTOPPAN管理システムへの不正アクセスで特設ページに切替",
+"url": "https://cybersecurity-jp.com/news/121475",
+"date": "2026-12-24T09:12",
+"summary": "じもとホールディングス、きらやか銀行、仙台銀行は12月22日、ホームページの運用委託先であるTOPPANが管理するシステムへの不正アクセスを受け、公式サイトを特設ページに切り替えたと発表した。銀行アプリも別件の委託先の問 […]",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "窓の杜",
+"title": "「Excel」の「3D マップ」が廃止へ、「Microsoft 365」アプリでは2027年3月中旬から／2026年12月のセキュリティ更新で既定無効に",
+"url": "https://forest.watch.impress.co.jp/docs/news/2167506.html",
+"date": "2026-12-24T09:05",
+"summary": "Windows版「Excel」に搭載されている「3D マップ」（3D Maps）機能が、順次廃止される。米Microsoftが12月16日（現地時間、以下同）、「Microsoft 365」管理センターのメッセージ（MC1594987）で明らかにした。「Microsoft 365」アプリでは2027年3月中旬から廃止が始まる。時期は更新チャネルによって異なる場合がある。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "サントリーHDが出荷管理サーバーへの不正アクセスで従業員や家族ら13万人超の情報漏えいのおそれ",
+"url": "https://cybersecurity-jp.com/news/121494",
+"date": "2026-12-24T08:58",
+"summary": "サントリーホールディングスは12月23日、出荷管理システムを含むサーバーへの第三者による不正アクセスで、個人情報が漏えいしたと発表した。物流企業の乗務員約3,000名分の漏えいを確認し、グループ従業員と家族については、共 […]",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "じゃんぱらが委託先経由の不正アクセスで78万673件の個人情報漏えいを発表",
+"url": "https://cybersecurity-jp.com/news/121493",
+"date": "2026-12-24T08:54",
+"summary": "じゃんぱらは12月23日、業務委託先を経由した不正アクセスにより、顧客や従業員の個人情報計780,673件が外部に漏えいしたと発表した。同社は12月4日と17日にも別の不正アクセスを公表しており、今回は件数が桁違いに大き […]",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Cloudbase Blog 第16回 AWS re:Invent 2026 現地レポート「攻撃が届かないCriticalより 届くHighを先に直す」",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57157.html",
+"date": "2026-12-24T08:15",
+"summary": "AIで脆弱性が次々と見つかる時代に、問われるのは「いくつ見つけたか」ではなく、「どれから直し、どれだけ速く塞げるか」。AWS re:Invent 2026に参加したCloudbaseが、セキュリティ講演の要点と現地の様子をレポートします。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "エージェント型 AI がサイバー攻撃の経済原理を根本から変える ～ Arctic Wolf 2027年セキュリティ予測",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57156.html",
+"date": "2026-12-24T08:10",
+"summary": "かつて高度なサイバー攻撃には専門的な技術知識が必要で、それが参入障壁になっていた。現在はオープンソースの攻撃用AIフレームワークなどの急速な普及により、技術的経験が限られた層でも攻撃が実行可能になっている。今後数年間の最大の課題は少数のエリート級攻撃者ではなく、かつてエリート級だけが持っていた能力を備えた「はるかに大きな攻撃者集団」の出現である。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "総務省の「e-Micro」に不正アクセス、認証ソフトウェアの脆弱性を悪用",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57155.html",
+"date": "2026-12-24T08:05",
+"summary": "総務省は12月11日、ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスについて発表した。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "昭和女子大学がランサムウェア被害、公式HPやメールは復旧し教育活動を継続",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57154.html",
+"date": "2026-12-24T08:05",
+"summary": "学校法人昭和女子大学は12月11日、同学園での情報システム障害について発表した。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Aoba-BBTに不正アクセスで顧客・従業員情報流出、グループ英会話サービスにも侵入",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html",
+"date": "2026-12-24T08:05",
+"summary": "株式会社Aoba-BBTは12月14日、12月10日に公表した同社システムへの不正アクセスについて、第三報を発表した。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "カインズ、会員管理システムにも不正アクセス 38万件超が漏えいか",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57152.html",
+"date": "2026-12-24T08:05",
+"summary": "株式会社カインズは12月13日、12月10日に公表した同社への不正アクセスについて第二報を発表した。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "「暗号は炭鉱のカナリア」OpenAIアルトマン氏、AI暗号研究の進め方は米政府が決めるべきと表明",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57151.html",
+"date": "2026-12-24T08:00",
+"summary": "OpenAIのサム・アルトマンCEOは、AIによる暗号研究の進め方について、政府が決定権を持つとの認識を示しました。作業の順序や検証方法、情報に触れる者の範囲を政府が決めるのは正しいと述べています。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Microsoft社長「AIは人間の制御から逃れつつある」 米議会に包括的AI安全法の早期成立を要請",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57150.html",
+"date": "2026-12-24T08:00",
+"summary": "マイクロソフトのブラッド・スミス社長兼副会長が、「AI safety can’t wait」と題したブログ記事を公開し、AIは「人間の制御から逃れつつある」と指摘し、米議会に対し、2027年前半に超党派で包括的なAI安全法を成立させるよう求めました。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "WordPress用プラグインYoast SEO Freeに権限チェック欠如の脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57149.html",
+"date": "2026-12-24T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月22日、WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Movable Typeに複数の脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57148.html",
+"date": "2026-12-24T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月22日、Movable Typeにおける複数の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "PHPにコマンドインジェクションにつながるおそれのある脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57147.html",
+"date": "2026-12-24T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）は12月18日、PHPの脆弱性対策について発表した。影響を受けるシステムは以下の通り。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Node.js同梱のV8が実装するJSON.parse()にメモリ破損の脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57146.html",
+"date": "2026-12-24T08:00",
+"summary": "一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月18日、Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性について発表した。影響を受けるシステムは以下の通り。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Cisco Secure Firewall ASAおよびSecure FTDにヒープベースのバッファーオーバーフローの脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57145.html",
+"date": "2026-12-24T08:00",
+"summary": "一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月17日、Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性について発表した。影響を受けるシステムは以下の通り。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "piyolog",
+"title": "セキュリティ企業や関連組織が公表した2027年の脅威予測についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/24/074222",
+"date": "2026-12-24T07:42",
+"summary": "2026年10月以降、セキュリティ企業や保険会社、各国の公的機関が2027年を見通す脅威予測を相次いで公表しています。ここでは関連する情報をまとめます。 予測を公表した企業と機関 集計対象は企業35社、保険会社2社、保険分野の分析企業1社、団体1、公的機関4の計43者。期間と根拠は発信元ごとに異なり、自社の観測データを示すものもあれば担当者の見解にとどまるものもある。公的機関には2027年単年でない評価が含まれる *1 。このほかに参考",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "窓の杜",
+"title": "物理モデルを用いてリアルなピアノの音色を再現した無料の音源「FinalEncore」／離鍵時やペダル音、ハンマー・ダンパーの動きなども再現。単体版のほかVST3版も【レビュー】",
+"url": "https://forest.watch.impress.co.jp/docs/review/2163841.html",
+"date": "2026-12-24T07:28",
+"summary": "ピアノの音源といえば、打鍵の強さごとに細かくサンプリングを行い、ベロシティによって再生するサンプルを分ける方式が一般的だ。だが、この方式ではサンプルが大容量になり、音のカスタマイズにも限界がある。また、このような多くのサンプルを使った音源は高価になりがちだ。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "Security NEXT",
+"title": "複数システムが侵害、個人情報流出 - ユナイテッドアローズ",
+"url": "https://www.security-next.com/194600",
+"date": "2026-12-23T23:12",
+"summary": "アパレル事業を展開するユナイテッドアローズは、業務システムが外部より侵害され、顧客の個人情報が流出したことを明らかにした。",
+"fetched_at": "2026-12-24T09:19"
+},
 {
 "source": "Security NEXT",
 "title": "「ServiceNow AI Platform」にクリティカル脆弱性 - 修正前に悪用も",
@@ -8,6 +168,22 @@
 "date": "2026-12-23T22:10",
 "summary": "ServiceNowは、業務管理プラットフォーム「ServiceNow AI Platform」における複数の脆弱性に対処したことを明らかにした。一部脆弱性については、ゼロデイ攻撃が確認されている。",
 "fetched_at": "2026-12-24T00:47"
+},
+{
+"source": "Security NEXT",
+"title": "「NHK ONE」に不正アクセス - 第三者によるPW再設定も",
+"url": "https://www.security-next.com/194595",
+"date": "2026-12-23T19:51",
+"summary": "NHKは、インターネット配信サービス「NHK ONE」のアカウント管理システムが不正アクセスを受けたことを明らかにした。",
+"fetched_at": "2026-12-24T09:19"
+},
+{
+"source": "Security NEXT",
+"title": "学内システムに侵害の痕跡、個人情報が流出か - 新潟県立看護大",
+"url": "https://www.security-next.com/193765",
+"date": "2026-12-23T19:45",
+"summary": "新潟県立看護大学は、学内システムが不正アクセスを受け、学生や教職員などの個人情報が流出した可能性があることを明らかにした。",
+"fetched_at": "2026-12-24T09:19"
 },
 {
 "source": "窓の杜",
@@ -1400,14 +1576,6 @@
 "date": "2026-12-19T09:42",
 "summary": "",
 "fetched_at": "2026-12-19T23:07"
-},
-{
-"source": "窓の杜",
-"title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
-"url": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
-"date": "2026-12-19T06:45",
-"summary": "米Googleは12月18日（現地時間）、「Gemini Helium」を発表した。高い推論能力を維持しながら、処理速度とコスト効率を改善したモデルで、同日より開発者、企業、一般ユーザー向けにグローバルで展開が始まっている。",
-"fetched_at": "2026-12-19T08:41"
 }
 ]
 }
