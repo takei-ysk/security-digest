@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T00:42",
+"updated": "2026-12-26T08:58",
 "items": [
 {
 "source": "Security NEXT",
@@ -24,6 +24,14 @@
 "date": "2026-12-25T21:28",
 "summary": "",
 "fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "Security NEXT",
+"title": "顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス",
+"url": "https://www.security-next.com/194269",
+"date": "2026-12-25T20:43",
+"summary": "名鉄観光サービスは、顧客向けに提供しているウェブシステムが侵害され、個人情報が流出した可能性があることを明らかにした。",
+"fetched_at": "2026-12-26T08:58"
 },
 {
 "source": "Security NEXT",
@@ -1872,190 +1880,6 @@
 "date": "2026-12-21T09:10",
 "summary": "Amazon.co.jpのPFUのストアでは現在、ハイエンドキーボード「HHKB」シリーズのセールが行われています。",
 "fetched_at": "2026-12-22T02:53"
-},
-{
-"source": "Security NEXT",
-"title": "先週注目された記事（2026年12月13日〜2026年12月19日）",
-"url": "https://www.security-next.com/194472",
-"date": "2026-12-21T08:38",
-"summary": "2026年12月13日から2026年12月19日までの1週間にSecurity NEXTにおいて注目度が高かった上位10記事は以下のとおり。",
-"fetched_at": "2026-12-22T02:53"
-},
-{
-"source": "Security NEXT",
-"title": "プロキシサーバ「Apache Traffic Server」が複数脆弱性を修正",
-"url": "https://www.security-next.com/194474",
-"date": "2026-12-21T08:33",
-"summary": "プロキシサーバ「Apache Traffic Server」の開発チームは、アップデートをリリースし、複数の脆弱性に対応した。",
-"fetched_at": "2026-12-22T02:53"
-},
-{
-"source": "窓の杜",
-"title": "「Snipping Tool」に文字入れ機能が追加、共有もより手軽に／Experimental/Beta/Release Previewチャネルでテスト展開中",
-"url": "https://forest.watch.impress.co.jp/docs/news/2166361.html",
-"date": "2026-12-21T08:33",
-"summary": "米Microsoftは12月15日（現地時間）、Windows 11標準のデスクトップ撮影・録画アプリ「Snipping Tool」v11.2611.29.0を発表した。現在、「Windows Insider Program」のExperimental/Beta/Release Previewチャネルで展開されている。",
-"fetched_at": "2026-12-22T02:53"
-},
-{
-"source": "ScanNetSecurity",
-"title": "サポートセンターからのおしらせ：ScanNetSecurity温泉旅館タオル本日発送予定",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57115.html",
-"date": "2026-12-21T08:20",
-"summary": "11月30日にお知らせしたScanNetSecurity温泉旅館タオルですが、大変お待たせいたしました。お申込みいただいた方へ、本日12月21日に発送します。某セキュリティ企業の素敵な広報の方に先行して温泉旅館タオルをお渡ししたら「サウナーなんですが絞りきれる薄いタオルがなかなか無くて」というコメントをいただいたことを書きましたが、他にも「サウナ用」とコメントをいただいた方がいました。また「登山用」という方もいらっしゃいました。申込者の",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Okta ハリッシュ・ペリ氏が示す AI エージェント安全活用の 4 つの問い",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57114.html",
-"date": "2026-12-21T08:15",
-"summary": "ペリ氏が強調したのは、AI エージェントを安全に使いこなすことは Okta 1 社で解決できるものではなく、1 社の枠をはるかに超える課題だという点である。各ベンダーが独自のやり方を取れば、それらをどう連携させるかを顧客が自力で解き明かすことになる。その考えのもと、Okta はオープン標準を重視し、AWS、CrowdStrike、Zscaler、Databricks などのベンダーとともに「Blueprint Alliance」を立ち上",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "SASEの選定導入で陥りやすい「3つの失敗」とは？ セコムトラストシステムズが来春ウェビナー開催",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57113.html",
-"date": "2026-12-21T08:10",
-"summary": "同ウェビナーでは、SASE選定が難しい理由、選定・導入で陥りやすい3つの失敗、失敗しないSASE選定・比較のための評価軸を取り上げる。セキュリティ機能だけでなく、既存環境との適合性や移行方法、導入後の運用まで含めて解説する。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "月額利用料の10％減額を調整 ～ 不正アクセスによるSpeeCAN RAIDEN停止",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57112.html",
-"date": "2026-12-21T08:05",
-"summary": "株式会社アルカディアは11月30日、10月13日に公表した同社運営の「SpeeCAN RAIDEN」への不正アクセスについて、報告書を発表した。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "1Passwordの自動入力メニューから情報漏えいの恐れ メールアドレス保護には設定変更が必要",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57111.html",
-"date": "2026-12-21T08:05",
-"summary": "セキュリティ企業のTerra Securityは12月17日、1Passwordのブラウザ拡張機能の自動入力メニューから、ウェブページが氏名やメールアドレス、カード番号の一部を推測できる問題を公表しました。1Passwordはカード番号と氏名を修正しましたが、メールアドレスは利用者自身に…",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "大阪ガスのシステムに不正アクセス、一部のサービスを停止",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57110.html",
-"date": "2026-12-21T08:05",
-"summary": "大阪ガス株式会社は12月8日、12月4日に公表した同社システムへの不正アクセスについて、第2報を発表した。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "スカラコミュニケーションズ提供のアンケートフォームシステム「i-entry」に不正アクセス",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57109.html",
-"date": "2026-12-21T08:05",
-"summary": "株式会社スカラは12月8日、同社連結子会社の株式会社スカラコミュニケーションズが提供するアンケートフォームシステム「i-entry」への不正アクセスについて発表した。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ECサイト「PAL CLOSET」に不正アクセス、約960万件の会員情報が漏えい",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57108.html",
-"date": "2026-12-21T08:05",
-"summary": "株式会社パルは12月8日、12月2日に公表した同社が運営するECサイト「PAL CLOSET」への不正アクセスについて、第二報を発表した。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "チケット販売サービス「カンフェティ」に不正アクセス、全会員の情報流出の可能性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57107.html",
-"date": "2026-12-21T08:05",
-"summary": "ロングランプランニング株式会社は12月7日、11月27日に公表した同社が運営するチケット販売サービス「カンフェティ」のサーバへの不正アクセスについて、第三報を発表した。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "チャットプラス社へ不正アクセス、エレコムの顧客情報最大約11万件漏えいの可能性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57106.html",
-"date": "2026-12-21T08:05",
-"summary": "エレコム株式会社は12月7日、同社カスタマーサポートのWebサイトで利用しているチャットプラス株式会社への不正アクセスについて発表した。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Google、サイバー防御専用 AI「Gemini Titanium」発表 ～ 重要インフラや政府機関に限定提供",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57105.html",
-"date": "2026-12-21T08:00",
-"summary": "Googleがサイバー防御専用のAIモデル「Gemini Titanium」を発表しました。脆弱性の発見から修正、侵入テストまでを担い、提供先は審査を通過した重要インフラ事業者や政府機関などに限定します。料金は入力100万トークンあたり6ドルです。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Gmail「送信元」機能は設定変更なしで継続へ、POP取り込みとGmailifyは2027年1月で終了",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57104.html",
-"date": "2026-12-21T08:00",
-"summary": "Googleは、Gmailから独自ドメインなど他社のメールアドレスを差出人にして送信する機能について、2027年1月の終了を撤回しました。他社メールをPOPで取り込む機能とGmailifyは、予定どおり同月に終了します。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Meta、警察庁の情報もとにロマンス詐欺アカウント1万件超を削除 ～ タイ・ミャンマー拠点組織を大規模摘発",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57103.html",
-"date": "2026-12-21T08:00",
-"summary": "Metaは、タイで開かれた第5回「合同摘発週間」で、日本の警察庁が提供した情報をもとにロマンス詐欺関連のアカウントを1万件以上削除しました。活動全体ではミャンマー拠点の詐欺組織に関連する24万5000件以上のアカウントを削除し、通信の遮断や資産凍結、50人の逮捕にも…",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ドコモ「5G SA」3度の障害は「サイバー攻撃ではない」 原因は交換機バグ2件と誤判断",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57102.html",
-"date": "2026-12-21T08:00",
-"summary": "NTTドコモは、11月に3回発生した「5G SA」の通信障害について原因と再発防止策を公表しました。5G SA専用交換機の2つのソフトウェアバグと工事実施の判断誤りが重なったもので、影響は3回で延べ約495万人に及びました。バグの修正は11月26日までに完了しています。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "ヤマハ製無線LANアクセスポイントに複数の脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57101.html",
-"date": "2026-12-21T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月17日、ヤマハ製無線LANアクセスポイントにおける複数の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57100.html",
-"date": "2026-12-21T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月17日、CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "ScanNetSecurity",
-"title": "GroupSessionに複数の脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/21/57099.html",
-"date": "2026-12-21T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月17日、GroupSessionにおける複数の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "窓の杜",
-"title": "【アップデート情報】窓の杜収録ソフト 12月21日 ～「Google Chrome」「WizTree」「scrcpy」など",
-"url": "https://forest.watch.impress.co.jp/docs/update/library/2166230.html",
-"date": "2026-12-21T07:30",
-"summary": "AI翻訳サービスのWindows用クライアントアプリ",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "窓の杜",
-"title": "売上目標は決まったけど、どうすれば達成できる？ ExcelとCopilotで行動計画を立てる【残業を減らす！Officeテクニック】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/offitech/2166225.html",
-"date": "2026-12-21T06:55",
-"summary": "年末や年度末は、業務実績を振り返って来期の目標について考える機会が増えますよね。例えば、来期の売上目標が決まったとします。しかし、目標金額だけを知らされても、どの程度の規模の案件を何件獲得すればいいのか、イメージしにくいこともあるでしょう。",
-"fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "窓の杜",
-"title": "「OneNote」のデザインが刷新、既定フォントは「Aptos」に ～「Copilot」も強化／まずはInsider向けに展開",
-"url": "https://forest.watch.impress.co.jp/docs/news/2165609.html",
-"date": "2026-12-21T06:45",
-"summary": "米Microsoftは12月8日（現地時間）、「Microsoft OneNote」アプリのデザイン刷新と「Copilot」の新機能を発表した。Windows版とiPad版の「OneNote」が対象で、まずは「Microsoft 365 Insider」向けに展開される。",
-"fetched_at": "2026-12-21T08:32"
 }
 ]
 }
