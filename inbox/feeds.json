@@ -1,6 +1,246 @@
 {
-"updated": "2026-12-25T09:13",
+"updated": "2026-12-26T00:42",
 "items": [
+{
+"source": "Security NEXT",
+"title": "テイクアウトサイトの一時保管ファイルから情報流出か - ココス",
+"url": "https://www.security-next.com/194597",
+"date": "2026-12-25T23:40",
+"summary": "ファミリーレストランチェーンを展開するココスジャパンは、同社ウェブサイトにおいて顧客の個人情報が流出した可能性があることを明らかにした。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "Security NEXT",
+"title": "通販システムで個人情報が流出 - アニメイト",
+"url": "https://www.security-next.com/194060",
+"date": "2026-12-25T22:21",
+"summary": "アニメイトは、通信販売のシステムが侵害され、個人情報を含むファイルが流出したことを明らかにした。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "約608MBと軽量で自作GUI環境を搭載しUSB起動も可能なLinux OS「34OS」v2.2 ほか【ダイジェストニュース】",
+"url": "https://forest.watch.impress.co.jp/docs/digest/2168311.html",
+"date": "2026-12-25T21:28",
+"summary": "",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "Security NEXT",
+"title": "PCショップの顧客情報が流出した可能性 - サードウェーブ",
+"url": "https://www.security-next.com/194653",
+"date": "2026-12-25T20:23",
+"summary": "パソコン専門ショップ「ドスパラ」を運営するサードウェーブは、サイバー攻撃を受け、一部顧客情報が外部に流出した可能性があることを明らかにした。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "Security NEXT",
+"title": "生徒の個人情報含む私物USBメモリを紛失 - 周南市",
+"url": "https://www.security-next.com/194287",
+"date": "2026-12-25T18:35",
+"summary": "山口県周南市は、市内中学校において、生徒の個人情報などが保存されたUSBメモリが所在不明となっていることを明らかにした。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "Security NEXT",
+"title": "開示文書の墨塗り処理で不備、異なる手順で発生 - つくば市",
+"url": "https://www.security-next.com/194724",
+"date": "2026-12-25T18:33",
+"summary": "茨城県つくば市は、墨塗り処理に不備があるPDF文書を請求者へ開示したことを明らかにした。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応",
+"url": "https://forest.watch.impress.co.jp/docs/news/2168153.html",
+"date": "2026-12-25T18:11",
+"summary": "無償の日本語入力システム（IME）「Exner日本語入力」が12月23日（日本時間）、公式サイト「exner.jp」でリリースされた。64bit版のWindows 10/11、macOS 13以降（Apple Silicon）、「Ubuntu」や「Debian」などのLinux（IBus、64bit）に対応しており、ライセンスは「MIT」。変換モデルは「Hugging Face」で公開済みだが、本体のソースコードを公開する「GitHub",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "デジタル庁がマイナポータル電子申請への不正アクセスで約30万人の個人情報漏えいの可能性を発表",
+"url": "https://cybersecurity-jp.com/news/121630",
+"date": "2026-12-25T18:06",
+"summary": "デジタル庁は12月25日、マイナポータルの電子申請システムと法人設立等ワンストップサービスが不正アクセスを受け、約30万人の個人情報が流出した可能性があると発表した。12月22日の大臣会見ではサービス停止が明らかにされて […]",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "piyolog",
+"title": "復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/173726",
+"date": "2026-12-25T17:37",
+"summary": "2026年9月以降、不正アクセスを受けた組織が復旧や対策の後、あるいは対応の途中で改めて被害を公表する事例が相次いでいます。ここでは関連する情報をまとめます。 対策後や対応中にも被害を公表した組織 対象は2026年9月以降に公表された事案で、復旧や対策の後、または対応の途中で改めて不正アクセスが起きたか検知された事例から21組織を取り上げる。 *1 当事者が一連の事案と説明するものや不審なアクセスの検知にとどまるものも含むため、21組織",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "OpenAI、「ChatGPT」「Codex」のサウンド生成を改善、専用モデルで効果音やBGM、セリフまで／『雷鳴を2秒遅らせて』などの微調節も言葉で。「Go」以上の有料プランへ",
+"url": "https://forest.watch.impress.co.jp/docs/news/2168182.html",
+"date": "2026-12-25T17:26",
+"summary": "米OpenAIは12月23日（現地時間）、「ChatGPT」と「Codex」のサウンド生成機能を改善したと発表した。テキストで指示するだけで、ゲームや動画、アニメーションなどのプロジェクトに音を付けられる。「Go」以上の有料プランを対象に、Web版とデスクトップ版で全世界に順次展開される。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "Security NEXT",
+"title": "業務システムから取引先の個人情報が流出 - B.LEAGUE",
+"url": "https://www.security-next.com/194719",
+"date": "2026-12-25T17:24",
+"summary": "ジャパン・プロフェッショナル・バスケットボールリーグ（B.LEAGUE）は、業務システムが不正アクセスを受け、個人情報が流出したことを明らかにした。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "老舗のクイックメモアプリ「EvMEMO」がv2.00に ～約8年ぶりの更新でUnicode化、x64/ARM64対応／Markdownの入力補助に対応、検索機能を追加。ソースコードも公開",
+"url": "https://forest.watch.impress.co.jp/docs/news/2167909.html",
+"date": "2026-12-25T16:30",
+"summary": "ホットキーで呼び出せる常駐型のメモ帳「EvMEMO」が12月10日（日本時間）、v2.00へアップデートされた。2019年1月公開のv1.41以来、約8年ぶりのアップデートとなる。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "アイリスプラザが不正アクセスの調査結果を公表し漏えいの可能性が最大約875万人に拡大",
+"url": "https://cybersecurity-jp.com/news/121625",
+"date": "2026-12-25T16:06",
+"summary": "アイリスオーヤマグループのアイリスプラザは12月24日、通販サイト「アイリスプラザ」への不正アクセスについて、漏えいの可能性がある人数が最大約875万人になったと発表した。第2報の最大約770万人から約105万人増え、原 […]",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "ScanNetSecurity",
+"title": "サポートセンターからのおしらせ：有料会員なのに「記事閲覧にはサブスクリプションへの登録が必要です」と表示",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57173.html",
+"date": "2026-12-25T16:00",
+"summary": "今朝配信した、今日もどこかで情報漏えい 第55回「2026年11月の情報漏えい」情報漏えい見舞金 各社比較 を読もうとしたところ有料会員なのに「記事閲覧にはサブスクリプションへの登録が必要です」と表示される現象が発生し、会員の方に丁寧なお問い合わせをいただいたことで明らかになりました。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "piyolog",
+"title": "GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/25/154345",
+"date": "2026-12-25T15:43",
+"summary": "2026年10月8日、AIペネトレーションテストツール「ARTEX」の開発者は悪用を受けて非公開にすると表明しましたが、GitHub上にはその後も多数の複製と派生版が残っています。複製にはバックドア入りのDockerイメージを参照するものがあり、派生版では脆弱性の公表も続いています。ここでは関連する情報をまとめます。 閉鎖後も増えたフォーク piyolog.hatenadiary.jp 本家のリポジトリAutumn-27/ARTEXは1",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "ScanNetSecurity",
+"title": "マイナポータル電子申請システム等へ不正アクセス 約30万人分の個人情報漏えいの可能性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57172.html",
+"date": "2026-12-25T15:20",
+"summary": "総数は約30万人で、うち氏名、住所等が約30万人、マイナンバーが0.9万人、口座番号が1.1万人。口座番号は利用者本人が自治体等へ提出する申請書に記載したもので、預金額等の情報は流出していないとしている。メールアドレス、電話番号等については集計中で、数値は今後の調査により変動する可能性がある。同庁は、漏えいした可能性がある個人情報の対象者を特定した上で、順次通知を予定している。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "「Windows Server」で元日0時ちょうどのタスクが実行されないかも、マイクロソフトが注意喚起／回避策は“1分ずらし”",
+"url": "https://forest.watch.impress.co.jp/docs/news/2167905.html",
+"date": "2026-12-25T15:20",
+"summary": "Windows Server環境の「タスク スケジューラ」で0時ちょうど（00:00:00）に開始するよう設定したタスクが、1月1日に限って実行されない場合があるとのこと。日本マイクロソフト（株）のWindowsサポートチームは12月24日、年末年始を迎える前にタスクの開始時刻を確認するよう呼びかけている。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "【30周年特別企画】【結果発表】「私の推しツール&技術書レビュー大賞2026」受賞作決定！",
+"url": "https://forest.watch.impress.co.jp/docs/serial/30th/2168061.html",
+"date": "2026-12-25T14:25",
+"summary": "窓の杜創刊30周年と、技術書読み放題サービス「TechLib（テックリブ）」のサービス開始1周年を記念した合同企画「私の推しツール＆技術書レビュー大賞2026」に、たくさんのご応募をいただき誠にありがとうございました。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "SSDの残り寿命を見積もるツール「SsdReady」がオープンソースに、書き込み量で推定／外観を一新したv2.0が「GitHub」で提供中",
+"url": "https://forest.watch.impress.co.jp/docs/news/2161849.html",
+"date": "2026-12-25T13:05",
+"summary": "SSDの残り寿命を推定できるツール「SsdReady」がオープンソース化された。プロジェクトは「GitHub」でホストされており、ライセンスは「MIT」。12月2日（日本時間）には、新しいメジャーバージョンv2.0（ビルド391）がリリースされている。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "3D CADも「意図をもとにAIが図面を作る」時代に、機械設計の3D CAD「SOLIDWORKS」が描く設計の未来／",
+"url": "https://forest.watch.impress.co.jp/docs/news/2160251.html",
+"date": "2026-12-25T12:30",
+"summary": "機械設計などに向けた3D CADソフト「SOLIDWORKS」のイベント「3DEXPERIENCE WORLD JAPAN 2026」が、11月13日に開催された。主催はSOLIDWORKSの開発元である仏ダッソー・システムズ、共催はSOLIDWORKSユーザー会（SWJUG：SOLIDWORKS Japan User Group）だ。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "GeForce RTX 5060搭載でヘッドフォンホルダーやトレイが便利なミニタワーが最上位【マウスコンピューター売れ筋PCランキング［独立型GPU搭載モデル編 2026/12/25版］】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/moupcran/2166893.html",
+"date": "2026-12-25T12:09",
+"summary": "本記事では、マウスコンピューターの売れ筋PCを紹介しています。なお、順位、価格、構成は随時変動しており、最新情報はリンク先にてご確認ください。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "JVN",
+"title": "Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性",
+"url": "https://jvn.jp/jp/JVN42431444/",
+"date": "2026-12-25T12:00",
+"summary": "地方公共団体情報システム機構が提供するAndroidアプリ「JPKI利用者ソフト」には、入力リストによる制限が不十分な脆弱性が存在します。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "Security NEXT",
+"title": "Dellのシステム更新管理ツールに深刻な脆弱性 - 修正版を提供",
+"url": "https://www.security-next.com/194709",
+"date": "2026-12-25T11:21",
+"summary": "Dellが提供するシステム更新管理ツール「Dell System Update」に複数の深刻な脆弱性が明らかとなった。修正版が提供されている。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "Security NEXT",
+"title": "競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも",
+"url": "https://www.security-next.com/194711",
+"date": "2026-12-25T10:50",
+"summary": "競輪の基幹システムである車両情報システムの一部サーバがサイバー攻撃を受けたことがわかった。競輪の開催や決済処理に影響が生じているほか、個人情報が流出した可能性もある。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "システム監視ツール「Wise System Monitor」がv2.0.1にメジャーバージョンアップ ～約6年7カ月ぶりの更新／GUIを全面刷新、ダークテーマに対応",
+"url": "https://forest.watch.impress.co.jp/docs/news/2167903.html",
+"date": "2026-12-25T10:45",
+"summary": "システムモニターソフト「Wise System Monitor」が12月23日、v2.0.1へとアップデートされた。2020年5月公開のv1.53以来、約6年7カ月ぶりのアップデートとなる。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "Amazonで「Kindle本 年末年始セール」！ Blender、生成AI、After EffectsなどCG・動画本が安い／Blender入門書の定番「ミニチュア作りで楽しくはじめる 10日でBlender入門」が50％OFFの1,320円【Book Watch/セール情報】",
+"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2167921.html",
+"date": "2026-12-25T10:16",
+"summary": "",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "『らーめん再遊記』『ありす、宇宙までも』『葬送のフリーレン』など50％還元！Amazonマンガ毎週末セール／『薬屋のひとりごと』『レジスタ！』『BLUE GIANT MOMENTUM』など、小学館マンガが実質半額【Book Watch/セール情報】",
+"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2167918.html",
+"date": "2026-12-25T10:11",
+"summary": "",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "Amazonの電子書籍読み放題「Kindle＋」が3か月99円、1月4日（月）まで「年末年始セール」実施中／元Kindle Unlitmited、3か月分が99円で2,841円おトクに【Book Watch/セール情報】",
+"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2167916.html",
+"date": "2026-12-25T10:08",
+"summary": "",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "窓の杜",
+"title": "iPhone史上最薄5.6mmの「iPhone Air」が最大23％OFF、Amazonでセール中【本日みつけたお買い得情報】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167915.html",
+"date": "2026-12-25T10:07",
+"summary": "Amazon.co.jpのAppleのストアでは現在、同社のSIMフリースマートフォン「iPhone Air」のセールが行われています。",
+"fetched_at": "2026-12-26T00:42"
+},
+{
+"source": "JVN",
+"title": "Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性",
+"url": "https://jvn.jp/vu/JVNVU92356658/",
+"date": "2026-12-25T10:00",
+"summary": "フェンリル株式会社が提供するSleipnir Mobile for iPhone / iPadには、ユーザーインターフェースにおいて偽のアドレスバーなどを表示される脆弱性が存在します。",
+"fetched_at": "2026-12-26T00:42"
+},
 {
 "source": "サイバーセキュリティ.com",
 "title": "東北電気保安協会で不正アクセス、顧客情報最大600万件が漏えいした可能性",
@@ -1816,14 +2056,6 @@
 "date": "2026-12-21T06:45",
 "summary": "米Microsoftは12月8日（現地時間）、「Microsoft OneNote」アプリのデザイン刷新と「Copilot」の新機能を発表した。Windows版とiPad版の「OneNote」が対象で、まずは「Microsoft 365 Insider」向けに展開される。",
 "fetched_at": "2026-12-21T08:32"
-},
-{
-"source": "窓の杜",
-"title": "Google、ローカルAI向け推論ランタイムを強化、NPUによる大幅な省電力化、GPUによる1.6倍の高速化など／「Gemma 4」で利用可能、NVIDIAのGPU、Apple/Intelの内蔵NPUに対応",
-"url": "https://forest.watch.impress.co.jp/docs/news/2166280.html",
-"date": "2026-12-20T09:30",
-"summary": "米Googleは12月17日（現地時間）、オンデバイス推論ランタイム「LiteRT」に新しいバックエンドを追加したと発表した。同社のオープンモデル「Gemma 4」で、以下のメリットが得られるという。",
-"fetched_at": "2026-12-20T23:31"
 }
 ]
 }
