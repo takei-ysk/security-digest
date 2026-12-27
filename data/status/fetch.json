@@ -1,7 +1,7 @@
 {
- "at": "2026-12-28T00:19",
- "new_items": 1,
- "inbox": 163,
+ "at": "2026-12-28T08:50",
+ "new_items": 17,
+ "inbox": 159,
  "sources": [
   {
    "name": "サイバーセキュリティ.com",
@@ -11,12 +11,12 @@
   {
    "name": "Security NEXT",
    "ok": true,
-   "count": 20
+   "count": 19
   },
   {
    "name": "ScanNetSecurity",
    "ok": true,
-   "count": 45
+   "count": 38
   },
   {
    "name": "IPA",
@@ -31,12 +31,12 @@
   {
    "name": "窓の杜",
    "ok": true,
-   "count": 47
+   "count": 49
   },
   {
    "name": "piyolog",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "name": "JVN",
