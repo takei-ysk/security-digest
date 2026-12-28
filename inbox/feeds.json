@@ -1,6 +1,166 @@
 {
-"updated": "2026-12-28T08:50",
+"updated": "2026-12-29T03:59",
 "items": [
+{
+"source": "Security NEXT",
+"title": "イオンのネットスーパーにサイバー攻撃 - サービスを一時停止",
+"url": "https://www.security-next.com/194806",
+"date": "2026-12-28T21:36",
+"summary": "イオンリテールのeコマースサイト「おうちでイオン イオンネットスーパー」がサイバー攻撃を受けたことがわかった。サービスを一時停止している。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "Security NEXT",
+"title": "不動産査定システムから顧客情報などが流出 - 三井不動産リアルティ",
+"url": "https://www.security-next.com/194344",
+"date": "2026-12-28T21:20",
+"summary": "三井不動産リアルティは、不動産査定システムが侵害され、不動産の査定を依頼した顧客の個人情報などが流出したことを明らかにした。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "Security NEXT",
+"title": "包装資材通販サイトで個人情報流出か - サイトの一部機能を悪用",
+"url": "https://www.security-next.com/194466",
+"date": "2026-12-28T19:40",
+"summary": "包装資材の通信販売サイト「箱マイスター」において、顧客の個人情報が流出した可能性があることがわかった。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "Security NEXT",
+"title": "「.NET」向けDBドライバ「MySqlConnector」に複数の脆弱性",
+"url": "https://www.security-next.com/194793",
+"date": "2026-12-28T18:32",
+"summary": "「C#」からデータベースへ接続するためのドライバ「MySqlConnector」に複数の脆弱性が明らかとなった。一定の条件下で認証を中継され、利用者になりすましてデータベースに接続されるおそれがある。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "窓の杜",
+"title": "BluetoothやUSBレシーバー接続機器の電池残量をタスクトレイから一覧「BatteryHub」v1.2.0 ほか【ダイジェストニュース】",
+"url": "https://forest.watch.impress.co.jp/docs/digest/2168653.html",
+"date": "2026-12-28T18:04",
+"summary": "",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "Security NEXT",
+"title": "コンタクトレンズ関連の複数システムで侵害 - メニコン",
+"url": "https://www.security-next.com/194463",
+"date": "2026-12-28T17:27",
+"summary": "コンタクトレンズメーカーのメニコンは、複数の同社サービスがサイバー攻撃を受けたことを明らかにした。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "窓の杜",
+"title": "IMEの状態を確認するのに画面右下を見る必要なし！ 地味に便利な「IMEステータス」／マウスポインターの近くにIMEの状態を示すインジケーターを表示【レビュー】",
+"url": "https://forest.watch.impress.co.jp/docs/review/2167852.html",
+"date": "2026-12-28T16:43",
+"summary": "日本語を入力するつもりが、アルファベットが並んでしまった……。パソコン作業では、ままあることだ。タスクバーに表示される『あ』や『A』を見ればIMEの状態はわかるのだが、4Kの大型ディスプレイを使っていると、いちいち画面右下に視線を移すのも負担になる。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "Security NEXT",
+"title": "「Vim」に脆弱性 - 細工ファイルを開くとコマンド実行されるおそれ",
+"url": "https://www.security-next.com/194785",
+"date": "2026-12-28T16:18",
+"summary": "テキストエディタ「Vim」に、細工されたファイルを開くことで任意のOSコマンドを実行されるおそれがある脆弱性が明らかとなった。開発チームは修正版を公開している。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "窓の杜",
+"title": "Office文書を上書き保存する前の状態に戻す方法が今年のトップ！ Office連載人気記事【残業を減らす！Officeテクニック】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/offitech/2168586.html",
+"date": "2026-12-28T15:35",
+"summary": "2026年もあと僅か、今年も窓の杜では連載で「Microsoft Office」に関するさまざまなテクニックを掲載してきました。今回はそんなOffice関連連載の2025年12月から2026年11月までで人気だった記事のランキングをお伝えしたいと思います。基本からいざというときに役立つ技術まで、いずれも覚えておいて損のないテクニックばかりですので、ぜひこの機会に一読いただければ幸いです。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "piyolog",
+"title": "「ARTEX」による攻撃を受けた米Orlando Healthのシステム停止についてまとめてみた",
+"url": "https://piyolog.hatenadiary.jp/entry/2026/12/28/145622",
+"date": "2026-12-28T14:56",
+"summary": "2026年12月21日、米フロリダ州の医療機関Orlando Healthはサイバー事象(cyber event)でシステムに影響が出ていると公表し、12月24日にはAIエージェント型のペネトレーションテストツール「ARTEX」による攻撃と説明しました。ここでは関連する情報をまとめます。 一部システムを自ら停止 Orlando Healthは12月20日夜、一部の技術システムを自らオフラインにした。サイバー攻撃を受け、患者、職員と組織を",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "窓の杜",
+"title": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
+"date": "2026-12-28T14:52",
+"summary": "こんにちは、しらいはかせです。今日はちょっとマニアックな「Claude」の話です。企業のAI・DX開発を支援していると、連絡に使うツールは「Microsoft Teams」「Slack」「Google Chat」と会社ごとに違い、業務システムとのコピペも加わって、腕が何本あっても足りません。そこで筆者は、それぞれの環境に“秘書役AI”の「Claude Code」を置いています。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "窓の杜",
+"title": "外付けUSBドライブの「安全な取り外し」でエラー、でもそのまま抜いて問題なし【再掲】【今すぐ読みたい！人気記事】",
+"url": "https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167582.html",
+"date": "2026-12-28T14:05",
+"summary": "日本マイクロソフトのWindowsサポートチームが解説",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "窓の杜",
+"title": "「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も",
+"url": "https://forest.watch.impress.co.jp/docs/news/2168356.html",
+"date": "2026-12-28T13:10",
+"summary": "スクリプト言語「Ruby」の最新版「Ruby 4.1.0」が、12月25日に正式公開された。「Ruby」は毎年クリスマスに新しいバージョンをリリースするのが恒例で、昨年の「Ruby 4.0」からちょうど1年ぶりのアップデートとなる。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "JVN",
+"title": "GROWIにおける権限チェックの欠如の脆弱性",
+"url": "https://jvn.jp/vu/JVNVU91629745/",
+"date": "2026-12-28T12:15",
+"summary": "株式会社GROWIが提供するGROWIには、権限チェックの欠如の脆弱性が存在します。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "Security NEXT",
+"title": "委託先が測量や登記関連の書類を紛失 - 福岡県",
+"url": "https://www.security-next.com/194727",
+"date": "2026-12-28T11:47",
+"summary": "福岡県は、農林業総合試験場豊前分場が敷地の測量や登記を委託している福岡県公共嘱託登記土地家屋調査士協会において、個人情報を含む書類が所在不明となっていることを明らかにした。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "Security NEXT",
+"title": "先週注目された記事（2026年12月20日〜2026年12月26日）",
+"url": "https://www.security-next.com/194782",
+"date": "2026-12-28T11:45",
+"summary": "2026年12月20日から2026年12月26日までの1週間にSecurity NEXTにおいて注目度が高かった上位10記事は以下のとおり。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "窓の杜",
+"title": "iOSの脆弱性更新に注目が集まる、標的型攻撃に悪用か ～窓の杜アクセスランキング［2026/12/21～2026/12/27]【記事アクセスランキング】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/accessranking/2168439.html",
+"date": "2026-12-28T11:45",
+"summary": "前週に閲覧数の多かった記事を、上位10位までレポートします。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "JVN",
+"title": "Tera Termおよび同梱のプラグインにおける複数の脆弱性",
+"url": "https://jvn.jp/jp/JVN95360045/",
+"date": "2026-12-28T11:45",
+"summary": "TeraTerm Projectが提供するTera Termおよび同梱のTTSSH2プラグイン、TTProxyプラグインには、複数の脆弱性が存在します。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "Security NEXT",
+"title": "クレカ情報流出時の対応ガイド - 初動の証拠保全を重視",
+"url": "https://www.security-next.com/194777",
+"date": "2026-12-28T11:41",
+"summary": "日本クレジット協会は、クレジットカード情報が流出した場合や、その疑いが生じた場合における加盟店向けの対応ガイドを公開した。原因究明に向けた証拠保全の重要性を強調するとともに、想定される最大のリスクを考慮した顧客への通知を求めている。",
+"fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "窓の杜",
+"title": "GoogleがGeminiの活用法を紹介する電子書籍を無償公開 ～全国の大学生と合同で作成【再掲】【今すぐ読みたい！人気記事】",
+"url": "https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167585.html",
+"date": "2026-12-28T09:03",
+"summary": "社会人も業務などで役に立つ45の活用例を収録した『Gemini 活用事例集』",
+"fetched_at": "2026-12-29T03:59"
+},
 {
 "source": "ScanNetSecurity",
 "title": "テネシー大学農業研究所「最高情報セキュリティ猫（Chief Infurmation Security Kitty）」、CISOと連名で年末年始の詐欺への注意喚起",
@@ -976,302 +1136,6 @@
 "date": "2026-12-24T07:28",
 "summary": "ピアノの音源といえば、打鍵の強さごとに細かくサンプリングを行い、ベロシティによって再生するサンプルを分ける方式が一般的だ。だが、この方式ではサンプルが大容量になり、音のカスタマイズにも限界がある。また、このような多くのサンプルを使った音源は高価になりがちだ。",
 "fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "Security NEXT",
-"title": "複数システムが侵害、個人情報流出 - ユナイテッドアローズ",
-"url": "https://www.security-next.com/194600",
-"date": "2026-12-23T23:12",
-"summary": "アパレル事業を展開するユナイテッドアローズは、業務システムが外部より侵害され、顧客の個人情報が流出したことを明らかにした。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "Security NEXT",
-"title": "「ServiceNow AI Platform」にクリティカル脆弱性 - 修正前に悪用も",
-"url": "https://www.security-next.com/194593",
-"date": "2026-12-23T22:10",
-"summary": "ServiceNowは、業務管理プラットフォーム「ServiceNow AI Platform」における複数の脆弱性に対処したことを明らかにした。一部脆弱性については、ゼロデイ攻撃が確認されている。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "Security NEXT",
-"title": "「NHK ONE」に不正アクセス - 第三者によるPW再設定も",
-"url": "https://www.security-next.com/194595",
-"date": "2026-12-23T19:51",
-"summary": "NHKは、インターネット配信サービス「NHK ONE」のアカウント管理システムが不正アクセスを受けたことを明らかにした。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "Security NEXT",
-"title": "学内システムに侵害の痕跡、個人情報が流出か - 新潟県立看護大",
-"url": "https://www.security-next.com/193765",
-"date": "2026-12-23T19:45",
-"summary": "新潟県立看護大学は、学内システムが不正アクセスを受け、学生や教職員などの個人情報が流出した可能性があることを明らかにした。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "窓の杜",
-"title": "ゴミファイルやレジストリなどを削除できるアンインストーラー「Purge」v1.6.0 ほか【ダイジェストニュース】",
-"url": "https://forest.watch.impress.co.jp/docs/digest/2167460.html",
-"date": "2026-12-23T18:43",
-"summary": "",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "窓の杜",
-"title": "「Microsoft Edge」のタブが眠るまでの時間、2時間から15分への短縮でメモリを節約／「Edge 152」以降でこっそり適用済み",
-"url": "https://forest.watch.impress.co.jp/docs/news/2167444.html",
-"date": "2026-12-23T18:15",
-"summary": "最近の「Microsoft Edge」では、バックグラウンドのタブがスリープするまでの時間が既定で2時間から15分に短縮されているとのこと。米Microsoftが12月16日（現地時間、以下同）、公式ブログ「Microsoft Edge Blog」でこの変更について解説している。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "窓の杜",
-"title": "「winapp」v0.9.0が公開、「Reactor」アプリも「WinUI DevTools」で調査可能に／モダンなWindowsアプリの開発を支援するMicrosoft公式コマンドラインツール",
-"url": "https://forest.watch.impress.co.jp/docs/news/2167330.html",
-"date": "2026-12-23T17:24",
-"summary": "米Microsoftは12月22日（現地時間）、「Windows App Development CLI」（winapp）v0.9.0を発表した。「Reactor」アプリの開発支援を強化するなど、さまざまな改善が施されている。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "東京商工リサーチの企業情報検索サービスに不正アクセス、最大約434万社の情報が閲覧された可能性",
-"url": "https://cybersecurity-jp.com/news/121457",
-"date": "2026-12-23T16:46",
-"summary": "東京商工リサーチは12月21日、同社の企業情報検索サービスに第三者による不正アクセスがあり、最大約434万社の企業情報が閲覧された可能性があると発表した。不正アクセスは12月10日から13日にかけて、サービスの一部機能に […]",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "日本専門医機構の委託先がサイバー攻撃を受け医師の個人情報が漏えい",
-"url": "https://cybersecurity-jp.com/news/121458",
-"date": "2026-12-23T16:43",
-"summary": "日本専門医機構は12月22日、システム委託先がサイバー攻撃を受け、機構が保有する医師の個人情報の一部が外部に漏えいしたと発表した。漏えいした可能性のある情報にはパスワードが含まれる。件数や委託先名は公表されていない。 概 […]",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "窓の杜",
-"title": "「PowerToys 0.103」が公開 ～起動などの処理を軽量化、多くの新機能も／「.NET 11」への移行、「WinUI 3」への置き換えも進む",
-"url": "https://forest.watch.impress.co.jp/docs/news/2167315.html",
-"date": "2026-12-23T16:26",
-"summary": "米Microsoftは12月22日（米国時間）、「Microsoft PowerToys」v0.103.3551.0をリリースした。「PowerToys 0.103」はパフォーマンスと信頼性の向上に重点を置いたアップデートで、276件のプルリクエストが取り込まれた。「コマンド パレット」（Command Palette）や「Advanced Paste」、「Workspaces」などには新機能も含まれている。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "窓の杜",
-"title": "Windows向けは商用も無料の国産ハイエンドゲームエンジン「OROCHI5」v5.3.0がリリース／マテリアルエディター、GPU駆動レンダリング、ビジュアルプログラミングなどが可能",
-"url": "https://forest.watch.impress.co.jp/docs/news/2167280.html",
-"date": "2026-12-23T15:15",
-"summary": "（株）AHIRUは12月15日、ハイエンドゲーム開発向け国産ゲームエンジン「OROCHI」の最新バージョンv5.3.0をリリースした。無料会員登録を行うことで最新版のダウンロードやフォーラムへの投稿が可能となっている。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "窓の杜",
-"title": "「Excel」で業務フロー図を作成できる無償ツール「ADDT」がv7.0に ～BPMN版を追加／フロー図の自動生成を強化、「Office 2024」「Microsoft 365」アプリに対応",
-"url": "https://forest.watch.impress.co.jp/docs/news/2166753.html",
-"date": "2026-12-23T14:26",
-"summary": "（株）オージス総研は12月15日、業務フロー図作成ツール「ADDT」（Activity Diagram Drawing Tool）の最新版v7.0を公開した。新たにBPMN版が追加されたほか、ユーザーインターフェイスの改善やフロー図の自動生成機能の強化などが図られている。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "Security NEXT",
-"title": "日立製ストレージ複製管理ソフトに複数のクリティカル脆弱性",
-"url": "https://www.security-next.com/194619",
-"date": "2026-12-23T14:16",
-"summary": "日立製作所が提供するストレージのレプリケーション管理ソフトウェア「Hitachi Replication Manager」に複数の深刻な脆弱性が明らかとなった。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "JVN",
-"title": "GROWIにおける情報漏えいの脆弱性",
-"url": "https://jvn.jp/jp/JVN29322985/",
-"date": "2026-12-23T14:00",
-"summary": "株式会社GROWIが提供するGROWIには、情報漏えいの脆弱性が存在します。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "窓の杜",
-"title": "「LibreOffice 26.8.4」が公開、PDF出力でファイルサイズが約2倍になる不具合などを修正／印刷・PDF出力を中心に37件のバグを解消、すべてのユーザーに更新を推奨",
-"url": "https://forest.watch.impress.co.jp/docs/news/2167130.html",
-"date": "2026-12-23T13:15",
-"summary": "独The Document Foundationは12月22日（現地時間）、オープンソースのオフィスソフト「LibreOffice 26.8.4」を公開した。「LibreOffice 26.8」系統の4回目のマイナーリリースで、前バージョン「LibreOffice 26.8.3」から37件のバグが修正されている。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "JR東日本のJRE MALLに不正アクセス 会員最大15万268人の情報が漏えい",
-"url": "https://cybersecurity-jp.com/news/121367",
-"date": "2026-12-23T13:14",
-"summary": "JR東日本は12月21日、ECサイト「JRE MALL」が不正アクセスを受け、最大15万268人分の会員情報と最大23万4035件の注文情報が漏えいしたと発表した。不正アクセスはJRE IDのサーバにも及び、共通IDの基 […]",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "NHK ONEのアカウント管理システムに不正アクセスがあり1,871件の個人情報が漏えい",
-"url": "https://cybersecurity-jp.com/news/121412",
-"date": "2026-12-23T13:13",
-"summary": "NHKは12月22日、統合サービス「NHK ONE」のアカウントを管理するシステムが不正アクセスを受けたと発表した。NHK NEWS WEBは「1800件余り」と報じたが、NHKの発表では、パスワードが不正に再設定された […]",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "東京科学大学が不正アクセスで約16万人分の個人情報漏えいのおそれを公表",
-"url": "https://cybersecurity-jp.com/news/121411",
-"date": "2026-12-23T13:13",
-"summary": "東京科学大学は12月18日、情報基盤への第三者による不正アクセスについて第二報を公表し、約16万人分の個人情報が漏えいしたおそれがあると発表した。9月7日の第一報では対象者数が調査中だったが、今回は規模と内訳が初めて示さ […]",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "デジタル庁のマイナポータル関連システムで不正アクセス、電子申請など停止",
-"url": "https://cybersecurity-jp.com/news/121414",
-"date": "2026-12-23T13:13",
-"summary": "デジタル庁は12月22日の記者会見で、同庁が運用するマイナポータルに関連するシステムへの不正アクセスを検知したと発表した。検知から公表までに3日がたち、公表時点でも停止が続いている。情報漏えいの有無と復旧時期は調査中とさ […]",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "スターバックス コーヒー ジャパンの会員サービスに不正アクセス 延べ約93万件読み取り",
-"url": "https://cybersecurity-jp.com/news/121410",
-"date": "2026-12-23T13:13",
-"summary": "スターバックス コーヒー ジャパンは12月22日、会員向けWebサービス「Discover Your Favorite」（DYF）に第三者による不正アクセスがあり、顧客に関する情報が閲覧・取得された可能性があると発表した […]",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "八十二長野銀行が委託先システムへの不正アクセスで約4万5,000件の手続き情報漏えいのおそれ",
-"url": "https://cybersecurity-jp.com/news/121368",
-"date": "2026-12-23T13:05",
-"summary": "八十二長野銀行は12月21日、業務委託先のシステムが不正アクセスを受け、約4万5,000件の手続きに関するお客さま情報が閲覧された可能性があると発表した。対象は口座開設や住所変更などをホームページ上で受け付けるシステムで […]",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "Movable Typeに緊急の脆弱性4件 1件は攻撃を観測済み 12月1日の修正版も対象",
-"url": "https://cybersecurity-jp.com/news/121366",
-"date": "2026-12-23T13:04",
-"summary": "シックス・アパートは12月22日、CMSのMovable Typeに複数の脆弱性があると発表した。JVNは深刻度を緊急と評価しており、うちCVE-2026-144980については同社がすでに攻撃を観測している。 概要 脆 […]",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "JVN",
-"title": "キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
-"url": "https://jvn.jp/vu/JVNVU92853521/",
-"date": "2026-12-23T13:00",
-"summary": "株式会社キーエンスが提供するSafety Device Configuratorには、XML外部エンティティ参照（XXE）の不適切な制限の脆弱性が存在します。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "Security NEXT",
-"title": "NVIDIAのAI推論処理用フレームワークに深刻な脆弱性",
-"url": "https://www.security-next.com/194613",
-"date": "2026-12-23T12:54",
-"summary": "AIの推論処理に用いられる分散型フレームワーク「NVIDIA Dynamo」に複数の深刻な脆弱性が明らかになった。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "Security NEXT",
-"title": "「macOS」にアップデート、脆弱性へ対応 - 「Safari」にも更新版",
-"url": "https://www.security-next.com/194605",
-"date": "2026-12-23T12:32",
-"summary": "Appleは、「macOS」およびウェブブラウザ「Safari」向けにセキュリティアップデートを公開した。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "窓の杜",
-"title": "【私の推しツール】【私の推しツール】ZIPを1つ開くのに、解凍ソフトはいる？",
-"url": "https://forest.watch.impress.co.jp/docs/serial/30threctool/2164518.html",
-"date": "2026-12-23T12:20",
-"summary": "窓の杜創刊30周年と、技術書読み放題サービス「TechLib（テックリブ）」のサービス開始1周年を記念した合同企画「私の推しツール＆技術書レビュー大賞2026」へのご応募、まことにありがとうございました。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "JVN",
-"title": "EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性",
-"url": "https://jvn.jp/jp/JVN03446866/",
-"date": "2026-12-23T12:00",
-"summary": "株式会社イーシーキューブが提供するEC-CUBE 3系には、代替パスまたはチャネルを使用した認証回避の脆弱性が存在します。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "JVN",
-"title": "WordPress用プラグインNinja Formsにおける複数の脆弱性",
-"url": "https://jvn.jp/jp/JVN15964389/",
-"date": "2026-12-23T12:00",
-"summary": "Saturday Driveが提供するWordPress用プラグインNinja Formsには、複数の脆弱性が存在します。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "窓の杜",
-"title": "「LM Studio Bionic」にiOSアプリ ～自分のローカルエージェントをiPhone/iPadから指揮／単体でも「Apple Intelligence」が使えるAIチャットアプリとして利用可能",
-"url": "https://forest.watch.impress.co.jp/docs/news/2167136.html",
-"date": "2026-12-23T10:50",
-"summary": "米Element Labsは12月22日（現地時間）、AIエージェントアプリ「LM Studio Bionic」のiOSアプリを発表した。iPhone/iPad（OS 18.5以降）に対応しており、「App Store」から無償でダウンロードできる（アプリ内課金あり）。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "piyolog",
-"title": "年末年始の不正アクセス防止を理由とするサービス計画停止についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620",
-"date": "2026-12-23T10:36",
-"summary": "2026年11月以降、不正アクセスの防止などを理由に年末年始のサービスを停止する告知が国内の企業や大学、自治体などから相次いでいます。ここでは関連する情報をまとめます。 10月の注意喚起で不要な公開機能の停止を提示 10月7日から9日にかけて、個人情報保護委員会、JPCERT/CC、国家サイバー統括室、IPAは国内組織で相次ぐ不正アクセスを受けた注意喚起などを公表(出典: 5, 6, 7, 8)。 piyolog.hatenadiary",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "piyolog",
-"title": "警視庁の運転免許学科試験の予約で取り入れられたボット対策についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/23/101404",
-"date": "2026-12-23T10:14",
-"summary": "2026年12月21日、警視庁は運転免許学科試験の予約サイトに設定した予約枠が全て埋まる状態になっていると公表しました。学科試験の予約では7月ごろから無断キャンセルが相次ぎ、警視庁は10月以降、電話予約、本人確認の厳格化、CAPTCHAによる認証などの対策を順に取り入れていました。ここでは関連する情報をまとめます。 無断キャンセル急増 学科試験は2024年2月から原則オンラインの完全予約制となっていた(出典: 7, 10)。無断キャンセ",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "窓の杜",
-"title": "エレコムの大玉トラックボール「HUGE」が4,490円から！Amazonでセール中【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167154.html",
-"date": "2026-12-23T10:08",
-"summary": "Amazon.co.jpのエレコムのストアでは現在、同社の周辺機器のセールが行われています。その一環として、トラックボール各種がお買い得となっています。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "窓の杜",
-"title": "年末年始は大迫力で動画を楽しもう！Ankerのプロジェクター「Nebula」がAmazonでセール中【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167149.html",
-"date": "2026-12-23T09:54",
-"summary": "Amazon.co.jpのAnker「Nebula」のストアでは現在、12月31日（木）までの期間限定で同社のプロジェクターのセールが行われています。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "窓の杜",
-"title": "国産ファイル暗号化ソフト「アタッシェケース5」が正式版に ～耐量子暗号、脱PPAPなどの新要素／「.NET 10」ベースでWindows/macOSの両方に対応",
-"url": "https://forest.watch.impress.co.jp/docs/news/2166775.html",
-"date": "2026-12-23T09:44",
-"summary": "HiBARA Softwareは12月14日（日本時間）、ファイル暗号化ソフト「アタッシェケース5」を正式リリースした。4月からベータ版が公開されてきたシリーズで、現在、v5.5.4が公式サイトから入手可能。Windows 10/11とmacOSに対応しており、Windows版は窓の杜ライブラリからもダウンロードできる。",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "Security NEXT",
-"title": "「ServiceNow」や「iOS」の脆弱性悪用に注意喚起 - 米当局",
-"url": "https://www.security-next.com/194588",
-"date": "2026-12-23T09:18",
-"summary": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、現地時間2026年12月22日、悪用が確認されている2件の脆弱性について注意喚起を行った。",
-"fetched_at": "2026-12-23T09:28"
-},
-{
-"source": "JPCERT/CC",
-"title": "Weekly Report: Google Chromeに複数の脆弱性",
-"url": "https://www.jpcert.or.jp/wr/2026/wr261223.html",
-"date": "2026-12-23T09:10",
-"summary": "Google Chromeに複数の脆弱性",
-"fetched_at": "2026-12-24T00:47"
-},
-{
-"source": "JVN",
-"title": "OpenSSLの脆弱性に関するアップデート（2026年12月22日）",
-"url": "https://jvn.jp/vu/JVNVU99579794/",
-"date": "2026-12-23T09:00",
-"summary": "OpenSSL ProjectからOpenSSL Security Advisory [22nd December 2026]が公開されました。",
-"fetched_at": "2026-12-23T09:28"
 }
 ]
 }
