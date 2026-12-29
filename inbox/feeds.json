@@ -1,6 +1,158 @@
 {
-"updated": "2026-12-29T03:59",
+"updated": "2026-12-29T11:57",
 "items": [
+{
+"source": "窓の杜",
+"title": "動画編集向けのロジクール製左手デバイスが40％OFF！Amazonでセール中【本日みつけたお買い得情報】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2168694.html",
+"date": "2026-12-29T10:33",
+"summary": "Amazon.co.jpのロジクールのストアでは、クリエイティブ用途の生産性を向上させる左手デバイスのセールが行われています。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "窓の杜",
+"title": "最安29,800円！Windows/MacノートよりサイフにやさしいChromebookがAmazonでセール中【本日みつけたお買い得情報】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2168692.html",
+"date": "2026-12-29T10:30",
+"summary": "Amazon.co.jpのChromebookのストアでは現在、Lenovo、ASUS製のChromebookのセールが行われています。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "Trellix HXの管理コンソールに脆弱性 CVSS10.0含む3件が修正前に悪用",
+"url": "https://cybersecurity-jp.com/news/121682",
+"date": "2026-12-29T10:05",
+"summary": "Trellixは、EDR製品Trellix HXの管理コンソールに関する脆弱性について、12月5日に悪用を確認したと公表した。最大でCVSS 10.0の認証なしコマンド実行を含む3件で、修正の提供前に攻撃が起きた。 概要 […]",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "デジタル庁がGSSのファイル共有で個人情報約6.1万件の漏えい可能性を続報で公表",
+"url": "https://cybersecurity-jp.com/news/121744",
+"date": "2026-12-29T09:40",
+"summary": "デジタル庁は12月28日、政府共通の業務基盤であるガバメントソリューションサービス、略称GSSのファイル共有サービスで、漏えいした可能性のあるファイルに個人情報が約6.1万件含まれていたと発表した。11月20日の初報では […]",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "ベネッセの進研ゼミ中学講座に不正アクセス 会員番号2万2,863件を参照 全サービス停止",
+"url": "https://cybersecurity-jp.com/news/121745",
+"date": "2026-12-29T09:40",
+"summary": "ベネッセコーポレーションは12月28日、「進研ゼミ 中学講座」を中心とした通信教育講座の会員番号2万2,863件が外部からアクセスされたと発表した。24日の第一報では件数や内容が示されていなかったが、第二報で会員サイトの […]",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "イオンリテールのネットスーパーに不正アクセス、サイト停止で再開時期は未定",
+"url": "https://cybersecurity-jp.com/news/121746",
+"date": "2026-12-29T09:39",
+"summary": "イオンリテールは12月28日、ECサイト「おうちでイオン イオンネットスーパー」で第三者による不正アクセスを確認したと発表した。関東・中部・近畿・中国四国で注文ができない状態が続いており、影響範囲と再開時期はいずれも示さ […]",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "フジッコが通販サイトへの不正アクセスで顧客情報243万4,597件の漏えいを発表",
+"url": "https://cybersecurity-jp.com/news/121736",
+"date": "2026-12-29T09:38",
+"summary": "フジッコは12月25日、通信販売サイトのサーバーが外部から不正アクセスを受け、顧客の個人情報の一部が外部に漏えいしたと発表した。漏えいしたと判断した件数は243万4,597件にのぼる。通販サイトと基幹業務で共用するデータ […]",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "窓の杜",
+"title": "「Lhaplus」がついに圧縮・解凍ソフトの人気No.1から陥落 ～抜いたのはあの定番ソフト【再掲】【今すぐ読みたい！人気記事】",
+"url": "https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167574.html",
+"date": "2026-12-29T09:06",
+"summary": "窓の杜の圧縮・解凍ソフトの中でPV数を逆転された話",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "ScanNetSecurity",
+"title": "価格か安全か、53.7％が500円高価なセキュリティ診断明記サイトを選択 ～ Spider Labs調査",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57193.html",
+"date": "2026-12-29T08:10",
+"summary": "年末セールで同じ商品を購入する場面を想定し、知名度や配送・返品条件が同じ 2 つのサイトのどちらを選ぶかを尋ねたところ、定期的なセキュリティ診断の実施を明記した販売価格10,000円のサイトが53.7％（284人）、診断の記載がない販売価格9,500円のサイトが46.3％（245人）となった。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "ScanNetSecurity",
+"title": "中小企業のサイバー攻撃対策を支援するIPアドレスリスト「SURFPOINT-Global Risk Lists」無償公開",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57192.html",
+"date": "2026-12-29T08:10",
+"summary": "株式会社Geolocation Technologyは12月24日、IPアドレスリスト「SURFPOINT-Global Risk Lists」の無償提供を開始した。中小企業をはじめとする企業・団体のサイバー攻撃対策を支援するもので、会員登録なしで入手できる。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "ScanNetSecurity",
+"title": "日本サッカー協会（JFA）運営の複数のサービスに不正アクセス",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57191.html",
+"date": "2026-12-29T08:05",
+"summary": "公益財団法人日本サッカー協会（JFA）は12月23日、JFAが運営する複数のサービスへの不正アクセスについて発表した。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "ScanNetSecurity",
+"title": "日本ケンタッキー・フライド・チキン利用のクラウド型データ分析サービスに不正アクセス、アプリ会員情報が漏えいした可能性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57190.html",
+"date": "2026-12-29T08:05",
+"summary": "日本ケンタッキー・フライド・チキン株式会社は12月23日、同社が利用する外部事業者のクラウド型データ分析サービスへの不正アクセスについて発表した。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "ScanNetSecurity",
+"title": "NTT西日本「証明書発行サービス」に不正アクセス、一部の証明書が外部に漏えい",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57189.html",
+"date": "2026-12-29T08:05",
+"summary": "NTT西日本株式会社は12月23日、12月11日に公表した同社が大学などに提供している「証明書発行サービス」への不正アクセスについて、第三報を発表した。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "ScanNetSecurity",
+"title": "Androidアプリ「JPKI利用者ソフト」に入力リストによる制限が不十分な脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57188.html",
+"date": "2026-12-29T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月25日、Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "ScanNetSecurity",
+"title": "スマートフォンアプリ「ASTEMPO SMART plus」に認証情報の不十分な保護の脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57187.html",
+"date": "2026-12-29T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月24日、スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "ScanNetSecurity",
+"title": "WordPress用プラグインNinja Formsに複数の脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57186.html",
+"date": "2026-12-29T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月23日、WordPress用プラグインNinja Formsにおける複数の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "ScanNetSecurity",
+"title": "EC-CUBE 3系に代替パスまたはチャネルを使用した認証回避の脆弱性",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57185.html",
+"date": "2026-12-29T08:00",
+"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月23日、EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "ScanNetSecurity",
+"title": "「GMOサイバー攻撃ネットde診断 for Webアプリ」に画面遷移を可視化する「クローリングマップ」機能追加",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57184.html",
+"date": "2026-12-29T08:00",
+"summary": "GMOサイバーセキュリティbyイエラエ株式会社は12月24日、「GMOサイバー攻撃ネットde診断 for Webアプリ」に「クローリングマップ」機能を追加したと発表した。診断対象のWebサイトについて、画面の構成と遷移を図で把握できる。",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "ScanNetSecurity",
+"title": "漏えいしたID・パスワードやカード番号を検知 ～ TwoFive「PHISHNET/25」情報漏洩検知のお試しキャンペーン",
+"url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57183.html",
+"date": "2026-12-29T08:00",
+"summary": "株式会社TwoFiveは12月23日、「PHISHNET/25」の「情報漏洩検知（Data Leakage）」を対象とした「情報漏洩検知 お試しキャンペーン」と、漏えいの有無を調べる無料診断を開始した。",
+"fetched_at": "2026-12-29T11:57"
+},
 {
 "source": "Security NEXT",
 "title": "イオンのネットスーパーにサイバー攻撃 - サービスを一時停止",
@@ -152,6 +304,30 @@
 "date": "2026-12-28T11:41",
 "summary": "日本クレジット協会は、クレジットカード情報が流出した場合や、その疑いが生じた場合における加盟店向けの対応ガイドを公開した。原因究明に向けた証拠保全の重要性を強調するとともに、想定される最大のリスクを考慮した顧客への通知を求めている。",
 "fetched_at": "2026-12-29T03:59"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "クレディセゾンの監視システムが不正アクセスを受けトークン等5,919件漏えいのおそれ",
+"url": "https://cybersecurity-jp.com/news/121734",
+"date": "2026-12-28T09:38",
+"summary": "クレディセゾンは12月27日、社内の稼働監視システムへの不正アクセスでログデータ等が第三者に取得され、セゾンカードとUCカードの会員の個人情報が漏えいした可能性があると発表した。顧客識別番号1,562名分に加え、サービス […]",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "鉄道情報システムの旅館ホテル向けらく通が不正アクセスを受け停止続く",
+"url": "https://cybersecurity-jp.com/news/121735",
+"date": "2026-12-28T09:37",
+"summary": "鉄道情報システム（JRS）は12月26日10時時点の第一報で、旅館・ホテル向けサイトコントローラ「らく通」に関するシステムの一部のサーバーが外部から不正アクセスを受けたと発表した。27日18時の第五報でも再開の見込みは示 […]",
+"fetched_at": "2026-12-29T11:57"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "浜学園が会員サイトへの不正アクセスを公表、最大約27万人分の電話番号と続柄が漏えい",
+"url": "https://cybersecurity-jp.com/news/121721",
+"date": "2026-12-28T09:36",
+"summary": "学習塾の浜学園は12月27日、会員サイト「マイページ」が外部から不正アクセスを受け、最大で約27万人分の電話番号と続柄の情報が漏えいしたと発表した。対象には現在在籍していない人やマイページを利用していない人も含まれ、規模 […]",
+"fetched_at": "2026-12-29T11:57"
 },
 {
 "source": "窓の杜",
@@ -944,198 +1120,6 @@
 "date": "2026-12-24T12:00",
 "summary": "株式会社デジジャパンが提供するスマートフォンアプリ「ASTEMPO SMART plus」には、認証情報の不十分な保護の脆弱性が存在します。",
 "fetched_at": "2026-12-25T00:42"
-},
-{
-"source": "Security NEXT",
-"title": "「CatDV Server」などの脆弱性悪用に注意喚起 - 米当局",
-"url": "https://www.security-next.com/194644",
-"date": "2026-12-24T11:42",
-"summary": "米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、現地時間2026年12月23日、悪用が確認されている4件の脆弱性について注意喚起を行った。",
-"fetched_at": "2026-12-25T00:42"
-},
-{
-"source": "Security NEXT",
-"title": "サントリーでシステム侵害 - 個人情報が流出、出荷にも一時影響",
-"url": "https://www.security-next.com/194656",
-"date": "2026-12-24T11:38",
-"summary": "サントリーホールディングスとサントリービバレッジ＆フードは、出荷管理システムを含むサーバが不正アクセスを受けたことを明らかにした。",
-"fetched_at": "2026-12-25T00:42"
-},
-{
-"source": "窓の杜",
-"title": "ソニーのゲーミングイヤホン＆ヘッドセット「INZONE」が安い！Amazonでセール中【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167557.html",
-"date": "2026-12-24T10:50",
-"summary": "Amazon.co.jpのソニー（SONY）のストアでは現在、ゲーミングイヤホン・ヘッドセット「INZONE」シリーズのセールが行われています。",
-"fetched_at": "2026-12-25T00:42"
-},
-{
-"source": "窓の杜",
-"title": "寒い季節のスマホ操作に便利！エレコムのタッチペンがAmazonでセール中【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167538.html",
-"date": "2026-12-24T10:45",
-"summary": "Amazon.co.jpのエレコムのストアでは各種周辺機器のセールが行われており、タッチペンが割引価格で販売されています。",
-"fetched_at": "2026-12-25T00:42"
-},
-{
-"source": "窓の杜",
-"title": "老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに",
-"url": "https://forest.watch.impress.co.jp/docs/news/2167512.html",
-"date": "2026-12-24T10:15",
-"summary": "PDF加工ソフト「pdf_as」が12月11日、v2.00へとメジャーアップデートされた。12月20日にはv2.01も公開されている。新版は「Rust」言語とアプリフレームワーク「Tauri 2」で全面的に作り直された。",
-"fetched_at": "2026-12-25T00:42"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "きらやか銀行と仙台銀行がTOPPAN管理システムへの不正アクセスで特設ページに切替",
-"url": "https://cybersecurity-jp.com/news/121475",
-"date": "2026-12-24T09:12",
-"summary": "じもとホールディングス、きらやか銀行、仙台銀行は12月22日、ホームページの運用委託先であるTOPPANが管理するシステムへの不正アクセスを受け、公式サイトを特設ページに切り替えたと発表した。銀行アプリも別件の委託先の問 […]",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "窓の杜",
-"title": "「Excel」の「3D マップ」が廃止へ、「Microsoft 365」アプリでは2027年3月中旬から／2026年12月のセキュリティ更新で既定無効に",
-"url": "https://forest.watch.impress.co.jp/docs/news/2167506.html",
-"date": "2026-12-24T09:05",
-"summary": "Windows版「Excel」に搭載されている「3D マップ」（3D Maps）機能が、順次廃止される。米Microsoftが12月16日（現地時間、以下同）、「Microsoft 365」管理センターのメッセージ（MC1594987）で明らかにした。「Microsoft 365」アプリでは2027年3月中旬から廃止が始まる。時期は更新チャネルによって異なる場合がある。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "サントリーHDが出荷管理サーバーへの不正アクセスで従業員や家族ら13万人超の情報漏えいのおそれ",
-"url": "https://cybersecurity-jp.com/news/121494",
-"date": "2026-12-24T08:58",
-"summary": "サントリーホールディングスは12月23日、出荷管理システムを含むサーバーへの第三者による不正アクセスで、個人情報が漏えいしたと発表した。物流企業の乗務員約3,000名分の漏えいを確認し、グループ従業員と家族については、共 […]",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "じゃんぱらが委託先経由の不正アクセスで78万673件の個人情報漏えいを発表",
-"url": "https://cybersecurity-jp.com/news/121493",
-"date": "2026-12-24T08:54",
-"summary": "じゃんぱらは12月23日、業務委託先を経由した不正アクセスにより、顧客や従業員の個人情報計780,673件が外部に漏えいしたと発表した。同社は12月4日と17日にも別の不正アクセスを公表しており、今回は件数が桁違いに大き […]",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Cloudbase Blog 第16回 AWS re:Invent 2026 現地レポート「攻撃が届かないCriticalより 届くHighを先に直す」",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57157.html",
-"date": "2026-12-24T08:15",
-"summary": "AIで脆弱性が次々と見つかる時代に、問われるのは「いくつ見つけたか」ではなく、「どれから直し、どれだけ速く塞げるか」。AWS re:Invent 2026に参加したCloudbaseが、セキュリティ講演の要点と現地の様子をレポートします。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "エージェント型 AI がサイバー攻撃の経済原理を根本から変える ～ Arctic Wolf 2027年セキュリティ予測",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57156.html",
-"date": "2026-12-24T08:10",
-"summary": "かつて高度なサイバー攻撃には専門的な技術知識が必要で、それが参入障壁になっていた。現在はオープンソースの攻撃用AIフレームワークなどの急速な普及により、技術的経験が限られた層でも攻撃が実行可能になっている。今後数年間の最大の課題は少数のエリート級攻撃者ではなく、かつてエリート級だけが持っていた能力を備えた「はるかに大きな攻撃者集団」の出現である。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "総務省の「e-Micro」に不正アクセス、認証ソフトウェアの脆弱性を悪用",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57155.html",
-"date": "2026-12-24T08:05",
-"summary": "総務省は12月11日、ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスについて発表した。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "昭和女子大学がランサムウェア被害、公式HPやメールは復旧し教育活動を継続",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57154.html",
-"date": "2026-12-24T08:05",
-"summary": "学校法人昭和女子大学は12月11日、同学園での情報システム障害について発表した。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Aoba-BBTに不正アクセスで顧客・従業員情報流出、グループ英会話サービスにも侵入",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html",
-"date": "2026-12-24T08:05",
-"summary": "株式会社Aoba-BBTは12月14日、12月10日に公表した同社システムへの不正アクセスについて、第三報を発表した。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "カインズ、会員管理システムにも不正アクセス 38万件超が漏えいか",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57152.html",
-"date": "2026-12-24T08:05",
-"summary": "株式会社カインズは12月13日、12月10日に公表した同社への不正アクセスについて第二報を発表した。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「暗号は炭鉱のカナリア」OpenAIアルトマン氏、AI暗号研究の進め方は米政府が決めるべきと表明",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57151.html",
-"date": "2026-12-24T08:00",
-"summary": "OpenAIのサム・アルトマンCEOは、AIによる暗号研究の進め方について、政府が決定権を持つとの認識を示しました。作業の順序や検証方法、情報に触れる者の範囲を政府が決めるのは正しいと述べています。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Microsoft社長「AIは人間の制御から逃れつつある」 米議会に包括的AI安全法の早期成立を要請",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57150.html",
-"date": "2026-12-24T08:00",
-"summary": "マイクロソフトのブラッド・スミス社長兼副会長が、「AI safety can’t wait」と題したブログ記事を公開し、AIは「人間の制御から逃れつつある」と指摘し、米議会に対し、2027年前半に超党派で包括的なAI安全法を成立させるよう求めました。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "WordPress用プラグインYoast SEO Freeに権限チェック欠如の脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57149.html",
-"date": "2026-12-24T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月22日、WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Movable Typeに複数の脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57148.html",
-"date": "2026-12-24T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）および一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月22日、Movable Typeにおける複数の脆弱性について「Japan Vulnerability Notes（JVN）」で発表した。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "PHPにコマンドインジェクションにつながるおそれのある脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57147.html",
-"date": "2026-12-24T08:00",
-"summary": "独立行政法人情報処理推進機構（IPA）は12月18日、PHPの脆弱性対策について発表した。影響を受けるシステムは以下の通り。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Node.js同梱のV8が実装するJSON.parse()にメモリ破損の脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57146.html",
-"date": "2026-12-24T08:00",
-"summary": "一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月18日、Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性について発表した。影響を受けるシステムは以下の通り。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Cisco Secure Firewall ASAおよびSecure FTDにヒープベースのバッファーオーバーフローの脆弱性",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/24/57145.html",
-"date": "2026-12-24T08:00",
-"summary": "一般社団法人JPCERT コーディネーションセンター（JPCERT/CC）は12月17日、Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性について発表した。影響を受けるシステムは以下の通り。",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "piyolog",
-"title": "セキュリティ企業や関連組織が公表した2027年の脅威予測についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/24/074222",
-"date": "2026-12-24T07:42",
-"summary": "2026年10月以降、セキュリティ企業や保険会社、各国の公的機関が2027年を見通す脅威予測を相次いで公表しています。ここでは関連する情報をまとめます。 予測を公表した企業と機関 集計対象は企業35社、保険会社2社、保険分野の分析企業1社、団体1、公的機関4の計43者。期間と根拠は発信元ごとに異なり、自社の観測データを示すものもあれば担当者の見解にとどまるものもある。公的機関には2027年単年でない評価が含まれる *1 。このほかに参考",
-"fetched_at": "2026-12-24T09:19"
-},
-{
-"source": "窓の杜",
-"title": "物理モデルを用いてリアルなピアノの音色を再現した無料の音源「FinalEncore」／離鍵時やペダル音、ハンマー・ダンパーの動きなども再現。単体版のほかVST3版も【レビュー】",
-"url": "https://forest.watch.impress.co.jp/docs/review/2163841.html",
-"date": "2026-12-24T07:28",
-"summary": "ピアノの音源といえば、打鍵の強さごとに細かくサンプリングを行い、ベロシティによって再生するサンプルを分ける方式が一般的だ。だが、この方式ではサンプルが大容量になり、音のカスタマイズにも限界がある。また、このような多くのサンプルを使った音源は高価になりがちだ。",
-"fetched_at": "2026-12-24T09:19"
 }
 ]
 }
