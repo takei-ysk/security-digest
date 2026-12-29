@@ -1,15 +1,15 @@
 {
- "at": "2026-12-28T06:35",
- "edition": "2026-12-28",
- "items": 35,
- "latest": "2026-12-28",
- "terms": 210,
- "terms_added": 11,
+ "at": "2026-12-30T06:35",
+ "edition": "2026-12-30",
+ "items": 32,
+ "latest": "2026-12-30",
+ "terms": 222,
+ "terms_added": 12,
  "note": "",
  "prepare": {
-  "candidates": 63,
-  "inbox_updated": "2026-12-28T00:19",
+  "candidates": 60,
+  "inbox_updated": "2026-12-30T01:30",
   "stale": true,
-  "since": "2026-12-25T06:36"
+  "since": "2026-12-28T06:35"
  }
 }
