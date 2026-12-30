@@ -1,6 +1,46 @@
 {
-"updated": "2026-12-30T01:30",
+"updated": "2026-12-30T10:20",
 "items": [
+{
+"source": "窓の杜",
+"title": "傾斜角調整で負担軽減！ロジクールのトラックボール「MX ERGO S」、Amazonで15％OFF！【本日みつけたお買い得情報】",
+"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2168739.html",
+"date": "2026-12-30T10:09",
+"summary": "Amazon.co.jpのロジクールのストアでは、同社のトラックボールやマウスのセールが行われています。",
+"fetched_at": "2026-12-30T10:20"
+},
+{
+"source": "窓の杜",
+"title": "【Excel】大事なファイルを誤って上書き保存して閉じてしまった！ 復元は不可能なのか？【再掲】【今すぐ読みたい！人気記事】",
+"url": "https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167563.html",
+"date": "2026-12-30T09:07",
+"summary": "",
+"fetched_at": "2026-12-30T10:20"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "SonicWall SMA 1000に認証回避の脆弱性、CISAが悪用確認でKEV追加",
+"url": "https://cybersecurity-jp.com/news/121780",
+"date": "2026-12-30T08:14",
+"summary": "SonicWallは現地時間2026年12月17日、セキュリティアドバイザリを公開し、SMA 1000シリーズの管理コンソールのREST APIにおける認証回避の脆弱性CVE-2026-152654を明らかにした。CIS […]",
+"fetched_at": "2026-12-30T10:20"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "小学館が小学館IDなどへの不正アクセスを公表、推計約228万人分の個人情報が漏えいのおそれ",
+"url": "https://cybersecurity-jp.com/news/121796",
+"date": "2026-12-30T08:12",
+"summary": "小学館は12月29日、「小学館ID」および関連サービスのシステムに第三者が不正アクセスし、個人情報の一部が漏えいしたおそれがあると発表した。管理者の認証情報が悪用されたとされ、影響の可能性がある人数は推計約228万人にの […]",
+"fetched_at": "2026-12-30T10:20"
+},
+{
+"source": "サイバーセキュリティ.com",
+"title": "PaperCut NG/MFに連鎖攻撃、修正版26.0.8と25.0.15を公開し7件修正",
+"url": "https://cybersecurity-jp.com/news/121797",
+"date": "2026-12-30T08:11",
+"summary": "ペーパーカットは12月29日、印刷管理ソフトPaperCut NG/MFのセキュリティ情報を公開し、修正版26.0.8と25.0.15を提供開始した。インターネットに公開されたサーバーへの標的型攻撃の報告があり、複数の脆 […]",
+"fetched_at": "2026-12-30T10:20"
+},
 {
 "source": "サイバーセキュリティ.com",
 "title": "日本専門医機構、委託先攻撃で医師20万4,664人分の情報漏えいを確認",
@@ -776,206 +816,6 @@
 "date": "2026-12-25T10:45",
 "summary": "システムモニターソフト「Wise System Monitor」が12月23日、v2.0.1へとアップデートされた。2020年5月公開のv1.53以来、約6年7カ月ぶりのアップデートとなる。",
 "fetched_at": "2026-12-26T00:42"
-},
-{
-"source": "窓の杜",
-"title": "Amazonで「Kindle本 年末年始セール」！ Blender、生成AI、After EffectsなどCG・動画本が安い／Blender入門書の定番「ミニチュア作りで楽しくはじめる 10日でBlender入門」が50％OFFの1,320円【Book Watch/セール情報】",
-"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2167921.html",
-"date": "2026-12-25T10:16",
-"summary": "",
-"fetched_at": "2026-12-26T00:42"
-},
-{
-"source": "窓の杜",
-"title": "『らーめん再遊記』『ありす、宇宙までも』『葬送のフリーレン』など50％還元！Amazonマンガ毎週末セール／『薬屋のひとりごと』『レジスタ！』『BLUE GIANT MOMENTUM』など、小学館マンガが実質半額【Book Watch/セール情報】",
-"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2167918.html",
-"date": "2026-12-25T10:11",
-"summary": "",
-"fetched_at": "2026-12-26T00:42"
-},
-{
-"source": "窓の杜",
-"title": "Amazonの電子書籍読み放題「Kindle＋」が3か月99円、1月4日（月）まで「年末年始セール」実施中／元Kindle Unlitmited、3か月分が99円で2,841円おトクに【Book Watch/セール情報】",
-"url": "https://forest.watch.impress.co.jp/docs/bookwatch/sale/2167916.html",
-"date": "2026-12-25T10:08",
-"summary": "",
-"fetched_at": "2026-12-26T00:42"
-},
-{
-"source": "窓の杜",
-"title": "iPhone史上最薄5.6mmの「iPhone Air」が最大23％OFF、Amazonでセール中【本日みつけたお買い得情報】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167915.html",
-"date": "2026-12-25T10:07",
-"summary": "Amazon.co.jpのAppleのストアでは現在、同社のSIMフリースマートフォン「iPhone Air」のセールが行われています。",
-"fetched_at": "2026-12-26T00:42"
-},
-{
-"source": "JVN",
-"title": "Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性",
-"url": "https://jvn.jp/vu/JVNVU92356658/",
-"date": "2026-12-25T10:00",
-"summary": "フェンリル株式会社が提供するSleipnir Mobile for iPhone / iPadには、ユーザーインターフェースにおいて偽のアドレスバーなどを表示される脆弱性が存在します。",
-"fetched_at": "2026-12-26T00:42"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "東北電気保安協会で不正アクセス、顧客情報最大600万件が漏えいした可能性",
-"url": "https://cybersecurity-jp.com/news/121560",
-"date": "2026-12-25T08:57",
-"summary": "東北電気保安協会は12月23日、サーバーへの不正アクセスにより、一般家庭の漏電調査に使う顧客情報最大600万件などが漏えいした可能性があると発表した。実際の漏えいは確認されていないが、東北6県と新潟県の全域にまたがる大規 […]",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "JKAの競輪基幹システムに不正アクセス 全8開催順延と会員情報漏えいのおそれ",
-"url": "https://cybersecurity-jp.com/news/121561",
-"date": "2026-12-25T08:53",
-"summary": "JKAは12月24日、競輪の基幹システムである車両情報システム（2022VIS）の一部のサーバーに不正アクセスがあったと発表した。24日の全レースを順延するとしている。 注目点は、不正アクセスの影響で競輪の開催そのものが […]",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "サイバーセキュリティ.com",
-"title": "カシオ計算機が委託先Yotpoの不正アクセスで顧客情報135万件漏えいの恐れ",
-"url": "https://cybersecurity-jp.com/news/121562",
-"date": "2026-12-25T08:45",
-"summary": "カシオ計算機は12月22日、通販サービスで使うツール「yotpo.」の提供元である米Yotpo社への不正アクセスにより、顧客の個人情報の一部が漏えいした可能性があると発表した。対象は日本・米国・英国のオンライン販売サービ […]",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "窓の杜",
-"title": "「Copilot」アプリと「Edge」でパスワードや閲覧履歴を同期、2027年1月中旬から／Windows/Mac版が対象、オプトイン制で支払い情報は対象外",
-"url": "https://forest.watch.impress.co.jp/docs/news/2167900.html",
-"date": "2026-12-25T08:36",
-"summary": "デスクトップ版「Microsoft Copilot」アプリと「Microsoft Edge」の間で、ブラウザーデータが同期できるようになる。「Microsoft 365」管理センターに投稿されたメッセージ（MC1562269）で明らかにされた。当初は2026年12月中旬に展開を始める予定だったが、米国時間12月18日の更新で2027年1月中旬へ延期されている。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "今日もどこかで情報漏えい 第55回「2026年11月の情報漏えい」情報漏えい見舞金 各社比較",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57171.html",
-"date": "2026-12-25T08:15",
-"summary": "11 月に最も件数換算の被害規模が大きかったのは、アララ株式会社による「メール配信サービス「アララメッセージ」への不正アクセス、再開時期は未定」の 81,329,467 （約 8,100 万件）件であった。1949 年の日本の人口とほぼ同じという、今まで市区町村の人口を例に出して、情報漏えいの規模を語っていたことが恥ずかしくなるくらいの凄い数字だ。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "AI による攻撃コスト低下でこれまで手間に見合わなかった弱点も標的に ～ NEC 2026年 総括",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57170.html",
-"date": "2026-12-25T08:10",
-"summary": "NECは2026年のサイバー脅威の振り返りと2027年の予測をまとめたレポートを公開しました。AIで攻撃コストが下がり、従来は見過ごされていた設定不備や既存の脆弱性まで標的になったと分析し、2027年はスマートロックや空調など暮らしに近い設備への攻撃を予測しています。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "法人向け集計サービス「アタボー5 on Azure」顧客2社でIISの脆弱性を突いた不正アクセスとランサムウェア侵入を確認",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57169.html",
-"date": "2026-12-25T08:05",
-"summary": "日本ラッド株式会社は12月16日、同社の法人向けクラウド集計サービス「アタボ―５on Azure」への不正アクセスおよびランサムウェア侵入について発表した。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "Web請求サービス「EGG-NAVI」に不正アクセス、NemesIISを悪用",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57168.html",
-"date": "2026-12-25T08:05",
-"summary": "株式会社AQライフは12月13日、12月11日に公表した同社提供のWeb請求サービス「EGG-NAVI」への不正アクセスについて、第二報を発表した。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "コロプラの業務用端末に不正アクセス、「ジョーシス」で窃取された認証情報が用いられる",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html",
-"date": "2026-12-25T08:05",
-"summary": "株式会社コロプラは12月15日、一部の業務用端末への不正アクセスについて発表した。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "マイナポイント第2弾事務局に不正アクセス、個人情報漏えい",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57166.html",
-"date": "2026-12-25T08:05",
-"summary": "総務省は12月18日、同省が過去に実施したマイナポイント第2弾事業の事務局を担当していた一般社団法人キャッシュレス推進協議会への不正アクセスについて発表した。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "電算システムが運用する決済ゲートウェイサーバに不正アクセス、セキュリティ設定不備",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57165.html",
-"date": "2026-12-25T08:05",
-"summary": "株式会社電算システムは12月15日、同社が運用する決済ゲートウェイサーバへの不正アクセスについて発表した。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "2016年当時のメディア関係者メーリングリストの情報が漏えい ～ finetrackブランドサイトに不正アクセス",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57164.html",
-"date": "2026-12-25T08:05",
-"summary": "株式会社finetrackは12月15日、同社ブランドサイト「finetrack.com」への不正アクセスについて発表した。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "案内メールを模倣したフィッシングメールを多数確認 ～ ヨドバシカメラに不正アクセス",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57163.html",
-"date": "2026-12-25T08:05",
-"summary": "株式会社ヨドバシカメラは12月14日、同社システムへの不正アクセスについて発表した。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "印影データ漏えいの事実は確認されず ～「ハンコヤドットコム」に不正アクセス 8,220件のカード情報が漏えい",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57162.html",
-"date": "2026-12-25T08:05",
-"summary": "株式会社ハンコヤドットコムは12月14日、11月16日に公表した同社運営の「ハンコヤドットコム」のサービスシステムへの不正アクセスについて、第4報を発表した。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "「Just MyShop」に不正アクセス、最大148万5,216件の会員情報が閲覧可能な状態に",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57161.html",
-"date": "2026-12-25T08:05",
-"summary": "株式会社ジャストシステムは12月14日、同社が運営する「Just MyShop」への不正アクセスについて発表した。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "レンタルサーバサービス「WADAX byGMO」の「あんしんWPサーバー」に不正アクセス",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57160.html",
-"date": "2026-12-25T08:05",
-"summary": "GMOグローバルサイン・ホールディングス株式会社は12月10日、同社が提供するレンタルサーバサービス「WADAX byGMO」（WADAX）の「あんしんWPサーバー」への不正アクセスについて発表した。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "AI と構造解析を組み合わせたソースコード診断ツール「AeyeSAST」一般提供開始",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57159.html",
-"date": "2026-12-25T08:00",
-"summary": "株式会社エーアイセキュリティラボは12月17日、クラウド型の静的アプリケーションセキュリティテスト（SAST）ツール「AeyeSAST（エーアイサスト）」の一般提供を11月に開始したと発表した。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "ScanNetSecurity",
-"title": "身に覚えのないカード利用 ～ 「dカード」が不正利用調査に AI 導入",
-"url": "https://scan.netsecurity.ne.jp/article/2026/12/25/57158.html",
-"date": "2026-12-25T08:00",
-"summary": "株式会社NTTドコモ・フィナンシャルグループは12月15日、クレジットカード「dカード」の不正利用調査業務の一部に AI を導入したと発表した。対象となるのは、身に覚えのないカード利用の申告を利用者から受けた際の調査業務。",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "窓の杜",
-"title": "【アップデート情報】窓の杜収録ソフト 12月25日 ～「Visual Studio Code」「Quick Access Popup」「VMware Workstation Pro」など",
-"url": "https://forest.watch.impress.co.jp/docs/update/library/2167843.html",
-"date": "2026-12-25T07:30",
-"summary": "180以上のファイル形式をサポートしたオープンソースの圧縮・解凍ソフト",
-"fetched_at": "2026-12-25T09:13"
-},
-{
-"source": "窓の杜",
-"title": "スマホで撮りためた写真も自分好みに！ 無料の写真管理・RAW現像ソフト「darktable」／【レビュー】",
-"url": "https://forest.watch.impress.co.jp/docs/review/2166227.html",
-"date": "2026-12-25T06:45",
-"summary": "スマートフォンで撮影した写真、撮りっぱなしになっていないだろうか。iPhoneなら「iCloud写真」、Androidスマートフォンなら「Google フォト」などでクラウドに保存しておける。端末の故障や紛失に備えられるのはありがたいが、大量の写真の中にお気に入りの1枚が埋もれてしまいがちだ。",
-"fetched_at": "2026-12-25T09:13"
 }
 ]
 }
