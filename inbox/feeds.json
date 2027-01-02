@@ -1,6 +1,14 @@
 {
-"updated": "2027-01-02T10:12",
+"updated": "2027-01-03T00:18",
 "items": [
+{
+"source": "サイバーセキュリティ.com",
+"title": "コンテックの通販サイトに委託先経由で不正アクセス、最大約1万1,600人の情報漏えいのおそれ",
+"url": "https://cybersecurity-jp.com/news/121875",
+"date": "2027-01-02T20:49",
+"summary": "コンテックは12月28日、通販サイトCONTEC e-shopが開発・保守委託先のND&I経由で不正アクセスを受け、最大約11,600人の情報が漏えいしたおそれがあると発表した。暗号化パスワードや購入履歴が対象。",
+"fetched_at": "2027-01-03T00:18"
+},
 {
 "source": "Security NEXT",
 "title": "MSP向け管理ソフト「HaloPSA」の脆弱性悪用 - 米当局が注意喚起",
@@ -384,158 +392,6 @@
 "date": "2026-12-29T08:00",
 "summary": "株式会社TwoFiveは12月23日、「PHISHNET/25」の「情報漏洩検知（Data Leakage）」を対象とした「情報漏洩検知 お試しキャンペーン」と、漏えいの有無を調べる無料診断を開始した。",
 "fetched_at": "2026-12-29T11:57"
-},
-{
-"source": "Security NEXT",
-"title": "イオンのネットスーパーにサイバー攻撃 - サービスを一時停止",
-"url": "https://www.security-next.com/194806",
-"date": "2026-12-28T21:36",
-"summary": "イオンリテールのeコマースサイト「おうちでイオン イオンネットスーパー」がサイバー攻撃を受けたことがわかった。サービスを一時停止している。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "Security NEXT",
-"title": "不動産査定システムから顧客情報などが流出 - 三井不動産リアルティ",
-"url": "https://www.security-next.com/194344",
-"date": "2026-12-28T21:20",
-"summary": "三井不動産リアルティは、不動産査定システムが侵害され、不動産の査定を依頼した顧客の個人情報などが流出したことを明らかにした。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "Security NEXT",
-"title": "包装資材通販サイトで個人情報流出か - サイトの一部機能を悪用",
-"url": "https://www.security-next.com/194466",
-"date": "2026-12-28T19:40",
-"summary": "包装資材の通信販売サイト「箱マイスター」において、顧客の個人情報が流出した可能性があることがわかった。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "Security NEXT",
-"title": "「.NET」向けDBドライバ「MySqlConnector」に複数の脆弱性",
-"url": "https://www.security-next.com/194793",
-"date": "2026-12-28T18:32",
-"summary": "「C#」からデータベースへ接続するためのドライバ「MySqlConnector」に複数の脆弱性が明らかとなった。一定の条件下で認証を中継され、利用者になりすましてデータベースに接続されるおそれがある。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "窓の杜",
-"title": "BluetoothやUSBレシーバー接続機器の電池残量をタスクトレイから一覧「BatteryHub」v1.2.0 ほか【ダイジェストニュース】",
-"url": "https://forest.watch.impress.co.jp/docs/digest/2168653.html",
-"date": "2026-12-28T18:04",
-"summary": "",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "Security NEXT",
-"title": "コンタクトレンズ関連の複数システムで侵害 - メニコン",
-"url": "https://www.security-next.com/194463",
-"date": "2026-12-28T17:27",
-"summary": "コンタクトレンズメーカーのメニコンは、複数の同社サービスがサイバー攻撃を受けたことを明らかにした。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "窓の杜",
-"title": "IMEの状態を確認するのに画面右下を見る必要なし！ 地味に便利な「IMEステータス」／マウスポインターの近くにIMEの状態を示すインジケーターを表示【レビュー】",
-"url": "https://forest.watch.impress.co.jp/docs/review/2167852.html",
-"date": "2026-12-28T16:43",
-"summary": "日本語を入力するつもりが、アルファベットが並んでしまった……。パソコン作業では、ままあることだ。タスクバーに表示される『あ』や『A』を見ればIMEの状態はわかるのだが、4Kの大型ディスプレイを使っていると、いちいち画面右下に視線を移すのも負担になる。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "Security NEXT",
-"title": "「Vim」に脆弱性 - 細工ファイルを開くとコマンド実行されるおそれ",
-"url": "https://www.security-next.com/194785",
-"date": "2026-12-28T16:18",
-"summary": "テキストエディタ「Vim」に、細工されたファイルを開くことで任意のOSコマンドを実行されるおそれがある脆弱性が明らかとなった。開発チームは修正版を公開している。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "窓の杜",
-"title": "Office文書を上書き保存する前の状態に戻す方法が今年のトップ！ Office連載人気記事【残業を減らす！Officeテクニック】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/offitech/2168586.html",
-"date": "2026-12-28T15:35",
-"summary": "2026年もあと僅か、今年も窓の杜では連載で「Microsoft Office」に関するさまざまなテクニックを掲載してきました。今回はそんなOffice関連連載の2025年12月から2026年11月までで人気だった記事のランキングをお伝えしたいと思います。基本からいざというときに役立つ技術まで、いずれも覚えておいて損のないテクニックばかりですので、ぜひこの機会に一読いただければ幸いです。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "piyolog",
-"title": "「ARTEX」による攻撃を受けた米Orlando Healthのシステム停止についてまとめてみた",
-"url": "https://piyolog.hatenadiary.jp/entry/2026/12/28/145622",
-"date": "2026-12-28T14:56",
-"summary": "2026年12月21日、米フロリダ州の医療機関Orlando Healthはサイバー事象(cyber event)でシステムに影響が出ていると公表し、12月24日にはAIエージェント型のペネトレーションテストツール「ARTEX」による攻撃と説明しました。ここでは関連する情報をまとめます。 一部システムを自ら停止 Orlando Healthは12月20日夜、一部の技術システムを自らオフラインにした。サイバー攻撃を受け、患者、職員と組織を",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "窓の杜",
-"title": "マニアックな「Claude」の使いこなし！ 定額契約はそのままに“秘書役”をAPIで運用する【生成AIストリーム】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/aistream/2167855.html",
-"date": "2026-12-28T14:52",
-"summary": "こんにちは、しらいはかせです。今日はちょっとマニアックな「Claude」の話です。企業のAI・DX開発を支援していると、連絡に使うツールは「Microsoft Teams」「Slack」「Google Chat」と会社ごとに違い、業務システムとのコピペも加わって、腕が何本あっても足りません。そこで筆者は、それぞれの環境に“秘書役AI”の「Claude Code」を置いています。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "窓の杜",
-"title": "外付けUSBドライブの「安全な取り外し」でエラー、でもそのまま抜いて問題なし【再掲】【今すぐ読みたい！人気記事】",
-"url": "https://forest.watch.impress.co.jp/docs/shseri/readitnow/2167582.html",
-"date": "2026-12-28T14:05",
-"summary": "日本マイクロソフトのWindowsサポートチームが解説",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "窓の杜",
-"title": "「Ruby 4.1」が公開、次世代JITコンパイラー「ZJIT」が本番環境でも利用可能に／「YJIT」はWindowsをサポート、「mswin」版の公式バイナリパッケージ（x64/Arm64）も",
-"url": "https://forest.watch.impress.co.jp/docs/news/2168356.html",
-"date": "2026-12-28T13:10",
-"summary": "スクリプト言語「Ruby」の最新版「Ruby 4.1.0」が、12月25日に正式公開された。「Ruby」は毎年クリスマスに新しいバージョンをリリースするのが恒例で、昨年の「Ruby 4.0」からちょうど1年ぶりのアップデートとなる。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "JVN",
-"title": "GROWIにおける権限チェックの欠如の脆弱性",
-"url": "https://jvn.jp/vu/JVNVU91629745/",
-"date": "2026-12-28T12:15",
-"summary": "株式会社GROWIが提供するGROWIには、権限チェックの欠如の脆弱性が存在します。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "Security NEXT",
-"title": "委託先が測量や登記関連の書類を紛失 - 福岡県",
-"url": "https://www.security-next.com/194727",
-"date": "2026-12-28T11:47",
-"summary": "福岡県は、農林業総合試験場豊前分場が敷地の測量や登記を委託している福岡県公共嘱託登記土地家屋調査士協会において、個人情報を含む書類が所在不明となっていることを明らかにした。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "Security NEXT",
-"title": "先週注目された記事（2026年12月20日〜2026年12月26日）",
-"url": "https://www.security-next.com/194782",
-"date": "2026-12-28T11:45",
-"summary": "2026年12月20日から2026年12月26日までの1週間にSecurity NEXTにおいて注目度が高かった上位10記事は以下のとおり。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "窓の杜",
-"title": "iOSの脆弱性更新に注目が集まる、標的型攻撃に悪用か ～窓の杜アクセスランキング［2026/12/21～2026/12/27]【記事アクセスランキング】",
-"url": "https://forest.watch.impress.co.jp/docs/serial/accessranking/2168439.html",
-"date": "2026-12-28T11:45",
-"summary": "前週に閲覧数の多かった記事を、上位10位までレポートします。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "JVN",
-"title": "Tera Termおよび同梱のプラグインにおける複数の脆弱性",
-"url": "https://jvn.jp/jp/JVN95360045/",
-"date": "2026-12-28T11:45",
-"summary": "TeraTerm Projectが提供するTera Termおよび同梱のTTSSH2プラグイン、TTProxyプラグインには、複数の脆弱性が存在します。",
-"fetched_at": "2026-12-29T03:59"
-},
-{
-"source": "Security NEXT",
-"title": "クレカ情報流出時の対応ガイド - 初動の証拠保全を重視",
-"url": "https://www.security-next.com/194777",
-"date": "2026-12-28T11:41",
-"summary": "日本クレジット協会は、クレジットカード情報が流出した場合や、その疑いが生じた場合における加盟店向けの対応ガイドを公開した。原因究明に向けた証拠保全の重要性を強調するとともに、想定される最大のリスクを考慮した顧客への通知を求めている。",
-"fetched_at": "2026-12-29T03:59"
 }
 ]
 }
